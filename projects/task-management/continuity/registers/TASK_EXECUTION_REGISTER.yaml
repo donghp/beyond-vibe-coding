@@ -216,9 +216,9 @@ tasks:
   title: "Phase C1 — My Day: Implement Date-Aware Daily View"
   status: APPROVED
   execution_owner: Gemini in Google AI Studio; conditional Human Owner authorization recorded 2026-11-25
-  execution_status: NOT_STARTED; HUMAN_OWNER_AUTHORIZATION_GRANTED_CONDITIONALLY_2026-11-25; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS_2026-11-29; CND-002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; VC-001_NOT_RUN; GEMINI_SCOPE_ACK_PENDING; PROMPT_0006_NOT_ALLOCATED
+  execution_status: NOT_STARTED; HUMAN_OWNER_AUTHORIZATION_GRANTED_CONDITIONALLY_2026-11-25; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS_2026-11-29; CND-002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; CND-005_OWNER_PUBLIC_CLASSIFICATION_APPROVED_2026-11-29; VC-001_NOT_RUN; GEMINI_SCOPE_ACK_PENDING; PROMPT_0006_NOT_ALLOCATED
   owner_approval_reference: "Human Owner explicitly approved BVC-TM-TC-007 Revision 1 on 2026-11-24; approval metadata is canonical on main through merged PR #88."
-  r4_domain_approval_status: APPROVED_WITH_CONDITIONS; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS; CND-002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; CND-003_CND-004_IMPLEMENTATION_ACCEPTANCE_GATES; CND-005_HOLD; CND-006_PRE-ACCEPTANCE
+  r4_domain_approval_status: APPROVED_WITH_CONDITIONS; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS; CND-002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; CND-003_CND-004_IMPLEMENTATION_ACCEPTANCE_GATES; CND-005_CLOSED_OWNER_PUBLIC_CLASSIFICATION; R4-004_RUNTIME_REACHABILITY_NOT_VERIFIED; CND-006_PRE-ACCEPTANCE
   r4_technical_reviewer: DeepSeek; AI_ASSISTED_READ_ONLY_REVIEW
   r4_domain_authority: ChatGPT; HUMAN_OWNER_DESIGNATED_2026-11-25
   prompt_architect: ChatGPT
@@ -230,9 +230,9 @@ tasks:
   r4_domain_decision: APPROVED_WITH_CONDITIONS
   r4_pre_execution_gates: VC-001_FRESH_READ_ONLY_PREFLIGHT; GEMINI_READ_ONLY_SCOPE_ACK; PROMPT_0006_ALLOCATION_AFTER_BOTH_PASS
   r4_implementation_acceptance_gates: CND-003; CND-004
-  r4_hold: CND-005_PUBLIC_ASSETS
+  r4_hold: NONE_FOR_CND-005_CLASSIFICATION; R4-004_RUNTIME_REACHABILITY_NOT_VERIFIED
   r4_pre_acceptance_evidence: CND-006
-  r4_additional_conditions: CND_005_PUBLIC_ASSET_CLASSIFICATION; CND_006_VERIFICATION_EVIDENCE
+  r4_additional_conditions: R4_004_RUNTIME_REACHABILITY_NOT_VERIFIED; CND_006_VERIFICATION_EVIDENCE
   r4_review_mode: AI_ASSISTED_INTERNAL_DOMAIN_REVIEW; NOT_A_CERTIFICATION_OR_THIRD_PARTY_AUDIT
   r4_review_independence_note: "DeepSeek provides a separate model-based technical critique; this is not represented as a qualified human professional review or certification. Add qualified human review where available and required."
   recovery_verification_status: PASS_WITH_CONDITIONS; CND-001_OWNER_APPROVED_CLOSED_2026-11-29; LIVE_RECOVERY_NOT_EXECUTED
@@ -244,6 +244,11 @@ tasks:
   cnd_002_owner_decision_reference: projects/task-management/phase3.3/reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md
   cnd_002_deepseek_r2_challenge_status: WAIVED_BY_HUMAN_OWNER_2026-11-29; CND-002_ONLY; DEEPSEEK_REVIEW_NOT_CLAIMED
   cnd_002_evidence_reuse_status: CND-001_R2_SOURCE_AND_PARSER_PROVENANCE_REUSED; NO_DUPLICATE_28_TEST_RERUN; MATRIX_IS_EXPECTED_OUTCOME_SPECIFICATION_NOT_EXECUTION_REPORT
+  cnd_005_status: CLOSED_OWNER_APPROVED_PUBLIC_CLASSIFICATION_2026-11-29
+  cnd_005_owner_decision_reference: projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md
+  cnd_005_prompt_asset_classification: PUBLIC_LEARNER_FACING_CANONICAL_MATERIAL
+  cnd_005_context_pack_asset_classification: PUBLIC_HISTORICAL_ATTACHMENT_COPY_NON_AUTHORITATIVE
+  cnd_005_runtime_reachability: NOT_VERIFIED_UNDER_CHATGPT_R4_004
   execution_authorization: HUMAN_OWNER_GRANTED_CONDITIONALLY_2026-11-25; CND-001_AND_CND-002_CLOSED; EFFECTIVE_FOR_SOURCE_EDIT_ONLY_AFTER_FRESH_VC-001_PASS_AND_GEMINI_SCOPE_ACK_AND_PROMPT_0006_ISSUED; CND-003/004_MANDATORY; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS; NO_EDIT_BEFORE_REMAINING_GATES
   risk_level: R4
   contract_path: projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-007_TASK_CONTRACT_V0.1.yaml
@@ -261,7 +266,7 @@ tasks:
   - "projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-007_TASK_CONTRACT_V0.1.yaml"
   - "practical-labs/bvc-task-management/phase-b/b2-save-your-task/assets/b2-localstorage-task-records.webp"
   - "practical-labs/bvc-task-management/phase-b/b2-save-your-task/assets/b2-preview-after-refresh.webp"
-  next_action: "CND-001 and CND-002 are closed. The Owner-approved B2 v1 Validation Baseline reuses CND-001 R2 source/parser evidence; the separate DeepSeek R2 challenge was waived for CND-002 only and is not claimed complete. Next: fresh read-only GAIS VC-001, then Gemini read-only scope acknowledgment. If both PASS, combine W3/W4, allocate and issue Prompt #0006 with CND-003/004 requirements. CND-003/004 are mandatory implementation/acceptance gates; CND-005 remains HOLD; CND-006 is consolidated verification before acceptance."
+  next_action: "CND-001 and CND-002 are closed. The Owner-approved B2 v1 Validation Baseline reuses CND-001 R2 source/parser evidence; the separate DeepSeek R2 challenge was waived for CND-002 only and is not claimed complete. Next: fresh read-only GAIS VC-001, then Gemini read-only scope acknowledgment. If both PASS, combine W3/W4, allocate and issue Prompt #0006 with CND-003/004 requirements. CND-003/004 are mandatory implementation/acceptance gates; CND-005 is CLOSED by Owner-approved classification; R4-004 runtime reachability remains NOT_VERIFIED; CND-006 is consolidated verification before acceptance."
 
 - task_id: BVC-TM-CONT-001
   contract_id: BVC-TM-CONT-TC-001
