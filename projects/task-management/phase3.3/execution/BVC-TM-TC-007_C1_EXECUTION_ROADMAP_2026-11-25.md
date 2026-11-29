@@ -69,7 +69,7 @@ Approved decisions:
 | Gate | Requirement | Owner | Exit evidence |
 |---|---|---|---|
 | G0 — Governance publication | Publish Owner authorization and approved gate split; preserve Contract #007 | ChatGPT; Human Owner review/merge | Merged governance PR and canonical Project State |
-| G1 — CND-001 Recovery | Document and execute post-migration downgrade/recovery test against an isolated copy of full v2 payload | ChatGPT prepares; DeepSeek challenges; ChatGPT assesses | Test fixture, procedure, before/after manifest, task ID/title comparison, complete-v2 preservation check, report |
+| G1 — CND-001 Recovery | **CLOSED_WITH_OPERATING_RESTRICTIONS — Human Owner approved 2026-11-29** | ChatGPT R4 Domain Authority review and Human Owner acceptance; separate DeepSeek R2 challenge explicitly waived by Owner for this gate only | R2 reports record 28/28 PASS, source-backed B2 parser execution, ID/title/workspace preservation and unchanged full-v2 fixture; Owner Closure Decision records accepted restrictions |
 | G2 — CND-002 V1 baseline | Reconcile accepted B2 v1 schema and validation behavior exactly | ChatGPT prepares; DeepSeek may challenge | V1 validation baseline and case matrix approved by ChatGPT |
 | G3 — Live preflight, scope acknowledgment and Prompt allocation | After G1/G2 pass, perform read-only VC-001 on the exact live GAIS app; Gemini acknowledges scope without editing; allocate Prompt #0006 only after all preflight checks pass | ChatGPT / Human Owner / Gemini | App ID and source hash, read-only v1 inspection record, no-dirty-state and single-writer evidence, Gemini scope acknowledgment, then allocated Prompt #0006 |
 
@@ -133,7 +133,7 @@ Tasks:
 - W1.6 Exercise the projection with the accepted B2 v1 parser in an isolated test harness/copy; do not use live GAIS Local Storage.
 - W1.7 Test malformed v2, missing fields, duplicate IDs, invalid title, failed projection and interrupted procedure.
 - W1.8 Record exact before/after manifests and a task ID/title equality report.
-- W1.9 DeepSeek challenges the test evidence; ChatGPT adjudicates and records PASS/FAIL/NOT_VERIFIED.
+- W1.9 DeepSeek challenges the test evidence; ChatGPT adjudicates and records PASS/FAIL/NOT_VERIFIED. A separate challenge of a specific revision may be waived only by an explicit Human Owner decision recorded in the governance record; a waiver must not be represented as a completed DeepSeek review.
 - W1.10 Any real v1-key replacement remains forbidden unless a later explicit Human Owner action authorizes that exact operation.
 
 Required deliverables:
@@ -332,3 +332,16 @@ Stop and return to Human Owner if:
 - C1 implementation: NOT_STARTED.
 
 **This roadmap defines the controlled sequence. It is not the execution prompt and does not authorize any change outside Contract #007 Revision 1.**
+
+
+## W1 — CND-001 closure checkpoint (2026-11-29)
+
+**Status:** CLOSED_WITH_OPERATING_RESTRICTIONS by explicit Human Owner decision.
+
+- R2 recovery report records 28 PASS / 0 FAIL in the isolated Node.js filesystem/VM harness.
+- ChatGPT, as the designated R4 Data Privacy/Security Domain Authority, recorded `PASS_WITH_CONDITIONS`.
+- The Human Owner accepted the R2 reports and ChatGPT R4 disposition and approved closure with the operating restrictions in `../reviews/CND-001_OWNER_CLOSURE_DECISION_2026-11-29.md`.
+- The Human Owner explicitly waived the separate DeepSeek challenge of the R2 evidence bundle for CND-001 closure only. DeepSeek R2 completion is not claimed.
+- No live GAIS, real browser Local Storage, real user workspace or code downgrade was accessed or modified. Any real v1-key replacement and B2 code downgrade still require separate explicit action-level Owner authorization. Post-downgrade B2 remains inspection-only until a separately approved reconciliation plan exists.
+- W1 is complete for the isolated-copy evidence and Owner-approval scope. **W2 / CND-002 is now the next independent pre-execution gate and continues to block Gemini source edits.**
+

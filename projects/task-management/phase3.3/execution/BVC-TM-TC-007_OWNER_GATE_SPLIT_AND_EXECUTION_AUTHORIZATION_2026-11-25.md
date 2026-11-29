@@ -8,7 +8,7 @@
 **Implementation executor:** Gemini in Google AI Studio  
 **Coordinator / Prompt Architect / R4 Domain Authority:** ChatGPT  
 **Technical reviewer:** DeepSeek  
-**Record status:** PROPOSED FOR CANONICAL PUBLICATION IN GOVERNANCE PR  
+**Record status:** CANONICAL_ON_MAIN_VIA_MERGED_PR_93; CND-001 CLOSURE ADDENDUM PROPOSED IN THE 2026-11-29 SYNCHRONIZATION PR  
 **GAIS execution:** NOT STARTED
 
 ---
@@ -150,3 +150,21 @@ C1 cannot be accepted until:
 - The prompt cannot expand the Contract or create new authority.
 
 **This record does not itself start GAIS editing, allocate Prompt #0006, perform migration, or claim any test as PASS.**
+
+
+## 9. CND-001 closure addendum — Human Owner decision 2026-11-29
+
+The Human Owner approved closure of CND-001 with operating restrictions on 2026-11-29.
+
+**Accepted basis:**
+- CND-001 R2 recovery procedure/test report records 28/28 PASS in the isolated filesystem/VM harness.
+- ChatGPT, as the Human Owner-designated R4 Data Privacy/Security Domain Authority, recorded `PASS_WITH_CONDITIONS`.
+- The Human Owner accepted both as the basis for closing the CND-001 pre-execution gate.
+
+**Explicit waiver:** The Human Owner waived the separate DeepSeek read-only challenge of the R2 evidence bundle for CND-001 closure only. This is an Owner-approved waiver, not a claim that DeepSeek completed the R2 challenge. Existing DeepSeek findings and their R2 reconciliation remain documented; the waiver does not waive any Contract #007 acceptance criterion or other gate.
+
+**Gate effect:** CND-001 is `CLOSED_WITH_OPERATING_RESTRICTIONS`. CND-002 remains an independent pre-execution blocker. CND-003/004 remain implementation/acceptance gates, CND-005 remains HOLD and CND-006 remains a pre-acceptance gate. Prompt #0006 remains `NOT_ALLOCATED`; no GAIS source edit is permitted until CND-002, fresh VC-001 and Gemini's scope acknowledgment are complete.
+
+**Operating restrictions:** No live recovery is authorized. Preserve the complete v2 payload in Owner-controlled encrypted storage; preserve v1 separately; no automatic v2 deletion, v1 replacement or fallback; explicit action-level Owner authorization is required before any real v1-key replacement and B2 code downgrade; after downgrade B2 remains inspection-only until a separately approved reconciliation plan exists.
+
+See [CND-001 Owner Closure Decision, 2026-11-29](../reviews/CND-001_OWNER_CLOSURE_DECISION_2026-11-29.md). Contract #007 Revision 1 remains unchanged.

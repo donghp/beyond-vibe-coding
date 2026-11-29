@@ -1,7 +1,7 @@
 # Phase C — Make It Useful Every Day
 
 **Learning level:** Beginner Expansion  
-**Status:** ACTIVE — Contract #007 Revision 1 approved; R4 APPROVED_WITH_CONDITIONS; Human Owner approved W0–W7 and conditionally authorized Gemini; CND-001/CND-002 pre-execution gates open
+**Status:** ACTIVE — Contract #007 Revision 1 approved; R4 APPROVED_WITH_CONDITIONS; CND-001 CLOSED_WITH_OPERATING_RESTRICTIONS by Human Owner on 2026-11-29 (separate DeepSeek R2 challenge waived for this gate only); CND-002 remains the independent pre-execution gate
 
 Phase B was explicitly accepted and closed by the Human Owner on 2026-11-24. Phase C proceeds under Product Definition v0.2.0 and Curriculum Map v0.2. The six lesson groups below follow the canonical curriculum order.
 
@@ -9,7 +9,7 @@ Phase B was explicitly accepted and closed by the Human Owner on 2026-11-24. Pha
 
 | Lesson | Learning area | What the learner will learn | Gate before implementation |
 |---|---|---|---|
-| C1 | **My Day** | Understand and use Overdue, Due Today, Today's Focus and Upcoming, without duplicate task rows, including the Unscheduled section for undated active tasks. | Contract #007 Revision 1; CND-001 recovery copy-test and CND-002 B2 v1 baseline; fresh VC-001 and Prompt #0006 before editing; CND-003/004 implementation/acceptance gates. |
+| C1 | **My Day** | Understand and use Overdue, Due Today, Today's Focus and Upcoming, without duplicate task rows, including the Unscheduled section for undated active tasks. | Contract #007 Revision 1; CND-001 closed with operating restrictions; CND-002 exact B2 v1 baseline still required; fresh VC-001 and Gemini scope acknowledgment before Prompt #0006; CND-003/004 implementation/acceptance gates. |
 | C2 | **My Tasks** | View, create, edit, complete, prioritize, search and filter tasks. | Approve task-state, priority, search/filter behavior and regression criteria. |
 | C3 | **Projects** | Organize tasks into personal projects or work areas. | Resolve DR-003 project-removal behavior before implementation. |
 | C4 | **Templates** | Understand, preview, customize and apply Role Starter Kits. | Resolve DR-004 repeat-application behavior and DR-015 packaging before dependent implementation. |
@@ -49,9 +49,9 @@ These decisions are approved for C1 and must not be treated as pending. Contract
 - [C1 Readiness Contract #006 proposal](../../../projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-006_TASK_CONTRACT_V0.1.yaml)
 - [C1 Implementation Contract #007 proposal](../../../projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-007_TASK_CONTRACT_V0.1.yaml)
 
-**Contract roles are separate:** #006 is an R1 documentation/readiness proposal and remains `DRAFT_NOT_APPROVED`. #007 is the R4 C1 implementation Contract; the Human Owner approved Revision 1 on 2026-11-24, canonical through merged PR #88. On 2026-11-25 the Human Owner designated DeepSeek as read-only AI technical reviewer and ChatGPT as R4 Data Privacy/Security Domain Authority and Prompt Architect; see [R4 review assignment](../../../projects/task-management/phase3.3/reviews/BVC-TM-TC-007_R4_DOMAIN_REVIEW_ASSIGNMENT_2026-11-25.md). DeepSeek's report and ChatGPT's domain decision are pending. Domain review assignment is not domain approval. Post-migration recovery must still be tested and approved, the Human Owner must issue separate explicit execution authorization, and fresh live GAIS/single-writer preflight must pass.
+**Contract roles are separate:** #006 is an R1 documentation/readiness proposal and remains `DRAFT_NOT_APPROVED`. #007 is the R4 C1 implementation Contract; the Human Owner approved Revision 1 on 2026-11-24, canonical through merged PR #88. On 2026-11-25 the Human Owner designated DeepSeek as read-only AI technical reviewer and ChatGPT as R4 Data Privacy/Security Domain Authority and Prompt Architect; see [R4 review assignment](../../../projects/task-management/phase3.3/reviews/BVC-TM-TC-007_R4_DOMAIN_REVIEW_ASSIGNMENT_2026-11-25.md). ChatGPT's R4 domain disposition is `APPROVED_WITH_CONDITIONS` through PR #92. On 2026-11-29 the Human Owner accepted the CND-001 R2 evidence and ChatGPT disposition, closed CND-001 with operating restrictions, and waived the separate DeepSeek R2 challenge for CND-001 only. CND-002 remains the independent pre-execution gate. The conditional Gemini authorization is not effective for source edits until the remaining pre-execution requirements pass.
 
-**Prompt #0006 has not been allocated.** Keep it unallocated until DeepSeek's R4 technical review has been assessed, ChatGPT has recorded the domain-review disposition, the post-migration recovery procedure has been tested and approved, the Human Owner has issued separate explicit execution authorization, and fresh live GAIS preflight has passed. The eventual prompt must follow the Vietnamese-first Prompt Delivery Standard: learner explanation, copy-ready prompt, and post-run review instructions.
+**Prompt #0006 has not been allocated.** CND-001 is closed with operating restrictions. Keep Prompt #0006 unallocated until CND-002 exact B2 v1 validation baseline is approved, fresh read-only GAIS VC-001 passes, and Gemini provides the required read-only scope acknowledgment. The conditional Human Owner execution authorization was already granted for Contract #007 Revision 1; it becomes effective only after these remaining gates and Prompt allocation. The eventual prompt must follow the Vietnamese-first Prompt Delivery Standard: learner explanation, copy-ready prompt, and post-run review instructions.
 
 ## Product and implementation boundaries
 

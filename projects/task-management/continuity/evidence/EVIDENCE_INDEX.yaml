@@ -1,6 +1,6 @@
 evidence_index_version: 0.1.0
 project_id: BVC-TASK-MANAGEMENT
-evidence_status: TASK_003_ACCEPTED_WITH_KNOWN_LIMITATIONS; B1_COMPLETED_ACCEPTED_WITH_KNOWN_LIMITATIONS; B2_CONTRACT_APPROVED; RC003_RC004_PASS; OWNER_CONDITIONAL_EXECUTION_AUTHORIZATION_RECEIVED; RC005_PENDING; B2_EXECUTION_NOT_STARTED
+evidence_status: TASK_003_ACCEPTED_WITH_KNOWN_LIMITATIONS; PHASE_B_CLOSED_WITH_KNOWN_LIMITATIONS; C1_CONTRACT_007_APPROVED; OWNER_CONDITIONAL_EXECUTION_AUTHORIZATION_RECEIVED; CND_001_CLOSED_WITH_OPERATING_RESTRICTIONS; DEEPSEEK_R2_CHALLENGE_WAIVED_FOR_CND_001_ONLY; CND_002_OPEN; RC003_RC004_PASS; RC005_PASS_2026-11-18; PROMPT_0006_NOT_ALLOCATED; C1_GAIS_EXECUTION_NOT_STARTED
 classification_legend:
   REPOSITORY_VERIFIED: Directly checked against current GitHub main or canonical file.
   OWNER_SUPPLIED: Provided by Human Owner in the conversation; binary/source may not be committed.
@@ -295,3 +295,28 @@ evidence:
   artifact_path: "projects/task-management/governance/PHASE3_PRODUCT_UX_DECISION_REGISTER_V0.1.md"
   claim: "The Human Owner approved DR-001 (Upcoming horizon: next 7 calendar days), DR-002 (Today's Focus scoped to the current local calendar date and automatically expires at the next local calendar day), and DR-017 (detect browser IANA timezone on first use and allow user correction). The outcomes are recorded in the canonical Product/UX Decision Register."
   limitations: "This resolves these three Product/UX decisions for C1 only. Contract #006 remains DRAFT_NOT_APPROVED, Prompt #0006 remains NOT_ALLOCATED, and GAIS implementation is not authorized."
+
+
+- evidence_id: BVC-EV-040
+  subject: CND-001 R2 recovery procedure and isolated test report
+  classification: OWNER_SUPPLIED
+  source: projects/task-management/phase3.3/reviews/CND-001_RECOVERY_PROCEDURE_AND_TEST_REPORT_2026-11-27_R2.md
+  observed_at: '2026-11-27'
+  claim: "The R2 report documents 28 PASS / 0 FAIL in an isolated Node.js 22.16.0 / TypeScript 5.8.3 filesystem and VM harness; it describes exact source-derived B2 parser execution, v1 projection checks, preservation of six synthetic task IDs/titles/order and byte-identical preservation of the complete synthetic v2 fixture."
+  limitations: "These are the outcomes documented by the report; this closure synchronization did not rerun the test runner. No live GAIS, real browser Local Storage, real user workspace, code downgrade or Preview recovery was executed. REC-007 does not test application-level C1 no-fallback; REC-014 is a controlled filesystem/child-process interruption, not a browser interruption. The SHA inventory is unsigned."
+
+- evidence_id: BVC-EV-041
+  subject: ChatGPT R4 Domain Authority technical review of CND-001 R2
+  classification: OWNER_SUPPLIED
+  source: projects/task-management/phase3.3/reviews/CND-001_CHATGPT_TECHNICAL_REVIEW_2026-11-27.md
+  observed_at: '2026-11-27'
+  claim: "The Human Owner-designated ChatGPT R4 Data Privacy/Security Domain Authority reviewed the R2 evidence and recorded PASS_WITH_CONDITIONS, with no Critical or High technical defect in the isolated W1 test scope. The review requires Human Owner approval of the procedure and restrictions before formal closure."
+  limitations: "AI-assisted internal domain review only; not professional certification or a third-party audit. No live GAIS or real Local Storage was accessed. The report itself does not close CND-001 or authorize live recovery."
+
+- evidence_id: BVC-EV-042
+  subject: Human Owner CND-001 closure approval and DeepSeek R2 challenge waiver
+  classification: OWNER_SUPPLIED
+  source: projects/task-management/phase3.3/reviews/CND-001_OWNER_CLOSURE_DECISION_2026-11-29.md
+  observed_at: '2026-11-29'
+  claim: "The Human Owner accepted the R2 28/28 PASS reports and ChatGPT R4 Domain Authority PASS_WITH_CONDITIONS as the basis to close CND-001 with operating restrictions, and explicitly waived the separate DeepSeek R2 challenge for CND-001 closure only."
+  limitations: "The waiver is not evidence that DeepSeek completed the R2 challenge. The closure does not authorize real data recovery, v1-key replacement or code downgrade; those actions require separate explicit Owner authorization. CND-002 remains open."

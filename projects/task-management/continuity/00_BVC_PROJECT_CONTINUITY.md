@@ -2,9 +2,9 @@
 
 **Project ID:** `BVC-TASK-MANAGEMENT`  
 **Repository:** https://github.com/donghp/beyond-vibe-coding  
-**Current milestone:** Phase B2 — Save Your Task  
-**Current checkpoint basis:** `main@6910a6b3b667b6695742cf0c80f0f0bc47fcc3df` (base of the unified synchronization PR)  
-**Status:** Contract approved; GAIS B2 implementation NOT_STARTED; live preflight pending.
+**Current milestone:** Phase C1 — My Day  
+**Current checkpoint basis:** `main@2e4dc799e58a1959e12c55ff1c118b578640dc90` (base checkpoint for the 2026-11-29 CND-001 closure synchronization)  
+**Status:** Contract #007 Revision 1 approved; CND-001 CLOSED_WITH_OPERATING_RESTRICTIONS by Human Owner; CND-002 remains the independent pre-execution gate; Prompt #0006 NOT_ALLOCATED; C1 GAIS implementation NOT_STARTED.
 
 ## Bootstrap instruction for any authorized AI executor
 
@@ -64,16 +64,19 @@ Use Source Manifest as navigation only. Verify every source and authority agains
 
 ### 5. Current known state
 
-- Product Definition v0.2.0 is the current approved Product baseline.
-- Formal Phase 3.1 UX acceptance remains OPEN.
-- Phase 3.2 Architecture is accepted as a design baseline only.
-- DR-005 is APPROVED through merged PR #62.
-- B1 / Contract TC-004 / Prompt #0004 is Owner-accepted with known limitations through PR #60; do not reopen or expand its scope.
-- B2 / Contract TC-005 Revision 1 is Owner-approved through merged PR #64.
-- B2 execution is NOT_STARTED. The Contract allows MODIFY `app/page.tsx` only, with a maximum 350-line diff and no new dependency/config/database/Auth/external service.
-- B2 requires live GAIS preflight and a separate Owner execution instruction.
-- GAIS app ID reported by the Owner: `ca589018-617d-4919-bbe2-6b9c588ccd85`. Verify it in the live workspace before acting.
-- Do not claim GAIS source parity, local sync, build/lint/E2E or storage runtime behavior without direct evidence.
+- Product Definition v0.2.0 is the current Product Owner-approved baseline on `main`.
+- Phase 3.2 Architecture is accepted as a design baseline only; formal Phase 3.1 UX Acceptance remains OPEN.
+- Phase A A1–A4 is completed. Phase B B1–B4 was explicitly accepted and closed by the Human Owner on 2026-11-24, with known evidence limitations preserved.
+- Phase C — Make It Useful Every Day is ACTIVE; current milestone is C1 — My Day.
+- DR-001, DR-002, DR-017 and DR-020 are Owner-approved and canonical.
+- Contract #007 Revision 1 is Owner-approved and canonical on `main` through PR #88. Its scope remains `app/page.tsx` only, one modified file, maximum 500 diff lines, with the existing exclusions.
+- R4 roles: DeepSeek is designated read-only technical reviewer; ChatGPT is the Owner-designated R4 Data Privacy/Security Domain Authority and Prompt Architect; Gemini is the conditional executor; the Human Owner retains final authority. ChatGPT's R4 disposition is `APPROVED_WITH_CONDITIONS` through PR #92.
+- The Human Owner-approved C1 W0–W7 roadmap, conditional Gemini authorization, and CND-003/CND-004 gate split were published through PR #93.
+- **CND-001 is CLOSED_WITH_OPERATING_RESTRICTIONS by explicit Human Owner decision on 2026-11-29.** The Owner accepted the R2 reports documenting 28/28 PASS and ChatGPT's R4 `PASS_WITH_CONDITIONS` disposition, and waived the separate DeepSeek R2 challenge for CND-001 closure only. The waiver is not a claim that DeepSeek completed the R2 challenge.
+- CND-001 closure is limited to the isolated-copy recovery procedure and its evidence. It does not authorize live recovery. Any actual v1-key replacement or B2 code downgrade requires separate explicit action-level Owner authorization. After a downgrade, B2 remains inspection-only until a separately approved reconciliation plan exists.
+- **CND-002 remains OPEN and is the independent pre-execution blocker.** CND-003/004 remain implementation/acceptance gates; CND-005 remains HOLD; CND-006 remains a pre-acceptance gate.
+- Prompt #0006 remains `NOT_ALLOCATED`. Fresh read-only GAIS VC-001 and Gemini scope acknowledgment are required after CND-002 passes and before any source edit.
+- GAIS C1 implementation remains NOT_STARTED. Do not infer live GAIS source, Local Storage or single-writer verification from the existence of the app URL or a Preview screenshot.
 
 ### 6. GitHub / GAIS separation
 
