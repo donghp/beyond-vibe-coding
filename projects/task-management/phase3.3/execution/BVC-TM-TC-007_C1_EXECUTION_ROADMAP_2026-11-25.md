@@ -345,3 +345,36 @@ Stop and return to Human Owner if:
 - No live GAIS, real browser Local Storage, real user workspace or code downgrade was accessed or modified. Any real v1-key replacement and B2 code downgrade still require separate explicit action-level Owner authorization. Post-downgrade B2 remains inspection-only until a separately approved reconciliation plan exists.
 - W1 is complete for the isolated-copy evidence and Owner-approval scope. **W2 / CND-002 is now the next independent pre-execution gate and continues to block Gemini source edits.**
 
+
+
+## W2 / CND-002 Fast-track closure addendum — 2026-11-29
+
+**Status:** `CLOSED — OWNER-APPROVED B2 V1 VALIDATION BASELINE`.
+
+- The exact baseline and expected-outcome migration matrix are published in `../reviews/CND-002_B2_V1_VALIDATION_BASELINE_AND_MIGRATION_MATRIX_2026-11-29.md`.
+- The Human Owner approved the baseline and the Fast-track path in `../reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md`.
+- CND-001 R2 source provenance and source-extracted B2 parser evidence are reused. No duplicate 28-test rerun was required or performed for CND-002. The matrix is a test specification, not a test execution report.
+- The Owner explicitly waived the separate DeepSeek R2 challenge for CND-002 only. DeepSeek review is not claimed. This waiver is independent from the earlier CND-001-only waiver.
+- Frozen compatibility rules: `workspaceId` follows the UUID validation in the actual B2 parser; historical task IDs are non-empty unique strings and need not be UUIDs; titles are non-empty and trimmed; exact envelope/data keys, JSON types and empty unused collections are as stated in the baseline.
+- Migration preserves `workspaceId`, every historical task ID/title and task order; assigns `status: todo` and `priority: normal`; omits `due_date` and `focus_date`.
+
+### Fast-track W3/W4 operational sequence
+
+The Human Owner authorizes combining W3/W4 administrative handoffs; do not create separate approval cycles for their paperwork. The following execution controls remain mandatory and sequential:
+
+1. Fresh read-only VC-001 on the exact live GAIS app: verify app ID; read current `app/page.tsx`; record source fingerprint and reconcile against the 2026-11-25 export; inspect Local Storage v1 read-only; confirm no dirty editor state and single writer.
+2. Gemini read-only acknowledgment of exact application identity, one-file scope, unchanged diff budget and stop conditions.
+3. Only after both VC-001 and Gemini scope acknowledgment are PASS may ChatGPT allocate and issue Prompt #0006. Prompt #0006 must include all Contract #007 requirements and CND-003/CND-004.
+4. No source edits before Prompt #0006 is issued.
+
+### Downstream conditions retained
+
+- **CND-003 / CND-004:** Mandatory implementation invariants and acceptance/verification; not separate pre-execution gates and not waived.
+- **CND-005:** Remains `HOLD`; do not edit, move, delete or newly distribute either public Context Pack/Prompt asset.
+- **CND-006:** Collect VC-002 through VC-011 and their actual evidence as one consolidated post-implementation package. This package remains mandatory before C1 acceptance. No planned/unrun check may be reported PASS.
+- **Prompt #0006:** `NOT_ALLOCATED` until VC-001 and Gemini scope acknowledgment pass.
+- **GAIS C1 implementation:** `NOT_STARTED`; no live GAIS preflight or source modification is represented by this addendum.
+
+### Contract change-budget clarification
+
+Contract #007 Revision 1 remains unchanged and sets a maximum of **500 total diff lines** for the single permitted `app/page.tsx` modification. The separate reference to a 5,000-line ceiling in the Owner's approval does not change the Contract because the Owner also expressly required Contract #007 to remain unchanged. The stricter 500-line limit remains effective unless a separate approved Contract change authorizes otherwise.
