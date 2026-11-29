@@ -74,8 +74,8 @@ Use Source Manifest as navigation only. Verify every source and authority agains
 - The Human Owner-approved C1 W0–W7 roadmap, conditional Gemini authorization, and CND-003/CND-004 gate split were published through PR #93.
 - **CND-001 is CLOSED_WITH_OPERATING_RESTRICTIONS by explicit Human Owner decision on 2026-11-29.** The Owner accepted the R2 reports documenting 28/28 PASS and ChatGPT's R4 `PASS_WITH_CONDITIONS` disposition, and waived the separate DeepSeek R2 challenge for CND-001 closure only. The waiver is not a claim that DeepSeek completed the R2 challenge.
 - CND-001 closure is limited to the isolated-copy recovery procedure and its evidence. It does not authorize live recovery. Any actual v1-key replacement or B2 code downgrade requires separate explicit action-level Owner authorization. After a downgrade, B2 remains inspection-only until a separately approved reconciliation plan exists.
-- **CND-002 remains OPEN and is the independent pre-execution blocker.** CND-003/004 remain implementation/acceptance gates; CND-005 is CLOSED by the Owner-approved public classification (R4-004 runtime reachability NOT_VERIFIED); CND-006 remains a pre-acceptance gate.
-- Prompt #0006 remains `NOT_ALLOCATED`. Fresh read-only GAIS VC-001 and Gemini scope acknowledgment are required after CND-002 passes and before any source edit.
+- **CND-002 is CLOSED — OWNER-APPROVED BASELINE as of 2026-11-29.** CND-003/004 remain implementation/acceptance gates; CND-005 is CLOSED by the Owner-approved public classification (R4-004 runtime reachability NOT_VERIFIED); CND-006 remains a pre-acceptance gate.
+- Prompt #0006 remains `NOT_ALLOCATED`. Fresh read-only GAIS VC-001 and Gemini scope acknowledgment are the remaining pre-execution steps before Prompt #0006 allocation and any source edit.
 - GAIS C1 implementation remains NOT_STARTED. Do not infer live GAIS source, Local Storage or single-writer verification from the existence of the app URL or a Preview screenshot.
 
 ### 6. GitHub / GAIS separation
