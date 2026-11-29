@@ -10,14 +10,14 @@
     "default_branch": "main"
   },
   "baseline": {
-    "source_commit": "117390f4228ec8dce12ef183dec3c752efc63e02",
+    "source_commit": "b92e3f2ce40aba5b9e56a7dcaa07795bc0044060",
     "working_tree_status": "UNKNOWN; live local Windows worktrees and GAIS workspace were not inspected during the Contract #007 approval synchronization.",
     "pre_existing_changes_ref": "The last observed local worktree outputs predate PRs #50–#53. C:\\\\beyond-vibe-coding-a4-evidence was owner-reported clean at 202e780 before later merges, but its current HEAD/status after PR #53 is NOT_VERIFIED. C:\\\\beyond-vibe-coding remains a separate DIRTY linked worktree with one modified continuity Markdown file, two untracked A1 screenshots, six stash entries and other linked worktrees from the last owner-supplied output. Preserve all local-only content; do not reset, clean, pop stashes or overwrite it."
   },
   "current_milestone": {
     "milestone_id": "BVC-TM-PHASE-C1-MY-DAY",
     "title": "Phase C1 — My Day",
-    "status": "PHASE_B_CLOSED_BY_HUMAN_OWNER_2026-11-24; PHASE_C_ACTIVE; C1_CONTRACT_007_REV1_OWNER_APPROVED; R4_APPROVED_WITH_CONDITIONS; CND_001_CLOSED_WITH_OPERATING_RESTRICTIONS_BY_OWNER_2026-11-29; CND_002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; DEEPSEEK_R2_CHALLENGE_WAIVED_FOR_CND_001_AND_CND_002_ONLY; VC_001_FRESH_READ_ONLY_PREFLIGHT_PENDING; GEMINI_SCOPE_ACK_PENDING; CND_003_CND_004_IMPLEMENTATION_ACCEPTANCE_GATES; CND_005_HOLD; CND_006_CONSOLIDATED_POST_IMPLEMENTATION_PRE-ACCEPTANCE_VERIFICATION; PROMPT_0006_NOT_ALLOCATED; GAIS_IMPLEMENTATION_NOT_STARTED"
+    "status": "PHASE_B_CLOSED_BY_HUMAN_OWNER_2026-11-24; PHASE_C_ACTIVE; C1_CONTRACT_007_REV1_OWNER_APPROVED; R4_APPROVED_WITH_CONDITIONS; CND_001_CLOSED_WITH_OPERATING_RESTRICTIONS_BY_OWNER_2026-11-29; CND_002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; DEEPSEEK_R2_CHALLENGE_WAIVED_FOR_CND_001_AND_CND_002_ONLY; VC_001_FRESH_READ_ONLY_PREFLIGHT_PENDING; GEMINI_SCOPE_ACK_PENDING; CND_003_CND_004_IMPLEMENTATION_ACCEPTANCE_GATES; CND_005_CLOSED_OWNER_APPROVED_PUBLIC_CLASSIFICATION_2026-11-29; R4_004_RUNTIME_REACHABILITY_NOT_VERIFIED; CND_006_CONSOLIDATED_POST_IMPLEMENTATION_PRE-ACCEPTANCE_VERIFICATION; PROMPT_0006_NOT_ALLOCATED; GAIS_IMPLEMENTATION_NOT_STARTED"
   },
   "current_objectives": [
     "GitHub main is the canonical source for BVC repository governance, project/product/UX/architecture records, Contracts, Prompts, Practical Labs, continuity and evidence.",
@@ -580,14 +580,14 @@
       "title": "Phase C1 — My Day: Implement Date-Aware Daily View",
       "status": "APPROVED",
       "owner": "Human Owner retains final governance and acceptance authority; Gemini has conditional action-level execution authorization for Contract #007 Rev1; ChatGPT coordinates, authors Prompt #0006 and acts as R4 Domain Authority; DeepSeek remains read-only technical reviewer.",
-      "execution_status": "NOT_STARTED; HUMAN_OWNER_AUTHORIZATION_GRANTED_CONDITIONALLY_2026-11-25; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS_2026-11-29; CND-002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; VC-001_NOT_RUN; GEMINI_SCOPE_ACK_PENDING; PROMPT_0006_NOT_ALLOCATED",
+      "execution_status": "NOT_STARTED; HUMAN_OWNER_AUTHORIZATION_GRANTED_CONDITIONALLY_2026-11-25; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS_2026-11-29; CND-002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; VC-001_NOT_RUN; GEMINI_SCOPE_ACK_PENDING; PROMPT_0006_NOT_ALLOCATED; CND-005_OWNER_PUBLIC_CLASSIFICATION_APPROVED_2026-11-29",
       "risk_level": "R4",
       "contract_path": "projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-007_TASK_CONTRACT_V0.1.yaml",
-      "publication_status": "CONTRACT_APPROVAL_CANONICAL_PR_88; R4_ASSIGNMENT_CANONICAL_PR_89; R4_DECISION_CANONICAL_PR_92; OWNER_AUTHORIZATION_AND_GATE_SPLIT_CANONICAL_PR_93; C1_ROADMAP_CANONICAL_PR_93; CND_002_BASELINE_AND_FAST_TRACK_DECISION_RECORDED_IN_CURRENT_SYNC",
+      "publication_status": "CONTRACT_APPROVAL_CANONICAL_PR_88; R4_ASSIGNMENT_CANONICAL_PR_89; R4_DECISION_CANONICAL_PR_92; OWNER_AUTHORIZATION_AND_GATE_SPLIT_CANONICAL_PR_93; C1_ROADMAP_CANONICAL_PR_93; CND_002_BASELINE_AND_FAST_TRACK_DECISION_RECORDED_IN_CURRENT_SYNC; CND_005_OWNER_PUBLIC_CLASSIFICATION_PROPOSED_IN_CURRENT_PR",
       "proposal_reference": "projects/task-management/phase3.3/execution/BVC-TM-TC-007_OWNER_GATE_SPLIT_AND_EXECUTION_AUTHORIZATION_2026-11-25.md",
-      "next_action": "CND-001 and CND-002 are closed. Next: perform fresh read-only GAIS VC-001 on the exact live application, reconcile the current app/page.tsx fingerprint against the 2026-11-25 export, inspect Local Storage v1 without writing, and confirm no dirty editor state/single writer. Obtain Gemini's read-only scope acknowledgment. Once both PASS, combine W3/W4 preparation, allocate and issue Prompt #0006 with CND-003/004 requirements. CND-005 remains HOLD; CND-006 is one consolidated post-implementation verification package before Owner acceptance.",
+      "next_action": "CND-001 and CND-002 are closed. Next: perform fresh read-only GAIS VC-001 on the exact live application, reconcile the current app/page.tsx fingerprint against the 2026-11-25 export, inspect Local Storage v1 without writing, and confirm no dirty editor state/single writer. Obtain Gemini's read-only scope acknowledgment. Once both PASS, combine W3/W4 preparation, allocate and issue Prompt #0006 with CND-003/004 requirements. CND-005 is CLOSED by Owner-approved public classification; CHATGPT-R4-004 runtime reachability remains NOT_VERIFIED; CND-006 is one consolidated post-implementation verification package before Owner acceptance.",
       "owner_approval_reference": "Human Owner explicitly approved BVC-TM-TC-007 Revision 1 on 2026-11-24; canonical via merged PR #88.",
-      "r4_domain_approval_status": "APPROVED_WITH_CONDITIONS; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS; CND-002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; CND-003_CND-004_IMPLEMENTATION_ACCEPTANCE_GATES; CND-005_HOLD; CND-006_CONSOLIDATED_PRE-ACCEPTANCE_VERIFICATION",
+      "r4_domain_approval_status": "APPROVED_WITH_CONDITIONS; CND-001_CLOSED_WITH_OPERATING_RESTRICTIONS; CND-002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; CND-003_CND-004_IMPLEMENTATION_ACCEPTANCE_GATES; CND-005_CLOSED_OWNER_PUBLIC_CLASSIFICATION_2026-11-29; R4-004_RUNTIME_REACHABILITY_NOT_VERIFIED; CND-006_CONSOLIDATED_PRE-ACCEPTANCE_VERIFICATION",
       "recovery_verification_status": "PASS_WITH_CONDITIONS; CND-001_OWNER_APPROVED_CLOSED_2026-11-29; LIVE_RECOVERY_NOT_EXECUTED",
       "execution_authorization": "HUMAN_OWNER_GRANTED_CONDITIONALLY_2026-11-25; CND-001_AND_CND-002_CLOSED; EFFECTIVE_FOR_SOURCE_EDIT_ONLY_AFTER_FRESH_VC-001_PASS_AND_GEMINI_SCOPE_ACK_AND_PROMPT_0006_ISSUED; CND-003/004_MANDATORY; NO_EDIT_BEFORE_REMAINING_GATES",
       "r4_technical_reviewer": "DeepSeek",
@@ -604,8 +604,7 @@
         "Gemini read-only scope acknowledgment for the exact app, app/page.tsx-only scope, unchanged Contract #007 diff limit and stop conditions; must PASS before Prompt #0006 allocation."
       ],
       "r4_additional_conditions": [
-        "CND-005 — classify public static Context Pack/Prompt assets; exposure NOT_VERIFIED",
-        "CND-006 — gather VC verification evidence; build/lint/runtime remain NOT_VERIFIED"
+        "CHATGPT-R4-004 — current-origin runtime exposure remains NOT_VERIFIED; CND-006 — post-implementation verification evidence"
       ],
       "execution_roadmap_reference": "projects/task-management/phase3.3/execution/BVC-TM-TC-007_C1_EXECUTION_ROADMAP_2026-11-25.md",
       "execution_authorization_reference": "projects/task-management/phase3.3/execution/BVC-TM-TC-007_OWNER_GATE_SPLIT_AND_EXECUTION_AUTHORIZATION_2026-11-25.md",
@@ -613,9 +612,7 @@
         "CND-003 — truthful storage error UI; distinct error state and beginner-safe guidance, verified in Preview",
         "CND-004 — safe migration failure invariant; no fallback from invalid v2, no automatic v2 deletion or v1 overwrite, no false save-success; verified by migration failure tests"
       ],
-      "r4_hold_conditions": [
-        "CND-005 — HOLD public static Context Pack/Prompt assets; no edit/move/delete/new distribution; exposure NOT_VERIFIED"
-      ],
+      "r4_hold_conditions": [],
       "r4_pre_acceptance_conditions": [
         "CND-006 — VC evidence and actual build/lint/type/runtime outputs"
       ],
