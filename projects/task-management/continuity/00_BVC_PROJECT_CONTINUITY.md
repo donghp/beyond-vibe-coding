@@ -108,3 +108,15 @@ Machine automation records Git facts only. It never infers semantic approval, ex
 Before continuing, provide a Vietnamese report with live main SHA, relevant open PRs, current B1/B2 status, active Contract and Prompt, GAIS/source sync status, evidence limitations, checks actually run, blockers, and exactly one next permitted action. Ask the Human Owner to confirm/correct the understanding when required by the Global Bootstrap.
 
 **Security:** Never include API keys, tokens, passwords, private customer information or confidential data in prompts, logs, evidence or continuity records.
+
+
+## C1 latest governance checkpoint — 2026-11-29 (CND-002 Fast-track)
+
+- CND-001: `CLOSED_WITH_OPERATING_RESTRICTIONS` by Human Owner decision; live recovery remains unauthorized.
+- CND-002: `CLOSED — OWNER-APPROVED BASELINE` using the exact source-derived B2 v1 `parseWorkspace` rules. The R2 source/parser evidence was reused; no duplicate 28-test run was performed. The separate DeepSeek R2 challenge was waived for CND-002 only; DeepSeek review is not claimed.
+- Baseline: `projects/task-management/phase3.3/reviews/CND-002_B2_V1_VALIDATION_BASELINE_AND_MIGRATION_MATRIX_2026-11-29.md`.
+- Owner decision: `projects/task-management/phase3.3/reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md`.
+- Remaining pre-execution steps: fresh read-only GAIS VC-001, then Gemini read-only scope acknowledgment. Prompt #0006 remains `NOT_ALLOCATED` until both pass.
+- CND-003/004: mandatory Prompt #0006 implementation/acceptance requirements. CND-005: `HOLD`. CND-006: consolidated post-implementation verification required before C1 acceptance.
+- Contract #007 Revision 1 is unchanged. Its maximum 500-line diff budget for the single `app/page.tsx` file remains effective; the requested 5,000-line ceiling does not amend it.
+- GAIS C1 implementation remains `NOT_STARTED`; no live preflight or source edit is claimed in this governance synchronization.
