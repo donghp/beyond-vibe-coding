@@ -1,6 +1,6 @@
 evidence_index_version: 0.1.0
 project_id: BVC-TASK-MANAGEMENT
-evidence_status: TASK_003_ACCEPTED_WITH_KNOWN_LIMITATIONS; PHASE_B_CLOSED_WITH_KNOWN_LIMITATIONS; C1_CONTRACT_007_APPROVED; OWNER_CONDITIONAL_EXECUTION_AUTHORIZATION_RECEIVED; CND_001_CLOSED_WITH_OPERATING_RESTRICTIONS; DEEPSEEK_R2_CHALLENGE_WAIVED_FOR_CND_001_ONLY; CND_002_OPEN; RC003_RC004_PASS; RC005_PASS_2026-11-18; PROMPT_0006_NOT_ALLOCATED; C1_GAIS_EXECUTION_NOT_STARTED
+evidence_status: TASK_003_ACCEPTED_WITH_KNOWN_LIMITATIONS; PHASE_B_CLOSED_WITH_KNOWN_LIMITATIONS; C1_CONTRACT_007_APPROVED; OWNER_CONDITIONAL_EXECUTION_AUTHORIZATION_RECEIVED; CND_001_CLOSED_WITH_OPERATING_RESTRICTIONS; DEEPSEEK_R2_CHALLENGE_WAIVED_FOR_CND_001_ONLY; CND_002_CLOSED_OWNER_APPROVED_BASELINE_2026-11-29; CND_002_DEEPSEEK_R2_CHALLENGE_WAIVED_FOR_CND_002_ONLY; VC001_NOT_RUN; GEMINI_SCOPE_ACK_PENDING; RC003_RC004_PASS; RC005_PASS_2026-11-18; PROMPT_0006_NOT_ALLOCATED; C1_GAIS_EXECUTION_NOT_STARTED
 classification_legend:
   REPOSITORY_VERIFIED: Directly checked against current GitHub main or canonical file.
   OWNER_SUPPLIED: Provided by Human Owner in the conversation; binary/source may not be committed.
@@ -319,4 +319,19 @@ evidence:
   source: projects/task-management/phase3.3/reviews/CND-001_OWNER_CLOSURE_DECISION_2026-11-29.md
   observed_at: '2026-11-29'
   claim: "The Human Owner accepted the R2 28/28 PASS reports and ChatGPT R4 Domain Authority PASS_WITH_CONDITIONS as the basis to close CND-001 with operating restrictions, and explicitly waived the separate DeepSeek R2 challenge for CND-001 closure only."
-  limitations: "The waiver is not evidence that DeepSeek completed the R2 challenge. The closure does not authorize real data recovery, v1-key replacement or code downgrade; those actions require separate explicit Owner authorization. CND-002 remains open."
+  limitations: "The waiver is not evidence that DeepSeek completed the R2 challenge. The closure does not authorize real data recovery, v1-key replacement or code downgrade; those actions require separate explicit Owner authorization. CND-002 was subsequently closed by separate Owner approval of the B2 v1 Validation Baseline; see CND-002 approval and baseline records."
+
+- evidence_id: BVC-EV-043
+  subject: CND-002 — source-derived B2 v1 Validation Baseline and migration matrix
+  classification: REPOSITORY_VERIFIED
+  source: projects/task-management/phase3.3/reviews/CND-002_B2_V1_VALIDATION_BASELINE_AND_MIGRATION_MATRIX_2026-11-29.md
+  observed_at: '2026-11-29'
+  claim: "The exact B2 v1 storage key, envelope, exact top-level/data keys, UUID workspaceId rule, historical task ID non-empty/unique string rule (not UUID-only), trimmed non-empty title rule, empty collection constraints, failure behavior and expected migration matrix are recorded from the source-extracted B2 parseWorkspace evidence and accepted B2 Context Pack/Prompt #0005. The Owner approved this baseline and CND-002 is CLOSED."
+  limitations: "The migration matrix specifies expected outcomes; it is not a newly executed CND-002 test report. CND-001 R2 source/parser evidence was reused, and no duplicate 28-test run was performed. No fresh live GAIS VC-001 was performed."
+- evidence_id: BVC-EV-044
+  subject: Human Owner CND-002 Fast-track approval and DeepSeek R2 challenge waiver
+  classification: OWNER_SUPPLIED
+  source: projects/task-management/phase3.3/reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md
+  observed_at: '2026-11-29'
+  claim: "The Human Owner approved and closed CND-002, waived the separate DeepSeek R2 challenge for CND-002 only, approved combining W3/W4 after fresh VC-001 and Gemini scope acknowledgment, kept CND-003/004 mandatory, CND-005 on HOLD and CND-006 as consolidated post-implementation verification."
+  limitations: "DeepSeek review is not claimed. Prompt #0006 remains NOT_ALLOCATED until VC-001 and Gemini scope acknowledgment pass. Contract #007 Revision 1 remains unchanged, so its stricter 500-line diff limit remains effective; no 5,000-line limit is in force."
