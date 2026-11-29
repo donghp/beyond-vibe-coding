@@ -187,7 +187,7 @@ The Owner decision and Fast-track sequence are recorded at:
 
 **Explicit waiver:** The Human Owner waived the separate DeepSeek R2 challenge for CND-002 only. This is not a claim that DeepSeek reviewed or approved the baseline. The CND-001 waiver remains separately scoped to CND-001. The waiver does not affect the planned post-implementation read-only technical challenge or any acceptance criteria.
 
-**Gate effect:** CND-002 is `CLOSED — OWNER-APPROVED BASELINE`. CND-001 remains `CLOSED_WITH_OPERATING_RESTRICTIONS`. CND-003/004 remain mandatory Prompt #0006 implementation/acceptance requirements. CND-005 remains `HOLD`. CND-006 is consolidated post-implementation verification and remains a pre-acceptance gate.
+**Gate effect at the time of the CND-002 decision:** CND-002 is `CLOSED — OWNER-APPROVED BASELINE`. CND-001 remains `CLOSED_WITH_OPERATING_RESTRICTIONS`. CND-003/004 remain mandatory Prompt #0006 implementation/acceptance requirements. CND-005 was still `HOLD` at that point; its later status is superseded by the Human Owner's CND-005 classification addendum in §11. CND-006 is consolidated post-implementation verification and remains a pre-acceptance gate.
 
 **Fast-track effect:** W3/W4 administrative preparation may be combined. Fresh read-only VC-001 and Gemini's read-only scope acknowledgment remain mandatory. Only after both pass may Prompt #0006 be allocated/issued. Until then Prompt #0006 remains `NOT_ALLOCATED`, GAIS C1 implementation remains `NOT_STARTED`, and no source edit is permitted.
 
