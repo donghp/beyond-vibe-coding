@@ -86,9 +86,9 @@ CND-003 and CND-004 are split into implementation and acceptance gates by the Hu
 
 CND-004 is a design invariant from the beginning of implementation; the final behavior is proven at acceptance. Any prompt or Gemini plan that omits this invariant is rejected before execution.
 
-### Distribution HOLD
+### Public asset classification — Owner approved
 
-CND-005 remains HOLD. Do not edit, move, delete or newly distribute the two Context Pack / Prompt files under `public/assets/aistudio/`. Runtime exposure is `NOT_VERIFIED`. Any public/production-like distribution requires a separate classification decision. This is not an excuse to exceed Contract #007's scope.
+CND-005 is CLOSED as a classification control by the Human Owner's 2026-11-29 approval of Option A. Prompt #0005 is public learner-facing canonical material; the Context Pack attachment is a public historical copy, non-authoritative. Preserve both exact assets unchanged; no edit, rename, deletion or move is authorized under Contract #007. Runtime reachability on the current GAIS origin remains `NOT_VERIFIED` under R4-004 and requires a separate read-only HTTP check.
 
 ### Post-implementation verification
 
@@ -103,7 +103,7 @@ CND-006 and all Contract verification checks remain required. Tests not executed
 Tasks:
 - W0.1 Publish the Human Owner's conditional Gemini Execution Authorization record.
 - W0.2 Publish the Owner-approved CND-003/CND-004 gate split without editing Contract #007.
-- W0.3 Record CND-005 as HOLD / no new distribution; keep exposure NOT_VERIFIED.
+- W0.3 Record the Owner-approved CND-005 classification; preserve the exact files unchanged and keep current-origin reachability NOT_VERIFIED under R4-004.
 - W0.4 Update Project State, Task Execution Register, Prompt Register, Source Manifest and Handoff Log.
 - W0.5 Run repository synchronization and continuity validation workflows.
 - W0.6 Verify the merge commit and canonical Project State.
@@ -183,7 +183,7 @@ Tasks:
 - W3.2 Record CND-001 and CND-002 as closed only with actual evidence and Domain Authority review.
 - W3.3 Carry CND-003 as required UI implementation/acceptance condition.
 - W3.4 Carry CND-004 as required safe-migration invariant and acceptance test.
-- W3.5 Keep CND-005 on HOLD; do not include file moves or removals in the implementation prompt.
+- W3.5 Carry the approved CND-005 classification into governance; do not include file edits, moves, or removals in Contract #007 or Prompt #0006.
 - W3.6 Define CND-006 verification outputs.
 - W3.7 Issue a gate-status addendum; do not claim all R4 conditions closed before implementation evidence exists.
 
@@ -274,7 +274,7 @@ Tasks:
 - W7.1 ChatGPT performs final diff/scope review.
 - W7.2 DeepSeek performs a read-only post-implementation technical challenge.
 - W7.3 ChatGPT reassesses R4 domain conditions CND-003/004 and evidence.
-- W7.4 Confirm CND-005 remains held and no distribution occurred.
+- W7.4 Record read-only current-origin reachability evidence for the two approved public assets if a current Preview/published origin is available; keep R4-004 NOT_VERIFIED until the request/response evidence is recorded.
 - W7.5 Prepare acceptance report mapping every AC/VC to evidence.
 - W7.6 Human Owner tests the GAIS Preview and accepts/rejects.
 - W7.7 Only after acceptance, update Project State, Task Execution Register, Lesson Status, Evidence Index, Source Manifest and Handoff Log.
@@ -325,7 +325,7 @@ Stop and return to Human Owner if:
 - CND-002: OPEN; pre-execution blocker.
 - CND-003: implementation and acceptance gate.
 - CND-004: mandatory implementation invariant and acceptance/verification gate.
-- CND-005: HOLD; exposure NOT_VERIFIED; do not change/distribute.
+- CND-005: CLOSED — OWNER-APPROVED PUBLIC CLASSIFICATION; R4-004 runtime reachability NOT_VERIFIED; keep exact asset files unchanged.
 - CND-006: verification evidence pending.
 - Prompt #0006: NOT_ALLOCATED.
 - GAIS source: no new changes.
@@ -370,7 +370,7 @@ The Human Owner authorizes combining W3/W4 administrative handoffs; do not creat
 ### Downstream conditions retained
 
 - **CND-003 / CND-004:** Mandatory implementation invariants and acceptance/verification; not separate pre-execution gates and not waived.
-- **CND-005:** Remains `HOLD`; do not edit, move, delete or newly distribute either public Context Pack/Prompt asset.
+- **CND-005:** `CLOSED — OWNER-APPROVED PUBLIC CLASSIFICATION`; Prompt #0005 is public learner-facing canonical material and the Context Pack attachment is a public historical non-authoritative copy. Preserve the exact assets unchanged; R4-004 runtime reachability remains `NOT_VERIFIED`.
 - **CND-006:** Collect VC-002 through VC-011 and their actual evidence as one consolidated post-implementation package. This package remains mandatory before C1 acceptance. No planned/unrun check may be reported PASS.
 - **Prompt #0006:** `NOT_ALLOCATED` until VC-001 and Gemini scope acknowledgment pass.
 - **GAIS C1 implementation:** `NOT_STARTED`; no live GAIS preflight or source modification is represented by this addendum.
@@ -378,3 +378,8 @@ The Human Owner authorizes combining W3/W4 administrative handoffs; do not creat
 ### Contract change-budget clarification
 
 Contract #007 Revision 1 remains unchanged and sets a maximum of **500 total diff lines** for the single permitted `app/page.tsx` modification. The separate reference to a 5,000-line ceiling in the Owner's approval does not change the Contract because the Owner also expressly required Contract #007 to remain unchanged. The stricter 500-line limit remains effective unless a separate approved Contract change authorizes otherwise.
+
+
+### CND-005 Owner classification addendum — 2026-11-29
+
+The Human Owner approved Option A. The Prompt #0005 attachment is `PUBLIC_LEARNER_FACING_CANONICAL_MATERIAL`; the Context Pack attachment is `PUBLIC_HISTORICAL_ATTACHMENT_COPY — NON_AUTHORITATIVE`. The exact two files remain unchanged. CND-005 is closed as a classification control; current GAIS runtime reachability is a separate R4-004 observation and remains `NOT_VERIFIED` until verified by read-only HTTP request(s). This does not change Contract #007 or the remaining VC-001 / Gemini scope acknowledgment / Prompt #0006 prerequisites.

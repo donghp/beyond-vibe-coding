@@ -74,8 +74,8 @@ Use Source Manifest as navigation only. Verify every source and authority agains
 - The Human Owner-approved C1 W0–W7 roadmap, conditional Gemini authorization, and CND-003/CND-004 gate split were published through PR #93.
 - **CND-001 is CLOSED_WITH_OPERATING_RESTRICTIONS by explicit Human Owner decision on 2026-11-29.** The Owner accepted the R2 reports documenting 28/28 PASS and ChatGPT's R4 `PASS_WITH_CONDITIONS` disposition, and waived the separate DeepSeek R2 challenge for CND-001 closure only. The waiver is not a claim that DeepSeek completed the R2 challenge.
 - CND-001 closure is limited to the isolated-copy recovery procedure and its evidence. It does not authorize live recovery. Any actual v1-key replacement or B2 code downgrade requires separate explicit action-level Owner authorization. After a downgrade, B2 remains inspection-only until a separately approved reconciliation plan exists.
-- **CND-002 remains OPEN and is the independent pre-execution blocker.** CND-003/004 remain implementation/acceptance gates; CND-005 remains HOLD; CND-006 remains a pre-acceptance gate.
-- Prompt #0006 remains `NOT_ALLOCATED`. Fresh read-only GAIS VC-001 and Gemini scope acknowledgment are required after CND-002 passes and before any source edit.
+- **CND-002 is CLOSED — OWNER-APPROVED BASELINE as of 2026-11-29.** CND-003/004 remain implementation/acceptance gates; CND-005 is CLOSED by the Owner-approved public classification (R4-004 runtime reachability NOT_VERIFIED); CND-006 remains a pre-acceptance gate.
+- Prompt #0006 remains `NOT_ALLOCATED`. Fresh read-only GAIS VC-001 and Gemini scope acknowledgment are the remaining pre-execution steps before Prompt #0006 allocation and any source edit.
 - GAIS C1 implementation remains NOT_STARTED. Do not infer live GAIS source, Local Storage or single-writer verification from the existence of the app URL or a Preview screenshot.
 
 ### 6. GitHub / GAIS separation
@@ -117,6 +117,11 @@ Before continuing, provide a Vietnamese report with live main SHA, relevant open
 - Baseline: `projects/task-management/phase3.3/reviews/CND-002_B2_V1_VALIDATION_BASELINE_AND_MIGRATION_MATRIX_2026-11-29.md`.
 - Owner decision: `projects/task-management/phase3.3/reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md`.
 - Remaining pre-execution steps: fresh read-only GAIS VC-001, then Gemini read-only scope acknowledgment. Prompt #0006 remains `NOT_ALLOCATED` until both pass.
-- CND-003/004: mandatory Prompt #0006 implementation/acceptance requirements. CND-005: `HOLD`. CND-006: consolidated post-implementation verification required before C1 acceptance.
+- CND-003/004: mandatory Prompt #0006 implementation/acceptance requirements. CND-005: `CLOSED — OWNER-APPROVED PUBLIC CLASSIFICATION`; R4-004 runtime reachability remains `NOT_VERIFIED`. CND-006: consolidated post-implementation verification required before C1 acceptance.
 - Contract #007 Revision 1 is unchanged. Its maximum 500-line diff budget for the single `app/page.tsx` file remains effective; the requested 5,000-line ceiling does not amend it.
 - GAIS C1 implementation remains `NOT_STARTED`; no live preflight or source edit is claimed in this governance synchronization.
+
+
+### CND-005 Owner decision — 2026-11-29
+
+The Human Owner approved Option A: Prompt #0005 attachment = `PUBLIC_LEARNER_FACING_CANONICAL_MATERIAL`; Context Pack attachment = `PUBLIC_HISTORICAL_ATTACHMENT_COPY — NON_AUTHORITATIVE`. CND-005 is closed as the classification control. The current GAIS origin's HTTP reachability remains `NOT_VERIFIED` under R4-004; no runtime claim is made. Both exact assets remain unchanged; Contract #007 is unchanged. See `projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md`.

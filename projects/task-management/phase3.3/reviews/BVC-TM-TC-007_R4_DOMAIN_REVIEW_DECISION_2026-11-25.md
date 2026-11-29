@@ -163,11 +163,11 @@ A v1-compatible projection may omit v2-only fields **only in the projection**. T
 
 ### CHATGPT-R4-002 — Public static project context assets
 
-- **Severity:** MEDIUM; exposure status `NOT_VERIFIED`
+- **Original review severity:** MEDIUM; original runtime exposure status `NOT_VERIFIED`.
 - **Evidence:** two project Context Pack / Prompt files under `public/assets/aistudio/`.
-- **Impact:** Project-specific prompts and governance/context information may be served as static assets to anyone able to access the app origin.
-- **Required control:** Human Owner must classify whether these exact assets are intentionally learner-visible/public. Do not include secrets or private data. If they should not be public, create a separately approved task; moving/removing these files is outside Contract #007's one-file app-code scope.
-- **Execution effect:** Must be classified before public/production-like distribution; not evidence of a current secret leak.
+- **Original impact assessment:** Project-specific prompts and governance/context information may be served as static assets to anyone able to access the app origin.
+- **Owner disposition (2026-11-29):** The Human Owner approved Option A for these exact files and accepted the reviewed project/governance context for the stated public learner-facing purpose. CND-005 classification control is therefore CLOSED. The bounded content review identified no live credentials, actual browser Local Storage contents or real user task records; this is not a comprehensive security audit.
+- **Remaining distinction:** Whether the active GAIS Preview/published origin actually serves the files remains a separate CHATGPT-R4-004 observation and is still `NOT_VERIFIED`.
 
 ### CHATGPT-R4-003 — crypto.randomUUID unavailable branch does not enter storage error status
 
@@ -193,7 +193,7 @@ The conditional disposition remains subject to these controls:
 2. **CND-002 — Explicit v1 validation baseline (BLOCKING):** The migration design and tests must adopt the exact v1 envelope and validation semantics from the accepted B2 source (including the current `parseWorkspace` behavior and B2 Context Pack). Do not silently relax validation or introduce a stricter UUID requirement for historical task IDs that the accepted B2 validator did not impose.
 3. **CND-003 — Truthful storage error UI (BLOCKING FOR ACCEPTANCE):** In C1, storage error must not fall through to the normal “No tasks yet” empty state. Preserve data and block writes. Provide clear Vietnamese/learner-appropriate guidance not to clear site data, reset browser data or attempt manual repair; direct the learner to stop and ask the Human Owner/instructor for help.
 4. **CND-004 — Safe migration failure semantics (BLOCKING):** For parse, validation, write or read-back failures: preserve v1, do not delete or automatically replace v2, do not fall back from a present invalid v2, do not show save success, and stop further mutations. A failed read-back must not trigger automatic `removeItem(v2)`.
-5. **CND-005 — Public asset classification (PRE-DISTRIBUTION CONDITION):** Human Owner classifies the two `public/assets/aistudio/` project context/prompt files as intentionally exposed or not. No secrets/private data may be included. Any move/removal is a separate scoped change, not an unauthorized expansion of Contract #007.
+5. **CND-005 — Public asset classification: CLOSED — OWNER-APPROVED PUBLIC CLASSIFICATION (2026-11-29).** The Human Owner approved Option A for the exact two `public/assets/aistudio/` assets; Prompt #0005 is public learner-facing canonical material and the Context Pack attachment is a public historical copy, non-authoritative. See `CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md`. Current runtime reachability remains `NOT_VERIFIED` under CHATGPT-R4-004.
 6. **CND-006 — Verification evidence (PRE-ACCEPTANCE):** Run VC-002 through VC-008 as specified, preserve actual outputs, and use a safe copy/disposable environment. Because `eslint.ignoreDuringBuilds` is enabled, run lint separately; do not infer lint success from build. Keep any test not executed as `NOT_RUN` / `NOT_VERIFIED`.
 
 The R4 review is AI-assisted internal domain review. It does not represent a professional certification or third-party audit. Qualified human review may be added where available and required by the applicable policy or Human Owner.
@@ -215,15 +215,30 @@ Accordingly:
 | Contract #007 Revision 1 | APPROVED; unchanged |
 | DeepSeek R4 technical report | RECEIVED and assessed |
 | ChatGPT R4 disposition | `APPROVED_WITH_CONDITIONS` |
-| Conditions CND-001 through CND-004 | OPEN; execution-blocking |
-| Public asset classification CND-005 | NOT_VERIFIED |
+| CND-001 | CLOSED_WITH_OPERATING_RESTRICTIONS |
+| CND-002 | CLOSED — OWNER-APPROVED BASELINE |
+| CND-003 / CND-004 | Mandatory implementation and acceptance controls |
+| Public asset classification CND-005 | CLOSED — OWNER-APPROVED; runtime reachability remains NOT_VERIFIED under CHATGPT-R4-004 |
 | Verification evidence CND-006 | NOT_RUN / NOT_VERIFIED as applicable |
 | Recovery test | NOT_TESTED |
 | VC-001 fresh GAIS preflight | NOT_RUN |
-| Human Owner execution authorization | NOT_GRANTED |
+| Human Owner execution authorization | GRANTED_CONDITIONALLY (2026-11-25; remaining live pre-execution gates apply) |
 | Prompt #0006 | NOT_ALLOCATED |
 | Gemini execution | NOT_AUTHORIZED |
 
 **No GAIS source, Preview, browser Local Storage or live runtime was modified or operated as part of this decision.**
 
 The next permitted action is to define and test the recovery procedure on an isolated copy, refine the validation/error-state requirements within the approved scope, resolve the public-asset classification, and return the evidence to ChatGPT for condition closure. The Human Owner must separately authorize execution before Gemini changes GAIS.
+
+
+## 9. CND-005 Owner public asset classification addendum — 2026-11-29
+
+The Human Owner explicitly approved Option A for the two exact static assets under `public/assets/aistudio/`.
+
+- `BVCTM_PROMPT_0005_PHASE_B2_SAVE_YOUR_TASK_f004d32b.md` is classified `PUBLIC_LEARNER_FACING_CANONICAL_MATERIAL`; the canonical Prompt #0005 remains the source of truth on GitHub `main`.
+- `BVC_TM_P3.3_005_CONTEXT_PACK_V0.1_c77e9347.yaml` is classified `PUBLIC_HISTORICAL_ATTACHMENT_COPY — NON_AUTHORITATIVE`; the current Context Pack on GitHub `main` remains authoritative.
+- The Owner accepts the reviewed project/governance context for the stated public learner-facing purpose. The bounded content review found no live credentials, actual browser Local Storage contents, or real user task records; this is not a comprehensive security audit.
+- CND-005 is closed as a classification/pre-distribution control. No file content, path, or Contract #007 scope is changed by this decision.
+- CHATGPT-R4-004 remains `INFO / NOT_VERIFIED`: the current GAIS Preview/published origin has not been tested for HTTP reachability. This is not an assertion that the files are reachable or unreachable.
+
+See `projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md`. CND-006 and the remaining live C1 pre-execution/acceptance gates are unchanged.
