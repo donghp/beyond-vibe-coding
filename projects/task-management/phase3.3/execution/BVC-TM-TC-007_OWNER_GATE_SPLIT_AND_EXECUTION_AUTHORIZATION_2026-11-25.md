@@ -20,7 +20,7 @@ The following explicit Human Owner decisions were given in the ChatGPT conversat
 1. **Execution Authorization:** “Tôi phê duyệt cấp phép cho Gemini thực thi Contract #007.”
 2. **Execution roadmap:** approve the proposed C1 workflow W0–W7.
 3. **CND-003 / CND-004 handling:** split these controls into implementation requirements and acceptance/verification gates; they are not separate pre-execution blockers once the pre-execution gates below are closed.
-4. **Public static assets:** HOLD — do not change, remove, move or newly distribute the two project Context Pack / Prompt files under `public/assets/aistudio/` as part of Contract #007. Their exposure classification remains `NOT_VERIFIED`.
+4. **Public static assets:** the Human Owner subsequently approved Option A on 2026-11-29. Prompt #0005 is classified as public learner-facing canonical material; the Context Pack attachment is a public historical copy and non-authoritative. The exact assets remain unchanged; current GAIS runtime reachability remains `NOT_VERIFIED` under R4-004.
 
 This record publishes those decisions and defines their operational interpretation. It does not modify Contract #007 Revision 1.
 
@@ -61,7 +61,7 @@ The R4 Domain Review Decision remains `APPROVED_WITH_CONDITIONS`. The Human Owne
 | CND-002 — exact B2 v1 validation baseline | **PRE-EXECUTION GATE** | Reconcile the accepted B2 `parseWorkspace` behavior and Context Pack into explicit migration validation cases | Blocks Gemini from editing until baseline is approved |
 | CND-003 — truthful storage error UI | **IMPLEMENTATION + ACCEPTANCE GATE** | Include explicit error-vs-empty behavior and beginner-safe Vietnamese guidance in Prompt #0006; verify in Preview | Does not separately block prompt preparation after CND-001/002; must pass before C1 acceptance |
 | CND-004 — safe migration failure semantics | **IMPLEMENTATION INVARIANT + ACCEPTANCE/VERIFICATION GATE** | Prompt and code must prohibit fallback from present invalid v2, automatic v2 deletion, v1 overwrite and success claims after failure; migration failure tests must verify behavior | Does not separately block the start of implementation after CND-001/002; any design/prompt that omits these invariants is rejected; must pass before C1 acceptance |
-| CND-005 — public static Context Pack/Prompt assets | **HOLD / PRE-DISTRIBUTION CONTROL** | Leave files unchanged; do not newly distribute/publish them until intended visibility is decided | Not a C1 code-scope task; no deletion/movement under Contract #007 |
+| CND-005 — public static Context Pack/Prompt assets | **CLOSED — OWNER-APPROVED CLASSIFICATION (2026-11-29)** | Prompt #0005: public learner-facing canonical material; Context Pack attachment: public historical copy, non-authoritative. Keep both exact files unchanged. Current runtime reachability remains NOT_VERIFIED under R4-004. | Classification decision recorded; no deletion/move/edit under Contract #007 |
 | CND-006 — verification evidence | **POST-IMPLEMENTATION VERIFICATION + PRE-ACCEPTANCE GATE** | Collect actual VC evidence and mark any unexecuted test NOT_RUN / NOT_VERIFIED | Blocks C1 acceptance, not recovery planning |
 
 ### Meaning of “split”
@@ -113,22 +113,23 @@ When Prompt #0006 is eventually issued, it must include:
 
 CND-003/CND-004 close only after implementation evidence and relevant verification checks pass.
 
-## 6. Public static assets — HOLD
+## 6. Public static assets — Owner-approved classification
 
-The following files were found in the 2026-11-25 GAIS export:
+The following exact assets were found in the 2026-11-25 GAIS export:
 
-- `public/assets/aistudio/BVC_TM_P3.3_005_CONTEXT_PACK_V0.1_c77e9347.yaml`
-- `public/assets/aistudio/BVCTM_PROMPT_0005_PHASE_B2_SAVE_YOUR_TASK_f004d32b.md`
+- `public/assets/aistudio/BVC_TM_P3.3_005_CONTEXT_PACK_V0.1_c77e9347.yaml` — `PUBLIC_HISTORICAL_ATTACHMENT_COPY — NON_AUTHORITATIVE`.
+- `public/assets/aistudio/BVCTM_PROMPT_0005_PHASE_B2_SAVE_YOUR_TASK_f004d32b.md` — `PUBLIC_LEARNER_FACING_CANONICAL_MATERIAL`.
 
-Human Owner selected `HOLD`.
+On 2026-11-29 the Human Owner approved Option A and accepted the reviewed project/governance content for the stated public learner-facing purpose. The bounded review found no live credentials, actual browser Local Storage contents, or real user task records; it is not a comprehensive security audit.
 
-Therefore:
-- Do not edit, delete, rename or move these files in Contract #007.
-- Do not include their contents in a new public distribution package.
-- Do not claim their live URL exposure is verified; the current GAIS runtime visibility remains `NOT_VERIFIED`.
-- Record intended visibility in a separate task before any public/production-like distribution decision.
+Handling:
+- Preserve both exact files unchanged. This classification authorizes their intended public visibility; it does not itself establish that the current GAIS runtime serves either URL.
+- Do not treat the Context Pack attachment as authoritative over the current canonical Context Pack on GitHub `main`.
+- No edit, deletion, rename or move is authorized under Contract #007.
+- Do not add credentials, private keys, live Local Storage data, actual user task data or unrelated confidential material.
+- CHATGPT-R4-004 current-origin reachability remains `NOT_VERIFIED` until read-only HTTP evidence is recorded.
 
-This HOLD does not expand or change the one-file Contract #007 implementation boundary.
+See `projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md`. This decision does not expand or change Contract #007 Revision 1.
 
 ## 7. Conditions for final acceptance
 
@@ -163,7 +164,7 @@ The Human Owner approved closure of CND-001 with operating restrictions on 2026-
 
 **Explicit waiver:** The Human Owner waived the separate DeepSeek read-only challenge of the R2 evidence bundle for CND-001 closure only. This is an Owner-approved waiver, not a claim that DeepSeek completed the R2 challenge. Existing DeepSeek findings and their R2 reconciliation remain documented; the waiver does not waive any Contract #007 acceptance criterion or other gate.
 
-**Gate effect:** CND-001 is `CLOSED_WITH_OPERATING_RESTRICTIONS`. CND-002 remains an independent pre-execution blocker. CND-003/004 remain implementation/acceptance gates, CND-005 remains HOLD and CND-006 remains a pre-acceptance gate. Prompt #0006 remains `NOT_ALLOCATED`; no GAIS source edit is permitted until CND-002, fresh VC-001 and Gemini's scope acknowledgment are complete.
+**Gate effect:** CND-001 is `CLOSED_WITH_OPERATING_RESTRICTIONS`. CND-002 remains an independent pre-execution blocker. CND-003/004 remain implementation/acceptance gates, CND-005 is CLOSED by the 2026-11-29 Owner-approved classification decision; CHATGPT-R4-004 runtime reachability remains NOT_VERIFIED. CND-006 remains a pre-acceptance gate. Prompt #0006 remains `NOT_ALLOCATED`; no GAIS source edit is permitted until CND-002, fresh VC-001 and Gemini's scope acknowledgment are complete.
 
 **Operating restrictions:** No live recovery is authorized. Preserve the complete v2 payload in Owner-controlled encrypted storage; preserve v1 separately; no automatic v2 deletion, v1 replacement or fallback; explicit action-level Owner authorization is required before any real v1-key replacement and B2 code downgrade; after downgrade B2 remains inspection-only until a separately approved reconciliation plan exists.
 
@@ -193,3 +194,12 @@ The Owner decision and Fast-track sequence are recorded at:
 **Contract budget clarification:** Contract #007 Revision 1 remains unchanged and sets a maximum of 500 total diff lines for the single permitted `app/page.tsx` modification. The Owner's mention of 5,000 lines does not amend the unchanged Contract; the 500-line ceiling remains effective unless a separate approved Contract change authorizes otherwise.
 
 No live GAIS VC-001, live Local Storage operation, migration, code downgrade, or source edit is claimed by this governance addendum.
+
+
+## 11. CND-005 Public Asset Classification addendum — Human Owner decision 2026-11-29
+
+The Human Owner approved Option A. The exact Prompt #0005 attachment is public learner-facing canonical material; the exact Context Pack attachment is a public historical, non-authoritative copy. The canonical Prompt and current Context Pack remain the versions on GitHub `main`. The reviewed copies contained no live credentials, actual browser Local Storage contents, or real user task records; this bounded review is not a comprehensive security audit.
+
+**Gate effect:** CND-005 is `CLOSED — OWNER-APPROVED PUBLIC CLASSIFICATION`. This classification authorizes the stated intended visibility of the exact assets. It does not prove that the current GAIS origin serves them. CHATGPT-R4-004 runtime reachability remains `NOT_VERIFIED`; no HTTP GET/HEAD check was performed in this governance synchronization. Preserve the files unchanged; do not edit, rename, delete or move them under Contract #007. CND-006, VC-001, Gemini's read-only scope acknowledgment and Prompt #0006 allocation conditions remain unchanged.
+
+See [CND-005 Owner Public Asset Classification](../reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md).
