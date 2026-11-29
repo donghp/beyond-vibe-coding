@@ -273,3 +273,25 @@ This is a concise event/checkpoint log, not a conversation transcript. Add entri
 - **Next permitted action:** Complete W2 / CND-002 exact B2 v1 validation baseline; then perform fresh read-only VC-001 and obtain Gemini's scope acknowledgment before Prompt #0006 allocation.
 - **Handoff status:** Material governance checkpoint only; no GAIS execution, live recovery, sender release or receiver acceptance is claimed.
 - **Owner decision source:** Human Owner explicit approval in ChatGPT on 2026-11-29.
+
+
+## H-0016 — Human Owner Approves CND-002 Baseline and Fast-track Path
+
+- **Recorded at:** 2026-11-29 (Asia/Ho_Chi_Minh).
+- **Event type:** OWNER_GATE_CLOSURE / VALIDATION_BASELINE_APPROVAL / EXECUTION_PLAN_FAST_TRACK.
+- **Contract:** BVC-TM-TC-007 Revision 1 — APPROVED and unchanged.
+- **Human Owner decision:** The Owner approved the exact B2 v1 Validation Baseline derived from the source-extracted B2 `parseWorkspace` and accepted B2 Context Pack/Prompt #0005. CND-002 is CLOSED — OWNER-APPROVED BASELINE.
+- **Key compatibility rules:** `workspaceId` must match the UUID pattern used by the actual B2 parser; historical task IDs need only be non-empty and unique strings and are not UUID-only; titles must be non-empty and already trimmed; exact envelope/data key sets and array/object/empty-collection constraints are frozen in the baseline artifact.
+- **Migration mapping:** Preserve `workspaceId`, every task ID/title and accepted legacy data/order; set legacy `status=todo` and `priority=normal`; omit `due_date` and `focus_date`. Never invent values for historical tasks.
+- **Evidence reuse:** CND-001 R2 source provenance and source-extracted parser evidence is reused. No duplicate 28-test run was required or performed for CND-002. The new matrix is an expected-outcome specification, not a newly executed test report.
+- **DeepSeek waiver:** The Human Owner waived the separate DeepSeek R2 challenge for CND-002 only. This is not a claim that DeepSeek reviewed or approved the baseline. The earlier CND-001 waiver remains independently scoped to CND-001 only.
+- **Fast-track:** Combine W3/W4 administrative handoffs after fresh read-only VC-001 passes and Gemini provides a read-only scope acknowledgment. Allocate/issue Prompt #0006 only after both are recorded PASS.
+- **CND-003/004:** Not separate pre-execution blockers; remain mandatory implementation, Prompt #0006 and acceptance requirements.
+- **CND-005:** HOLD; the two held public Context Pack/Prompt assets must not be edited, moved, deleted or newly distributed.
+- **CND-006:** Collect VC-002 through VC-011 as one consolidated post-implementation verification package before C1 acceptance. Preserve per-check results; unrun checks remain NOT_RUN / NOT_VERIFIED.
+- **Remaining pre-execution state:** VC-001 NOT_RUN; Gemini scope acknowledgment PENDING; Prompt #0006 NOT_ALLOCATED; GAIS C1 implementation NOT_STARTED.
+- **Diff boundary:** Contract #007 Revision 1 permits only `app/page.tsx`, one changed file, maximum 500 total diff lines. The Owner's reference to 5,000 lines does not amend the unchanged Contract; the effective limit remains 500. A higher limit requires a separate approved Contract change.
+- **Baseline artifact:** `projects/task-management/phase3.3/reviews/CND-002_B2_V1_VALIDATION_BASELINE_AND_MIGRATION_MATRIX_2026-11-29.md`.
+- **Owner decision artifact:** `projects/task-management/phase3.3/reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md`.
+- **Current GAIS status:** No fresh live GAIS preflight or source edit was performed as part of this governance synchronization.
+- **Handoff status:** CND-002 governance gate is closed; no Prompt #0006 allocation or GAIS implementation is claimed.
