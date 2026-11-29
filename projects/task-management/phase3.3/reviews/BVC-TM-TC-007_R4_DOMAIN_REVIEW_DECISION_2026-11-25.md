@@ -163,11 +163,11 @@ A v1-compatible projection may omit v2-only fields **only in the projection**. T
 
 ### CHATGPT-R4-002 — Public static project context assets
 
-- **Severity:** MEDIUM; exposure status `NOT_VERIFIED`
+- **Original review severity:** MEDIUM; original runtime exposure status `NOT_VERIFIED`.
 - **Evidence:** two project Context Pack / Prompt files under `public/assets/aistudio/`.
-- **Impact:** Project-specific prompts and governance/context information may be served as static assets to anyone able to access the app origin.
-- **Required control:** Human Owner must classify whether these exact assets are intentionally learner-visible/public. Do not include secrets or private data. If they should not be public, create a separately approved task; moving/removing these files is outside Contract #007's one-file app-code scope.
-- **Execution effect:** Must be classified before public/production-like distribution; not evidence of a current secret leak.
+- **Original impact assessment:** Project-specific prompts and governance/context information may be served as static assets to anyone able to access the app origin.
+- **Owner disposition (2026-11-29):** The Human Owner approved Option A for these exact files and accepted the reviewed project/governance context for the stated public learner-facing purpose. CND-005 classification control is therefore CLOSED. The bounded content review identified no live credentials, actual browser Local Storage contents or real user task records; this is not a comprehensive security audit.
+- **Remaining distinction:** Whether the active GAIS Preview/published origin actually serves the files remains a separate CHATGPT-R4-004 observation and is still `NOT_VERIFIED`.
 
 ### CHATGPT-R4-003 — crypto.randomUUID unavailable branch does not enter storage error status
 
