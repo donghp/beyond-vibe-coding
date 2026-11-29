@@ -296,7 +296,7 @@ A lesson must stop at a meaningful checkpoint before adding the next layer of co
 
 **Phase 3.3 implementation status**
 
-- Phase 3.3 learning path: Phase B (B1–B4) was explicitly accepted and closed by the Human Owner on 2026-11-24, with known evidence limitations preserved in the Phase B closeout record. Phase C is active at C1 — My Day planning. DR-001, DR-002 and DR-017 remain OPEN; Contract #006 is a draft proposal only and no C1 GAIS implementation is authorized.
+- Phase 3.3 learning path: Phase B (B1–B4) was explicitly accepted and closed by the Human Owner on 2026-11-24, with known evidence limitations preserved in the Phase B closeout record. Phase C is active at C1 — My Day. DR-001, DR-002, DR-017 and DR-020 are approved and canonical. Contract #007 Revision 1 is Owner-approved; CND-001 was closed with operating restrictions by explicit Owner decision on 2026-11-29 (the separate DeepSeek R2 challenge was waived for CND-001 only). CND-002 remains the independent pre-execution gate; Prompt #0006 remains NOT_ALLOCATED; fresh VC-001 and Gemini scope acknowledgment are still required before editing. Contract #006 remains a separate readiness draft.
 - A blank GAIS web-app scaffold has been generated using BVCTM-PROMPT-0001. The actual Preview shows the exact text **“BVC Task Management Scaffold Inspection”**; the Preview image is committed in the Phase A lesson assets. The actual Code / File Explorer screenshot is also committed and supports the read-only A2 inspection lesson.
 - The GAIS conversation screenshot shows an initial development-server startup problem followed by the AI reporting that dependencies were installed, the Next.js development server was running on port 3000, and the Preview request returned HTTP 200 OK. The visible Preview is **OBSERVED**; the recovery details are the AI's reported actions, not an independently repeated build or test.
 - The Custom Instructions summary card is visible in GAIS Chat settings, and the Human Owner supplied the complete response to the read-only BVCTM-PROMPT-0002 understanding check. The response's exact technology-version claims remain NOT VERIFIED because the response also states that no project files were read during that turn. Independent before/after file-tree evidence remains pending.
@@ -306,12 +306,11 @@ A lesson must stop at a meaningful checkpoint before adding the next layer of co
 
 **Next gates**
 
-1. Preserve the accepted Product Definition v0.2.0 and the Phase 3.1/3.2 design boundaries; formal Phase 3.1 UX acceptance remains OPEN.
-2. Complete B2 live preflight in the existing GAIS app, publish a lesson-specific Context Pack and canonical Prompt #0005, and obtain the separate Human Owner execution instruction.
-3. Implement B2 strictly under `BVC-TM-TC-005 Revision 1`: modify `app/page.tsx` only; add the approved DR-005 notice and Beginner localStorage save/load behavior; no packages, database, Auth, cloud sync or later-phase features.
-4. Verify actual save/load, storage error handling and B1 regressions; capture authentic Preview and source-diff evidence; then request Human Owner acceptance.
-5. Continue B3 as a separate learner-focused close/reopen/recovery exercise and expand to later Phase B/C features only under their own approved scope.
-6. Expand to Projects, My Day, Starter Kits, and Backup/Restore only after the relevant behavior and decisions are ready. Keep Intermediate and Advanced work behind their own task, security, and acceptance gates.
+1. Preserve the approved Product Definition v0.2.0, the Phase 3.2 accepted design baseline and the separate OPEN status of formal Phase 3.1 UX acceptance.
+2. Complete W2 / CND-002 by reconciling the exact accepted B2 v1 envelope and `parseWorkspace` validation behavior into an approved baseline and test matrix.
+3. After CND-002 passes, perform fresh read-only GAIS VC-001 on the exact application: verify app identity, current `app/page.tsx`, read-only v1 workspace inspection, no dirty editor state and single-writer condition; obtain Gemini's read-only scope acknowledgment.
+4. Only after the remaining gates pass, allocate Prompt #0006 and execute Contract #007 Revision 1 within its exact one-file / 500-diff-line boundary.
+5. Keep CND-003 and CND-004 as mandatory implementation/acceptance controls, CND-005 as HOLD and CND-006 as required pre-acceptance verification. Do not claim GAIS implementation or runtime checks are complete before evidence and Owner acceptance.
 
 Branch Protection for `main` is a separate repository-administration task and is currently deferred; it does not block this documentation and readiness follow-up.
 
