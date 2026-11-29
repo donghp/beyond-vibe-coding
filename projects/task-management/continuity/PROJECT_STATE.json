@@ -1,9 +1,9 @@
 {
   "state_version": "0.1.0",
   "state_id": "BVC-TM-PROJECT-STATE",
-  "revision": 27,
+  "revision": 28,
   "project_id": "BVC-TASK-MANAGEMENT",
-  "state_as_of": "2026-11-29T16:31:00+07:00",
+  "state_as_of": "2026-11-29T17:01:14+07:00",
   "lifecycle_state": "ACTIVE",
   "repository": {
     "url": "https://github.com/donghp/beyond-vibe-coding",
@@ -29,7 +29,7 @@
     "DR-005 is APPROVED and canonical on main through PR #62.",
     "PHASE B CLOSED: On 2026-11-24 the Human Owner explicitly accepted all four Phase B lessons (B1-B4), the available evidence and continuity, and declared Phase B closed. Known limitations and historical NOT_RUN / NOT_VERIFIED outcomes remain unchanged; see practical-labs/bvc-task-management/phase-b/PHASE_B_ACCEPTANCE_AND_CLOSEOUT_2026-11-24.md.",
     "PHASE C ACTIVE — PLANNING: C1 — My Day is the first lesson in Curriculum Map v0.2 and follows Product Definition v0.2.0 FR-010 / AC-006. The canonical My Day order is Overdue, Due Today, Today's Focus, Upcoming, Unscheduled, Add task; Unscheduled is supplemental and the first four priority sections retain their existing order.",
-    "C1 implementation remains gated only by the remaining live pre-execution steps: CND-001 was closed with operating restrictions on 2026-11-29 and CND-002 was closed by Human Owner approval of the exact B2 v1 Validation Baseline on 2026-11-29. Fresh read-only VC-001 and Gemini read-only scope acknowledgment remain required before Prompt #0006 may be allocated/issued. CND-003/004 are mandatory requirements in Prompt #0006 and implementation/acceptance controls; CND-005 remains HOLD; CND-006 is consolidated post-implementation verification and blocks C1 acceptance.",
+    "C1 implementation remains gated only by the remaining live pre-execution steps: CND-001 was closed with operating restrictions on 2026-11-29 and CND-002 was closed by Human Owner approval of the exact B2 v1 Validation Baseline on 2026-11-29. Fresh read-only VC-001 and Gemini read-only scope acknowledgment remain required before Prompt #0006 may be allocated/issued. CND-003/004 are mandatory requirements in Prompt #0006 and implementation/acceptance controls; CND-005 is CLOSED by the Owner-approved public classification (CHATGPT-R4-004 runtime reachability remains NOT_VERIFIED); CND-006 is consolidated post-implementation verification and blocks C1 acceptance.",
     "C1 uses a non-destructive migration from B2 formatVersion 1 key to the separate v2 workspace key. Preserve workspaceId, every existing task ID/title and the original v1 key; v1 is only a pre-migration checkpoint, not a rolling backup. The approved baseline defines B2 validation exactly; Gemini must not edit until fresh VC-001 and Gemini scope acknowledgment pass and Prompt #0006 is issued. CND-003/004 are mandatory implementation/acceptance controls."
   ],
   "facts": [
@@ -409,6 +409,18 @@
         "projects/task-management/phase3.3/reviews/CND-001_CHATGPT_TECHNICAL_REVIEW_2026-11-27.md",
         "projects/task-management/phase3.3/reviews/CND-001_RECOVERY_PROCEDURE_AND_TEST_REPORT_2026-11-27_R2.md"
       ]
+    },
+    {
+      "fact_id": "TM-FACT-040",
+      "statement": "On 2026-11-29 the Human Owner approved Option A for the two exact public/assets/aistudio attachment assets: the Prompt #0005 attachment is PUBLIC_LEARNER_FACING_CANONICAL_MATERIAL and the B2 Context Pack attachment is PUBLIC_HISTORICAL_ATTACHMENT_COPY — NON_AUTHORITATIVE. CND-005 is closed as a classification control. The reviewed copies contained no live credentials, actual browser Local Storage contents, or real user task records; this bounded review is not a comprehensive security audit. Current GAIS runtime reachability remains NOT_VERIFIED under CHATGPT-R4-004.",
+      "classification": "OWNER_DECISION",
+      "source_refs": [
+        "projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md",
+        "projects/task-management/phase3.3/reviews/BVC-TM-TC-007_R4_DOMAIN_REVIEW_DECISION_2026-11-25.md",
+        "Human Owner explicit approval in ChatGPT on 2026-11-29",
+        "public/assets/aistudio/BVCTM_PROMPT_0005_PHASE_B2_SAVE_YOUR_TASK_f004d32b.md",
+        "public/assets/aistudio/BVC_TM_P3.3_005_CONTEXT_PACK_V0.1_c77e9347.yaml"
+      ]
     }
   ],
   "decisions": [
@@ -493,6 +505,19 @@
         "projects/task-management/phase3.3/reviews/CND-001_RECOVERY_PROCEDURE_AND_TEST_REPORT_2026-11-27_R2.md",
         "projects/task-management/phase3.3/reviews/CND-001_CHATGPT_TECHNICAL_REVIEW_2026-11-27.md",
         "Human Owner explicit approval in ChatGPT on 2026-11-29"
+      ]
+    },
+    {
+      "decision_id": "CND-005-PUBLIC-ASSET-CLASSIFICATION-2026-11-29",
+      "statement": "Approve Option A and close CND-005 as a classification control: classify the Prompt #0005 attachment as PUBLIC_LEARNER_FACING_CANONICAL_MATERIAL and the embedded B2 Context Pack attachment as PUBLIC_HISTORICAL_ATTACHMENT_COPY — NON_AUTHORITATIVE. The current GAIS runtime reachability of the exact static paths remains NOT_VERIFIED under separate CHATGPT-R4-004; do not claim reachable or unreachable without read-only current-origin HTTP evidence. Preserve both exact files unchanged; Contract #007 Revision 1 remains unchanged.",
+      "status": "ACCEPTED",
+      "decided_by": "Human Owner / Product Owner",
+      "decided_at": "2026-11-29T17:01:14+07:00",
+      "authority_reference": "projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md",
+      "source_refs": [
+        "projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md",
+        "Human Owner explicit approval in ChatGPT on 2026-11-29",
+        "projects/task-management/phase3.3/reviews/BVC-TM-TC-007_R4_DOMAIN_REVIEW_DECISION_2026-11-25.md"
       ]
     }
   ],
@@ -616,10 +641,10 @@
     },
     {
       "issue_id": "TM-BLOCK-C1-IMPLEMENTATION-AUTHORITY",
-      "description": "Human Owner conditionally authorized Gemini for Contract #007 Revision 1. CND-001 was closed with operating restrictions and CND-002 was closed by approval of the exact B2 v1 Validation Baseline on 2026-11-29. The separate DeepSeek R2 challenge was waived for each gate only and neither waiver represents a completed DeepSeek review. Fresh read-only VC-001 and Gemini scope acknowledgment remain required before Prompt #0006 allocation and any source edit. CND-003/004 remain mandatory implementation/acceptance controls; CND-005 remains HOLD; CND-006 is consolidated pre-acceptance verification. Prompt #0006 remains NOT_ALLOCATED; GAIS C1 implementation NOT_STARTED.",
+      "description": "Human Owner conditionally authorized Gemini for Contract #007 Revision 1. CND-001 was closed with operating restrictions and CND-002 was closed by approval of the exact B2 v1 Validation Baseline on 2026-11-29. The separate DeepSeek R2 challenge was waived for each gate only and neither waiver represents a completed DeepSeek review. Fresh read-only VC-001 and Gemini scope acknowledgment remain required before Prompt #0006 allocation and any source edit. CND-003/004 remain mandatory implementation/acceptance controls; CND-005 is CLOSED by the Owner-approved public classification; CHATGPT-R4-004 runtime reachability remains NOT_VERIFIED; CND-006 is consolidated pre-acceptance verification. Prompt #0006 remains NOT_ALLOCATED; GAIS C1 implementation NOT_STARTED.",
       "status": "OPEN",
       "owner": "Human Owner / Product Owner",
-      "reference": "projects/task-management/governance/PHASE3_PRODUCT_UX_DECISION_REGISTER_V0.1.md; practical-labs/bvc-task-management/phase-c/C1_MY_DAY_DECISION_BRIEF_V0.1.md; projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-006_TASK_CONTRACT_V0.1.yaml; projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-007_TASK_CONTRACT_V0.1.yaml; projects/task-management/phase3.3/reviews/CND-002_B2_V1_VALIDATION_BASELINE_AND_MIGRATION_MATRIX_2026-11-29.md; projects/task-management/phase3.3/reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md"
+      "reference": "projects/task-management/governance/PHASE3_PRODUCT_UX_DECISION_REGISTER_V0.1.md; practical-labs/bvc-task-management/phase-c/C1_MY_DAY_DECISION_BRIEF_V0.1.md; projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-006_TASK_CONTRACT_V0.1.yaml; projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-007_TASK_CONTRACT_V0.1.yaml; projects/task-management/phase3.3/reviews/CND-002_B2_V1_VALIDATION_BASELINE_AND_MIGRATION_MATRIX_2026-11-29.md; projects/task-management/phase3.3/reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md; projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md"
     }
   ],
   "open_risks": [
@@ -668,6 +693,13 @@
       "status": "RESOLVED_WITH_KNOWN_LIMITATIONS",
       "owner": "Human Owner / Gemini in GAIS",
       "reference": "projects/task-management/phase3.3/task-contracts/BVC-TM-P3.3-004_TASK_CONTRACT_V0.1.yaml; practical-labs/bvc-task-management/prompts/BVCTM_PROMPT_0004_PHASE_B1_CREATE_FIRST_TASK.md"
+    },
+    {
+      "issue_id": "TM-ISSUE-CND005-RUNTIME-REACHABILITY",
+      "description": "CHATGPT-R4-004 remains NOT_VERIFIED. CND-005 public classification is approved, but read-only HTTP GET/HEAD evidence from the exact current GAIS Preview or published origin has not been recorded for the two public/assets/aistudio paths. Do not infer reachable or unreachable from static file placement or a homepage response.",
+      "status": "NOT_VERIFIED",
+      "owner": "Human Owner / Gemini in GAIS",
+      "reference": "projects/task-management/phase3.3/reviews/CND-005_HUMAN_OWNER_PUBLIC_ASSET_CLASSIFICATION_2026-11-29.md; projects/task-management/phase3.3/reviews/BVC-TM-TC-007_R4_DOMAIN_REVIEW_DECISION_2026-11-25.md#CHATGPT-R4-004"
     }
   ],
   "next_actions": [
@@ -728,9 +760,16 @@
     },
     {
       "action_id": "TM-NEXT-C1-002",
-      "description": "CND-001 CLOSED_WITH_OPERATING_RESTRICTIONS and CND-002 CLOSED_OWNER_APPROVED_BASELINE on 2026-11-29. CND-002 uses the exact source-derived B2 parseWorkspace rules; R2 evidence was reused, no duplicate test rerun was required, and the separate DeepSeek R2 challenge was waived for CND-002 only. Next: fresh read-only VC-001, then Gemini scope acknowledgment. If both PASS, combine W3/W4, allocate and issue Prompt #0006. CND-003/004 are mandatory Prompt/implementation/acceptance controls; CND-005 HOLD; CND-006 consolidated verification before C1 acceptance.",
+      "description": "CND-001 CLOSED_WITH_OPERATING_RESTRICTIONS and CND-002 CLOSED_OWNER_APPROVED_BASELINE on 2026-11-29. CND-002 uses the exact source-derived B2 parseWorkspace rules; R2 evidence was reused, no duplicate test rerun was required, and the separate DeepSeek R2 challenge was waived for CND-002 only. Next: fresh read-only VC-001, then Gemini scope acknowledgment. If both PASS, combine W3/W4, allocate and issue Prompt #0006. CND-003/004 are mandatory Prompt/implementation/acceptance controls; CND-005 CLOSED — Owner-approved public classification; CHATGPT-R4-004 runtime reachability NOT_VERIFIED; CND-006 consolidated verification before C1 acceptance.",
       "priority": "URGENT",
       "owner": "ChatGPT / DeepSeek / Gemini / Human Owner",
+      "related_task_id": "BVC-TM-P3.3-007"
+    },
+    {
+      "action_id": "TM-NEXT-C1-003",
+      "description": "Obtain the exact current GAIS Preview/published origin and perform read-only HTTP GET/HEAD checks for the two Owner-approved public asset paths. Record tested origin, exact paths, timestamps, HTTP status, response headers/content identity and any limitation. Until current-origin evidence is recorded, CHATGPT-R4-004 remains NOT_VERIFIED; this is separate from the now-closed CND-005 classification decision and does not authorize asset edits.",
+      "priority": "NORMAL",
+      "owner": "ChatGPT / Human Owner / Gemini",
       "related_task_id": "BVC-TM-P3.3-007"
     }
   ],
@@ -741,5 +780,5 @@
     "last_verified_at": "2026-11-29T16:31:00+07:00",
     "notes": "Human Owner closed CND-001 with operating restrictions and approved/closed CND-002 using the source-derived B2 v1 Validation Baseline on 2026-11-29. The CND-001 R2 source/parser evidence was reused; no duplicate 28-test rerun was performed for CND-002, and the new matrix is a specification rather than an execution report. Separate DeepSeek R2 challenges were waived by the Owner for CND-001 and CND-002 only; neither waiver is a DeepSeek review. No live recovery or C1 source edit has occurred. Fresh read-only VC-001 and Gemini scope acknowledgment remain before Prompt #0006 allocation."
   },
-  "updated_by": "Project State revision 27 — CND-002 Owner-approved Fast-track baseline closure; VC-001 and Gemini read-only scope acknowledgment remain pending."
+  "updated_by": "Project State revision 28 — Human Owner-approved CND-005 public asset classification; CHATGPT-R4-004 runtime reachability remains NOT_VERIFIED."
 }
