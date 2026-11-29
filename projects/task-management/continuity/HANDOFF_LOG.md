@@ -254,3 +254,22 @@ This is a concise event/checkpoint log, not a conversation transcript. Add entri
 - **Prompt:** Prompt #0006 remains NOT_ALLOCATED.
 - **GAIS:** no source, Preview, Local Storage or runtime was modified during this governance proposal.
 - **Handoff status:** Owner-approved plan and conditional authorization recorded in a proposal; source execution has not started.
+
+## H-0015 — Human Owner Closes CND-001 with Operating Restrictions; DeepSeek R2 Challenge Waived
+
+- **Recorded at:** 2026-11-29 (Asia/Ho_Chi_Minh).
+- **Project:** BVC-TASK-MANAGEMENT; Phase C1 — My Day.
+- **Canonical base checkpoint:** `main@2e4dc799e58a1959e12c55ff1c118b578640dc90` (base of the 2026-11-29 synchronization PR).
+- **Event type:** OWNER_GATE_CLOSURE / GOVERNANCE_DECISION / EVIDENCE_SYNCHRONIZATION.
+- **Contract:** BVC-TM-TC-007 Revision 1 — APPROVED; Contract content unchanged.
+- **Human Owner decision:** On 2026-11-29, the Human Owner accepted the CND-001 R2 reports recording 28/28 PASS and the ChatGPT R4 Domain Authority `PASS_WITH_CONDITIONS` disposition, approved the recovery procedure and all operating restrictions, and closed CND-001.
+- **Explicit waiver:** The Human Owner waived the separate DeepSeek read-only challenge of the R2 evidence bundle for CND-001 closure only. This handoff does not claim DeepSeek completed that R2 challenge. Earlier DeepSeek findings and their R2 reconciliation remain preserved.
+- **Owner decision artifact:** `projects/task-management/phase3.3/reviews/CND-001_OWNER_CLOSURE_DECISION_2026-11-29.md`.
+- **Technical evidence:** `projects/task-management/phase3.3/reviews/CND-001_CHATGPT_TECHNICAL_REVIEW_2026-11-27.md` and `projects/task-management/phase3.3/reviews/CND-001_RECOVERY_PROCEDURE_AND_TEST_REPORT_2026-11-27_R2.md`. The reports document isolated filesystem/VM testing only; this synchronization did not rerun the suite.
+- **CND-001 state:** `CLOSED_WITH_OPERATING_RESTRICTIONS`. No live GAIS, real browser Local Storage, real user workspace, code downgrade or Preview recovery was executed.
+- **Operating restrictions:** Preserve full v2 in Owner-controlled encrypted storage; preserve v1 separately; no automatic v2 deletion, v1 replacement or fallback; require separate explicit action-level Owner authorization before real v1-key replacement and B2 code downgrade; after downgrade, B2 remains inspection-only until a separately approved reconciliation plan exists.
+- **Remaining C1 gates:** CND-002 remains the independent pre-execution blocker. CND-003/004 remain implementation/acceptance controls; CND-005 remains HOLD; CND-006 remains pre-acceptance. Prompt #0006 remains NOT_ALLOCATED; fresh VC-001 and Gemini scope acknowledgment are still required before source edits.
+- **Current GAIS status:** No new live GAIS inspection or change was performed by this governance synchronization. The Owner-supplied 2026-11-29 Preview screenshot is not VC-001 evidence.
+- **Next permitted action:** Complete W2 / CND-002 exact B2 v1 validation baseline; then perform fresh read-only VC-001 and obtain Gemini's scope acknowledgment before Prompt #0006 allocation.
+- **Handoff status:** Material governance checkpoint only; no GAIS execution, live recovery, sender release or receiver acceptance is claimed.
+- **Owner decision source:** Human Owner explicit approval in ChatGPT on 2026-11-29.
