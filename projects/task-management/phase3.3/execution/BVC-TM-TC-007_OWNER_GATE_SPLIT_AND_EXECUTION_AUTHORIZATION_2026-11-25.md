@@ -168,3 +168,28 @@ The Human Owner approved closure of CND-001 with operating restrictions on 2026-
 **Operating restrictions:** No live recovery is authorized. Preserve the complete v2 payload in Owner-controlled encrypted storage; preserve v1 separately; no automatic v2 deletion, v1 replacement or fallback; explicit action-level Owner authorization is required before any real v1-key replacement and B2 code downgrade; after downgrade B2 remains inspection-only until a separately approved reconciliation plan exists.
 
 See [CND-001 Owner Closure Decision, 2026-11-29](../reviews/CND-001_OWNER_CLOSURE_DECISION_2026-11-29.md). Contract #007 Revision 1 remains unchanged.
+
+
+## 10. CND-002 Fast-track closure addendum — Human Owner decision 2026-11-29
+
+The Human Owner approved and closed CND-002 by approving the exact source-derived B2 v1 Validation Baseline and migration matrix:
+
+`projects/task-management/phase3.3/reviews/CND-002_B2_V1_VALIDATION_BASELINE_AND_MIGRATION_MATRIX_2026-11-29.md`.
+
+The Owner decision and Fast-track sequence are recorded at:
+
+`projects/task-management/phase3.3/reviews/CND-002_OWNER_FAST_TRACK_APPROVAL_2026-11-29.md`.
+
+**Exact baseline:** Follow the B2 source-extracted `parseWorkspace` behavior and accepted B2 Context Pack/Prompt #0005. `workspaceId` must match the B2 UUID pattern. Historical task IDs are non-empty unique strings and are not required to be UUIDs. Titles are non-empty and already trimmed. Top-level and `data` key sets, JSON types, empty unused arrays and empty `settings` are exact as stated in the baseline. Preserve `workspaceId`, every historical task ID/title and order; set legacy `status=todo` and `priority=normal`; omit `due_date` and `focus_date`.
+
+**Evidence reuse:** CND-001 R2 source/parser provenance and test evidence are reused. No duplicate 28-test rerun was performed for CND-002; the new migration matrix is an expected-outcome specification, not a test execution report.
+
+**Explicit waiver:** The Human Owner waived the separate DeepSeek R2 challenge for CND-002 only. This is not a claim that DeepSeek reviewed or approved the baseline. The CND-001 waiver remains separately scoped to CND-001. The waiver does not affect the planned post-implementation read-only technical challenge or any acceptance criteria.
+
+**Gate effect:** CND-002 is `CLOSED — OWNER-APPROVED BASELINE`. CND-001 remains `CLOSED_WITH_OPERATING_RESTRICTIONS`. CND-003/004 remain mandatory Prompt #0006 implementation/acceptance requirements. CND-005 remains `HOLD`. CND-006 is consolidated post-implementation verification and remains a pre-acceptance gate.
+
+**Fast-track effect:** W3/W4 administrative preparation may be combined. Fresh read-only VC-001 and Gemini's read-only scope acknowledgment remain mandatory. Only after both pass may Prompt #0006 be allocated/issued. Until then Prompt #0006 remains `NOT_ALLOCATED`, GAIS C1 implementation remains `NOT_STARTED`, and no source edit is permitted.
+
+**Contract budget clarification:** Contract #007 Revision 1 remains unchanged and sets a maximum of 500 total diff lines for the single permitted `app/page.tsx` modification. The Owner's mention of 5,000 lines does not amend the unchanged Contract; the 500-line ceiling remains effective unless a separate approved Contract change authorizes otherwise.
+
+No live GAIS VC-001, live Local Storage operation, migration, code downgrade, or source edit is claimed by this governance addendum.
