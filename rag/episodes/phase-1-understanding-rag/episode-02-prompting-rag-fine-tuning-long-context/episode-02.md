@@ -202,6 +202,8 @@ Long-context inference lets an application provide a larger body of information 
 
 For example, a reviewer may want an AI assistant to compare several related contracts, reports, or policy documents in one request. If the document set is bounded and fits the available context, supplying the documents together can be a reasonable design.
 
+Long context is not separate from prompting in the strict sense: the documents are still supplied as model input. It is treated separately here because the design question is about input capacity and document assembly, while prompting focuses on the instructions and examples that guide the model.
+
 ### More context is not automatically better
 
 There are two separate questions:
