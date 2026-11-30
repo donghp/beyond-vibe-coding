@@ -799,13 +799,13 @@ Please check the applicable licensing terms before reusing or redistributing rep
 
 ## Author
 
-**Dong Hong** began programming in 1999 and has worked in software development and outsourcing environments.
+**Dong Hong** began programming in 1999 and has worked in software development and outsourcing environments. His work explores practical software engineering in the age of AI, with a focus on project-centric AI workflows, context engineering, software architecture, application security, and RAG and Agentic RAG systems.
 
-Beyond Vibe Coding reflects an ongoing effort to understand how software engineering should evolve when AI systems participate directly in analysis, implementation, testing, and delivery.
+He is the author of Beyond Vibe Coding, a practical guide to turning AI-generated code into software that can be understood, verified, maintained, and improved.
 
-The method is presented as an evolving body of practical work—not as the only way to build software.
+His approach is grounded in continuous learning, engineering discipline, and technology independence.
 
-Its principles should be tested against real project constraints, reviewed by practitioners, and improved when evidence shows a better approach.
+AI is a tool. Engineering is our capability.
 
 ---
 
