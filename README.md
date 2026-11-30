@@ -14,7 +14,7 @@ This repository is the open engineering companion to **_BEYOND VIBE CODING: A Pr
 
 BVC does not aim to make prompts longer, build more autonomous agents, or depend on a particular AI provider. Its purpose is to help people build software that remains understandable, secure, controlled, verifiable, and maintainable as AI participates in engineering work.
 
-[**Read BEYOND VIBE CODING on Google Play Books →**](https://play.google.com/store/books/details?id=geQaEgAAQBAJ)
+**Read the book:** [**Google Play Books**](https://play.google.com/store/books/details?id=geQaEgAAQBAJ) · [**Amazon Kindle**](https://www.amazon.com/Beyond-Vibe-Coding-Thinking-Complete-ebook/dp/B0HQHLRK5Q/)
 
 ---
 
@@ -779,7 +779,7 @@ This GitHub repository provides a free practical engineering companion with spec
 
 **Read the book and explore the companion resources:**
 
-[**BEYOND VIBE CODING on Google Play Books →**](https://play.google.com/store/books/details?id=geQaEgAAQBAJ)
+[**Google Play Books**](https://play.google.com/store/books/details?id=geQaEgAAQBAJ) · [**Amazon Kindle**](https://www.amazon.com/Beyond-Vibe-Coding-Thinking-Complete-ebook/dp/B0HQHLRK5Q/)
 
 ---
 
