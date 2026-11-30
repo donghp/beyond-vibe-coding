@@ -64,6 +64,11 @@ See [ROADMAP.md](ROADMAP.md) for the complete episode map and [roadmap.yaml](roa
 - [Layer6 RAGEC external research review](research/EXTERNAL_RESEARCH_REVIEW_LAYER6_RAG_ERROR_CLASSIFICATION.md): source-grounded critical analysis of the 16-type taxonomy, annotation data, diagnostic method, implementation caveats, and transferability.
 - [BVC RAG Failure Diagnosis and Evaluation Standard v0.1](research/RAG_FAILURE_DIAGNOSIS_AND_EVALUATION_STANDARD_V0.1.md): proposed BVC diagnostic record, multi-label model, evidence requirements, evaluation protocol, and roadmap integration.
 
+## Research knowledge system
+
+- [Knowledge Source Catalog](research/KNOWLEDGE_SOURCE_CATALOG.md): curated academic, official, implementation, and practitioner sources with scope and caveats.
+- [PDF-to-Markdown Ingestion Standard](research/PDF_TO_MARKDOWN_INGESTION_STANDARD.md): document conversion, page fidelity, figure/table handling, provenance, QA, and rights controls.
+
 ## Project continuity and ChatGPT handoff
 
 - [BOOTSTRAP.md](BOOTSTRAP.md) is the mandatory single entry point for restoring this project's state in a new ChatGPT conversation.

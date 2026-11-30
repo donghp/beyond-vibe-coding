@@ -97,7 +97,7 @@ Read:
 4. `rag/research/RAG_FAILURE_DIAGNOSIS_AND_EVALUATION_STANDARD_V0.1.md`
 5. `rag/research/EXTERNAL_RESEARCH_REVIEW_LAYER6_RAG_ERROR_CLASSIFICATION.md`
 
-Then list all current files under `rag/research/`. Read additional research materials relevant to the requested episode. The list above is the current minimum set, not permission to ignore newly added research documents.
+Then list all current files under `rag/research/`. Read additional research materials relevant to the requested episode. The list above is the current minimum set, not permission to ignore newly added research documents. Also read `KNOWLEDGE_SOURCE_CATALOG.md` and `PDF_TO_MARKDOWN_INGESTION_STANDARD.md` when discovering sources or ingesting PDFs.
 
 ### 4.5 Reconstruct phase and episode state
 - Read the relevant `PHASE_README.md`.
@@ -172,13 +172,28 @@ Mandatory principles:
 1. Research before writing.
 2. State the engineering problem, workload, assumptions, and constraints.
 3. Explain the mechanism before introducing frameworks or vendors.
-4. Prefer original peer-reviewed research, official standards, official documentation, source code, and reproducible experiments.
-5. Keep claim-to-source traceability.
-6. Distinguish established concepts, implementation-specific behavior, empirical findings, engineering recommendations, and open questions.
-7. Never invent statistics, benchmarks, customer deployments, quotations, or references.
-8. Identify limitations, failure modes, and trade-offs.
-9. Use implementation versions and access dates for changing technical details.
-10. Do not turn an introductory episode into an exhaustive encyclopedia. Respect the learning sequence and refer forward to deeper episodes.
+4. Apply the mandatory multi-layer research process in `research/RESEARCH_METHOD.md` to every episode.
+5. Prefer original academic/primary research, applicable standards, official documentation, source code, and reproducible experiments according to the claim being made.
+6. Keep claim-to-source traceability using `EVIDENCE_REGISTER.md` and an episode-specific claim ledger.
+7. Classify sources by authority and role: primary research (including individually evaluated ACL Anthology papers), standard/specification, official implementation documentation, code/dataset, practitioner explainer, or community lead.
+8. Distinguish established concepts, implementation-specific behavior, empirical findings, engineering recommendations, and open questions.
+9. Never invent statistics, benchmarks, customer deployments, quotations, or references.
+10. Identify limitations, failure modes, counter-evidence, alternatives, and trade-offs.
+11. Record versions and access dates for changing technical details.
+12. Do not turn an introductory episode into an exhaustive encyclopedia. Respect the learning sequence and refer forward to deeper episodes.
+### Required multi-layer research execution
+
+For every episode, execute and record all relevant layers from the research method:
+- Question decomposition and scope.
+- Academic/primary research discovery and citation-chain review (including ACL Anthology where relevant).
+- Standards/specification and security review where applicable.
+- Official implementation and pinned source-code review (including LangChain or Microsoft Azure AI Search only where relevant to the selected architecture).
+- Dataset/benchmark/experiment inspection and reproducibility assessment.
+- Practitioner perspective (including ByteByteGo) for intuition and discovery only.
+- Counter-evidence, alternatives, failure analysis, and limitations.
+- Claim-to-source triangulation, mechanism synthesis, and research exit decision.
+
+The depth and number of sources should match the episode's risk and complexity. Do not force irrelevant source categories into an episode; record why a layer is not applicable where material.
 
 ### Required episode structure
 Use `rag/templates/EPISODE_TEMPLATE.md` as the structural baseline and adapt it to the target episode:
@@ -211,6 +226,15 @@ A public article should be clear, precise, technically rigorous, and readable. E
 - Cite original ideas, facts, equations, and research findings.
 - Respect licenses for code, datasets, images, and figures.
 - Follow the exact public-facing footer in the editorial standard.
+
+### Knowledge-source quality bar
+
+- Prefer primary research for scientific and empirical claims.
+- Prefer official standards/specifications for normative protocol and security claims.
+- Prefer official documentation and source code for implementation-specific behavior, pinned to version/commit.
+- Use practitioner explainers (including ByteByteGo) to build intuition, discover diagrams, and identify research questions, not as sole support for material technical claims.
+- Treat community posts as leads unless independently corroborated.
+- Record source scope, limitations, last-checked date, and episode relevance.
 
 ## 8. RAG series editorial model
 

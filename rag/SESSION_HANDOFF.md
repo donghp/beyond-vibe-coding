@@ -39,13 +39,15 @@
 - Episode template: `templates/EPISODE_TEMPLATE.md`
 - Episode metadata template: `templates/EPISODE_METADATA_TEMPLATE.yaml`
 
-## 4. Knowledge source updates
-- PR #99 was initially open on branch `research/rag-knowledge-library`; its proposed knowledge catalogue and PDF ingestion standard were not merged at that point.
-- The user explicitly requested immediate addition of LangChain Deep Agents RAG documentation and ByteByteGo EP169 to the canonical Evidence Register on `main`.
-- `EVIDENCE_REGISTER.md` now includes SRC-035 (LangChain official Deep Agents RAG docs) and SRC-036 (ByteByteGo EP169).
-- `KNOWLEDGE_SOURCE_CATALOG.md` now exists on `main` and includes LangChain and ByteByteGo references with authority classification and caveats.
-- The prior PR #99 branch includes broader catalogue/PDF standard work; check PR status and reconcile before any further merge. Do not assume those files are canonical solely because this checkpoint mentions them.
+## 4. Research knowledge system — reconciliation candidate
 
+- The source library combines three complementary families: (1) ACL Anthology and other primary academic research; (2) official documentation and implementation references, including LangChain Deep Agents and Microsoft Azure AI Search indexing lifecycle; and (3) practitioner/system-design explainers such as ByteByteGo.
+- KNOWLEDGE_SOURCE_CATALOG.md is the curated cross-episode map. EVIDENCE_REGISTER.md is the claim-support registry; catalogue inclusion alone does not prove a claim.
+- PDF_TO_MARKDOWN_INGESTION_STANDARD.md governs conversion provenance, page fidelity, figures/tables/equations, quality assurance, and rights. Original source PDFs remain authoritative.
+- RESEARCH_METHOD.md now defines the approved multi-layer process required for every episode: question decomposition, academic/primary evidence, standards, official implementation, datasets/experiments, practitioner discovery, counter-evidence, triangulation, and engineering synthesis.
+- Source authority is contextual: ACL Anthology papers support claims only within their actual study/venue scope; LangChain docs support LangChain-specific implementation behavior; ByteByteGo is secondary discovery material, not sole support for material technical claims.
+- Incremental indexing/lifecycle references are routed primarily to Episodes 06 and 19, including change detection, updates, deletion/tombstones, child-chunk cleanup, ACL propagation, re-indexing, and rollback.
+- PR #99 is the change record for this research-library integration. Always verify its actual GitHub merge state and the latest main commit; do not infer canonical status from a branch checkpoint alone.
 ## 5. Uploaded reference material used in the prior working window
 The following files were uploaded and inspected in the prior session. Their availability in a future conversation is not guaranteed; use repository equivalents or ask for re-upload when exact page-level review is needed.
 - `RAG_001(1).pdf` — Rahul Yadav, handwritten RAG study notes (19 parsed pages; scan-based).
