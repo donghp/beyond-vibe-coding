@@ -10,8 +10,8 @@ Build the foundational mental model for retrieval-augmented generation and disti
 
 ## Episode sequence
 
-- RAG-001 — What Is RAG? How AI Finds External Knowledge Before It Answers
-- RAG-002 — Prompting vs. RAG vs. Fine-Tuning vs. Long Context
+- [RAG-001 — What Is RAG? How AI Finds External Knowledge Before It Answers](episode-01-what-is-rag/README.md) — Published
+- [RAG-002 — Prompting vs. RAG vs. Fine-Tuning vs. Long Context](episode-02-prompting-rag-fine-tuning-long-context/episode-02.md) — Ready to publish
 - RAG-003 — Parametric vs. External Knowledge
 - RAG-004 — How a Question Flows Through RAG
 
@@ -30,7 +30,8 @@ Readers should be able to explain why a language model may need external knowled
 - [x] Episode 01 published in English on DEV.to.
 - [x] Episode 01 published in Vietnamese on Viblo.
 - [x] Episode 01 shared as a professional article on LinkedIn.
-- [ ] Episodes 02–04 researched and reviewed.
+- [x] Episode 02 researched, written, and prepared for publication.
+- [ ] Episodes 03–04 researched and reviewed.
 - [ ] Phase-level conceptual map and glossary reviewed.
 
 ---
