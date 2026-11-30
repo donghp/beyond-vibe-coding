@@ -64,6 +64,13 @@ See [ROADMAP.md](ROADMAP.md) for the complete episode map and [roadmap.yaml](roa
 - [Layer6 RAGEC external research review](research/EXTERNAL_RESEARCH_REVIEW_LAYER6_RAG_ERROR_CLASSIFICATION.md): source-grounded critical analysis of the 16-type taxonomy, annotation data, diagnostic method, implementation caveats, and transferability.
 - [BVC RAG Failure Diagnosis and Evaluation Standard v0.1](research/RAG_FAILURE_DIAGNOSIS_AND_EVALUATION_STANDARD_V0.1.md): proposed BVC diagnostic record, multi-label model, evidence requirements, evaluation protocol, and roadmap integration.
 
+## Project continuity and ChatGPT handoff
+
+- [BOOTSTRAP.md](BOOTSTRAP.md) is the mandatory single entry point for restoring this project's state in a new ChatGPT conversation.
+- [SESSION_HANDOFF.md](SESSION_HANDOFF.md) records the latest known session checkpoint; always verify it against current GitHub state.
+- Start a new conversation by attaching `BOOTSTRAP.md` (or asking the assistant to fetch it from this directory) and running the ONE-COMMAND PROJECT INITIALIZATION PROMPT inside it.
+- GitHub remains the canonical source of truth. Chat-only drafts are not approved manuscripts and must not be committed without explicit author approval.
+
 ## Starting points
 
 1. Read [the roadmap](ROADMAP.md).
