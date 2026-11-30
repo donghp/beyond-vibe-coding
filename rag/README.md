@@ -12,7 +12,7 @@ The program is organized into five phases and 24 episodes. Its purpose is to hel
 
 This GitHub directory is the maintained source repository for this learning series, including research briefs, manuscript source, diagrams, evidence, metadata, and revision history.
 
-The official English publication channel is [DEV.to — @donghp](https://dev.to/donghp). Community channels such as LinkedIn, Medium, X, and Facebook distribute summaries and adaptations that link back to the original source and official publication.
+The official English publication channel is [DEV.to — @donghp](https://dev.to/donghp). Community and professional channels such as LinkedIn, Medium, X, and Facebook distribute articles, summaries, and adaptations that link back to the maintained source and primary publication.
 
 See [the publication and source-of-truth policy](../docs/PUBLICATION_AND_SOURCE_OF_TRUTH_POLICY.md).
 
@@ -48,12 +48,15 @@ See [ROADMAP.md](ROADMAP.md) for the complete episode map and [roadmap.yaml](roa
 
 ## Publication status
 
-- Episode 01, **What Is RAG? How AI Finds External Knowledge Before It Answers**, is published on DEV.to and Viblo.
+- Episode 01, **What Is RAG? How AI Finds External Knowledge Before It Answers**, is published on DEV.to (English primary) and Viblo (Vietnamese), and has also been published/shared as a professional article on LinkedIn.
 - Remaining episodes are roadmap entries and research briefs unless explicitly marked otherwise.
 - A roadmap entry is not evidence that a manuscript, implementation, benchmark, or publication is complete.
 
-DEV.to: https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76  
-Viblo: https://viblo.asia/p/bai-01-rag-la-gi-vi-sao-ai-can-tra-cuu-tri-thuc-ben-ngoai-XP4WE9prL7G
+**Episode 01 publication record**
+
+- LinkedIn (professional article / distribution): https://www.linkedin.com/pulse/rag-explained-how-ai-uses-external-knowledge-answer-dong-hong-vgdkc/
+- DEV.to (English primary): https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76
+- Viblo (Vietnamese): https://viblo.asia/p/bai-01-rag-la-gi-vi-sao-ai-can-tra-cuu-tri-thuc-ben-ngoai-XP4WE9prL7G
 
 
 ## Advanced research and engineering standards
