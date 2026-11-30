@@ -47,6 +47,21 @@ A source can be authoritative for one claim and weak for another. Always classif
 | KSC-A06 | [ARES: An Automated Evaluation Framework for RAG Systems](https://arxiv.org/abs/2311.09476) | RAG evaluation framework and evaluation dimensions | RAG-016. Read the paper's evaluator training and experimental setup; do not collapse its metrics into generic retrieval metrics. |
 | KSC-A07 | [Introduction to Information Retrieval — Stanford](https://nlp.stanford.edu/IR-book/) | Inverted indexes, ranking, evaluation, precision/recall, relevance | RAG-011–016. Foundational IR reference; distinguish IR metrics from RAG-specific judge metrics. |
 
+
+
+## 3A. Additional primary research and surveys discovered (2026-11-30)
+
+| ID | Source | Main topics | Recommended use / caveat |
+|---|---|---|---|
+| KSC-A08 | Li et al. (2025), [A Survey of RAG-Reasoning Systems in Large Language Models](https://aclanthology.org/2025.findings-emnlp.648/) | Reasoning-enhanced RAG; RAG-enhanced reasoning; synergized RAG–reasoning; agentic search/thought interleaving | RAG-015 and RAG-020–024. Survey taxonomy; use its cited primary papers for detailed mechanism claims. |
+| KSC-A09 | Abootorabi et al. (2025), [Ask in Any Modality: A Comprehensive Survey on Multimodal RAG](https://aclanthology.org/2025.findings-acl.861/) | Multimodal RAG across text, images, audio, video; cross-modal alignment; data, metrics, evaluation, fusion and generation | Future multimodal expansion and RAG-005–010. Survey, not a substitute for individual model/system papers. |
+| KSC-A10 | [Retrieved But Not Reliable: A Survey on Attacks, and Defenses in RAG](https://aclanthology.org/2026.findings-emnlp.1269/) | Corpus poisoning, backdoors, privacy leakage, fairness, pipeline-aware attack/defense | RAG-018. Use exact threat models and defense assumptions; complement with applicable security standards and system-specific threat modelling. |
+| KSC-A11 | Deng et al. (2026), [Data-Centric Perspectives on Agentic RAG: A Survey](https://aclanthology.org/2026.findings-acl.78/) | Agentic RAG data lifecycle, task construction, evaluation data, training data and benchmarks | RAG-020–024. Survey focus is data-centric; inspect the cited task datasets and benchmarks before adopting conclusions. |
+| KSC-A12 | Yan et al. (2024), [Corrective Retrieval Augmented Generation](https://arxiv.org/abs/2401.15884) | Retrieval-quality evaluator; confidence-triggered corrective actions; web-search fallback; decompose/recompose | RAG-011, RAG-015, RAG-020. Preprint/paper; do not treat its reported experiments as universal gains. |
+| KSC-A13 | Asai et al. (2023), [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](https://arxiv.org/abs/2310.11511) | Adaptive retrieval, reflection tokens, critique of retrieved passages and generated outputs | RAG-020/021 and links to RAG-016/017. A trained framework, not merely a prompt pattern. |
+| KSC-A14 | Gao et al. (2022), [Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE)](https://arxiv.org/abs/2212.10496) | Hypothetical Document Embeddings; generated hypothetical document as retrieval pivot | RAG-015. Hypothetical text is not evidence; it is encoded to locate real corpus documents. |
+| KSC-A15 | Edge et al. (2024), [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130) | Entity graph construction, community summaries, local and global corpus-level questions | RAG-023. Distinguish Microsoft's GraphRAG implementation/pipeline from graph retrieval as a broad concept. |
+
 ## 4. Official documentation and implementation sources
 
 | ID | Source | Main topics | Recommended use / caveat |
