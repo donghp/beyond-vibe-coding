@@ -60,27 +60,21 @@ The following files were uploaded and inspected in the prior session. Their avai
 Do not assume those upload binaries automatically transfer to a future conversation. The EACL paper is also recorded in the repository evidence register and external review. Reopen exact PDFs when page-level details are required.
 
 ## 6. Episode 02 — current working target
+
 **ID:** RAG-002  
 **Title:** Prompting vs. RAG vs. Fine-Tuning vs. Long Context  
 **Phase:** I — Understanding RAG  
-**Canonical status:** planned  
-**Immediate next step:** continue author review/revision of the chat-only draft or rebuild the manuscript from the brief and research standards.
+**Canonical status:** `ready_to_publish`  
+**Version:** 1.0.0  
+**Manuscript:** [episode-02.md](episodes/phase-1-understanding-rag/episode-02-prompting-rag-fine-tuning-long-context/episode-02.md)
 
-Core questions already established in the canonical brief:
-1. What problems are solved by better instructions alone?
-2. When does retrieval provide a better external knowledge boundary?
-3. What kinds of behavior or task adaptation justify fine-tuning?
-4. When is long-context prompting sufficient without a retrieval index?
-5. How do these methods combine in real system designs?
-6. Which task requirements make SQL, APIs, or rules engines more appropriate than all four?
-
-Guardrails:
-- Do not claim fine-tuning is a reliable method for maintaining frequently changing factual knowledge.
-- Do not claim long context guarantees the model will use every supplied passage.
-- Do not present RAG as universally superior.
-- Clearly distinguish original 2020 RAG formulation from common modern retrieve-and-prompt patterns.
-- Avoid unsupported comparative cost or performance numbers.
-- Treat the enterprise policy example as illustrative, not a real deployment.
+- The author explicitly approved the RAG-002 content on 2026-12-01.
+- The complete English manuscript was added as `episode-02.md`; the original `README.md` remains the episode brief and now links to the manuscript.
+- Seven original vector figures are stored in the episode's `figures/` directory and embedded in the manuscript.
+- Episode metadata and `episodes-index.yaml` were updated to `ready_to_publish`; DEV.to, Viblo, LinkedIn, and Medium publication URLs remain unrecorded because publication has not occurred.
+- Evidence Register additions: SRC-037 (Brown et al., few-shot/in-context learning), SRC-038 (Wei et al., instruction tuning), and SRC-039 (Anthropic context-window documentation). SRC-016 was updated to the COLM 2024 proceedings record for RAFT.
+- The article distinguishes the original jointly fine-tuned 2020 RAG architecture from common modern retrieve-then-generate application patterns. RAG-versus-long-context findings are explicitly bounded to the cited experimental settings.
+- No publication status is claimed. Do not change the episode to `published` or record publication URLs until they are verified.
 
 ## 7. Important editorial continuity
 - Episode 01 remains the foundational article; do not overload it with advanced algorithms.
