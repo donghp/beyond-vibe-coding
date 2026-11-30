@@ -19,10 +19,17 @@ Build the foundational mental model for retrieval-augmented generation and disti
 
 Readers should be able to explain why a language model may need external knowledge, trace the three core RAG stages, identify the limits of retrieval augmentation, and make an initial architecture choice based on workload requirements.
 
+## Publication record — Episode 01
+
+- **LinkedIn (professional article / distribution):** https://www.linkedin.com/pulse/rag-explained-how-ai-uses-external-knowledge-answer-dong-hong-vgdkc/
+- **DEV.to (English primary):** https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76
+- **Viblo (Vietnamese):** https://viblo.asia/p/bai-01-rag-la-gi-vi-sao-ai-can-tra-cuu-tri-thuc-ben-ngoai-XP4WE9prL7G
+
 ## Phase exit criteria
 
 - [x] Episode 01 published in English on DEV.to.
 - [x] Episode 01 published in Vietnamese on Viblo.
+- [x] Episode 01 shared as a professional article on LinkedIn.
 - [ ] Episodes 02–04 researched and reviewed.
 - [ ] Phase-level conceptual map and glossary reviewed.
 
