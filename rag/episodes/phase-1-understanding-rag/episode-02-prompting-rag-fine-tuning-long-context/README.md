@@ -50,15 +50,20 @@ When an AI application needs different behavior, more information, or access to 
 - Treat the employee leave-policy scenario as illustrative, not an actual company policy.
 - Treat the RAG-versus-long-context findings as bounded by the models, datasets, and experimental settings in the cited study.
 
-## Figures
+## Figures and text diagrams
 
-1. [Four approaches to extend an LLM](figures/fig-01-four-levers.svg)
-2. [Prompting changes the request](figures/fig-02-prompting.svg)
-3. [RAG: prepare knowledge, retrieve at answer time](figures/fig-03-rag-flow.svg)
-4. [Fine-tuning updates model parameters](figures/fig-04-fine-tuning.svg)
-5. [Long context and evidence position](figures/fig-05-long-context.svg)
-6. [Architecture selection guide](figures/fig-06-architecture-choice.svg)
-7. [Combined LLM application](figures/fig-07-combined-architecture.svg)
+The manuscript currently uses **text-based conceptual diagrams** directly in Markdown. This keeps the engineering flows reviewable, accessible, easy to revise, and independent of image-rendering issues.
+
+The seven text diagrams cover:
+1. Four approaches at a glance.
+2. Prompt construction at inference time.
+3. Offline RAG preparation and online retrieval.
+4. Fine-tuning: training and inference stages.
+5. Long-context input assembly.
+6. Architecture selection by missing capability.
+7. A combined architecture with explicit data paths.
+
+Previously generated SVG files remain in the separate `figures/` directory as unapproved draft assets. They are **not embedded in the manuscript** and are not the current source of the article's diagrams. No new PNG/SVG assets should be created or embedded until the author reviews and explicitly approves the corresponding PNG. Only an approved PNG may subsequently be converted into SVG.
 
 ## Evidence
 
@@ -76,5 +81,6 @@ See the article’s references and [EVIDENCE_REGISTER.md](../../../research/EVID
 ## Change log
 
 - 0.1.0 — Initial episode brief and research questions.
-- 1.0.0 — Approved English manuscript and seven original vector figures prepared; research references reconciled with the Evidence Register.
+- 1.0.0 — Approved English manuscript prepared; research references reconciled with the Evidence Register.
+- 1.0.1 — Replaced all embedded image references with seven text-based Markdown diagrams. Existing SVG drafts remain unapproved and unembedded; PNG-first visual review is required before any future SVG conversion.
 

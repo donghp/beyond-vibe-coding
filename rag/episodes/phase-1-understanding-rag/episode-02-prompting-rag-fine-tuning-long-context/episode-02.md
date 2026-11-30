@@ -30,9 +30,81 @@ It is:
 
 > **What exactly needs to change: the instructions, the knowledge available, the model’s learned behavior, or the amount of information it can consider at once?**
 
-![Four approaches to extend an LLM: prompting, RAG, fine-tuning, and long context.](figures/fig-01-four-levers.svg)
+### The four approaches at a glance
 
-*Figure 1. Four different levers around an LLM. They solve different problems and can be combined.*
+## Four different engineering interventions
+
+**A. Prompting — Instructions**
+
+**Instructions + Examples + Task Input**  
+↓  
+**LLM (same model weights)**  
+↓  
+**Response**
+
+Change the instructions and examples without changing model weights.
+
+**B. RAG — External Knowledge**
+
+**Offline knowledge preparation**
+
+Source Documents  
+↓  
+Parse · Clean · Chunk · Add Metadata  
+↓  
+Embedding / Search Index
+
+**At answer time**
+
+User Question  
+↓  
+Retrieve Candidate Passages  
+↓  
+Filter and Rank Evidence  
+↓  
+**Selected Evidence + Prompt**  
+↓  
+**LLM**  
+↓  
+**Grounded Response**
+
+Retrieve relevant external knowledge and supply selected evidence to the model.
+
+**C. Fine-Tuning — Model Adaptation**
+
+**Training Dataset**  
+↓  
+**Training / Adaptation**  
+↓  
+Evaluate and Version  
+↓  
+**Adapted Model / Checkpoint**
+
+**At answer time**
+
+Task Request  
+↓  
+**Adapted Model**  
+↓  
+**Response**
+
+Modify model parameters or a parameter-efficient adaptation layer through training.
+
+**D. Long Context — More Input Information**
+
+**Documents + Conversation History + Instructions + User Question**  
+↓  
+Select · Order · Assemble within the token budget  
+↓  
+**Large Input Context**  
+↓  
+**LLM with Extended Context**  
+↓  
+**Response**
+
+Supply more information directly in the request without requiring a separate retrieval index.
+
+These diagrams show conceptual differences, not a claim that the approaches cannot share components.
 
 ## 1. Start with the problem, not the technology
 
@@ -98,9 +170,17 @@ A longer instruction is not a substitute for missing evidence.
 
 **Engineering lesson:** improve the prompt first when the information is already available and the main issue is how the model is being asked to use it.
 
-![Prompt construction: instructions, examples, and task input are assembled into a request; the model weights remain unchanged.](figures/fig-02-prompting.svg)
+### Prompt construction at inference time
 
-*Figure 2. Prompting changes the input presented to the model. It does not update the model’s parameters.*
+**Instructions + Examples + Task Input**  
+↓  
+**Assembled Prompt / Request**  
+↓  
+**LLM (unchanged model weights)**  
+↓  
+**Response**
+
+The application changes what it asks and how it frames the task. It does not retrain the model.
 
 ## 3. RAG: retrieve external evidence when the answer is needed
 
@@ -145,9 +225,36 @@ The retriever may miss the relevant passage. A document may be outdated. A chunk
 
 Retrieval quality and answer quality must therefore be evaluated separately. A retrieved passage is a candidate source of evidence, not proof that the final answer is correct.
 
-![RAG pipeline with offline document preparation and online retrieval, filtering, context assembly, and answer generation.](figures/fig-03-rag-flow.svg)
+### RAG has two distinct operating stages
 
-*Figure 3. RAG separates preparation of searchable knowledge from retrieval at question time.*
+**Stage 1 — Offline knowledge preparation**
+
+**Source Documents**  
+↓  
+**Parse and Clean**  
+↓  
+**Chunk + Metadata**  
+↓  
+**Embed / Build Search Index**
+
+This stage prepares external knowledge before a user asks a question.
+
+**Stage 2 — Online retrieval and generation**
+
+**User Question**  
+↓  
+**Retrieve Candidate Passages**  
+↓  
+**Filter / Rank**  
+(version · effective date · permissions · relevance)  
+↓  
+**Selected Evidence + User Question + Instructions**  
+↓  
+**LLM**  
+↓  
+**Answer with Traceable Sources**
+
+The index is prepared separately; retrieval selects evidence for each request. Retrieval is not itself a guarantee that the final answer is correct.
 
 ## 4. Fine-tuning: change what the model has learned
 
@@ -190,9 +297,27 @@ The two approaches are not mutually exclusive. RAFT (Retrieval-Augmented Fine-Tu
 
 This is an example of adapting model behavior to work better with retrieved evidence—not replacing the need for the evidence source itself.
 
-![Fine-tuning workflow: curated examples update model parameters and produce a versioned checkpoint.](figures/fig-04-fine-tuning.svg)
+### Fine-tuning separates training from inference
 
-*Figure 4. Fine-tuning adapts the model through training. It is not an automatic synchronization mechanism for changing documents.*
+**Training time**
+
+**Curated Training Dataset**  
+↓  
+**Training / Adaptation**  
+↓  
+**Evaluation**  
+↓  
+**Versioned Adapted Model or Adapter**
+
+**Inference time**
+
+**Task Request + Prompt**  
+↓  
+**Fine-Tuned Model**  
+↓  
+**Response**
+
+Training updates model parameters or an adaptation layer. The deployed checkpoint must be versioned and evaluated; it does not automatically synchronize with changing external documents.
 
 ## 5. Long context: give the model more information in one request
 
@@ -227,9 +352,23 @@ The result is useful, but it is not a universal ranking. Model generations, data
 
 **Engineering lesson:** use long context when the input set is bounded and the task benefits from considering those documents together. Use retrieval when the application must select from a much larger or changing collection. Measure both when the trade-off is important.
 
-![Long-context workflow: select and assemble documents inside a context window, while accounting for token budget and evidence position.](figures/fig-05-long-context.svg)
+### Long-context input assembly
 
-*Figure 5. A larger input can hold more information, but capacity alone does not guarantee reliable use of every passage.*
+**Documents + Conversation History + Instructions + User Question**  
+↓  
+**Select and Order Material**  
+↓  
+**Assemble within the Token Budget**  
+↓  
+**One Larger Context Window**  
+↓  
+**LLM**  
+↓  
+**Response**
+
+The documents are still supplied as model input. Long context changes the amount and arrangement of information in that input; it does not guarantee that every passage will be used equally well.
+
+**Capacity is not the same as reliable evidence use.**
 
 ## 6. Compare the four approaches
 
@@ -250,9 +389,26 @@ Cost depends on the model, input length, request volume, retrieval infrastructur
 
 Start with the requirement that is missing.
 
-![Architecture selection guide for deciding between prompting, RAG, fine-tuning, long context, and deterministic data services.](figures/fig-06-architecture-choice.svg)
+### A text-based architecture decision guide
 
-*Figure 6. A practical decision guide. It starts with the problem rather than the popularity of a technique.*
+**Start — Identify the missing capability**
+
+- **Need clearer instructions, examples, or output structure?**  
+  → Start with **Prompting**.
+
+- **Need current or external information from a large or changing collection?**  
+  → Consider **RAG**. If the information is structured or authoritative in an application system, consider an **API or SQL query** instead.
+
+- **Need the model to learn a recurring task behavior or domain-specific response pattern?**  
+  → Evaluate **Fine-Tuning**, using a prompting baseline and representative training data.
+
+- **Need to consider a bounded set of large documents together in one request?**  
+  → Consider **Long Context**, while testing evidence use and token-budget constraints.
+
+- **Need exact records, calculations, or deterministic business rules?**  
+  → Prefer the relevant **system of record, API, SQL query, or rules engine**.
+
+These are alternative starting points based on the missing capability, not steps in one sequential workflow. Validate the choice against the actual workload.
 
 A few examples make the choice clearer:
 
@@ -278,9 +434,52 @@ A production architecture may use several of these mechanisms together:
 
 The goal is not to use all four. It is to introduce each component only when the workload justifies it.
 
-![Combined architecture showing prompting, a fine-tuned model, RAG evidence, and context assembly working together.](figures/fig-07-combined-architecture.svg)
+### A combined architecture — distinct responsibilities, explicit data paths
 
-*Figure 7. A combined architecture. Each mechanism has a distinct responsibility; complexity should be justified by requirements.*
+**Offline preparation**
+
+**Training Examples**  
+↓  
+Fine-Tuning / Adaptation  
+↓  
+**Versioned Adapted Model**
+
+**Knowledge Sources**  
+↓  
+Parse · Chunk · Index  
+↓  
+**Searchable Knowledge Store**
+
+**Runtime request**
+
+**User Question**  
+↓  
+**Prompt Builder**  
+(instructions · task · constraints · output format)
+
+The question can also be sent to the retrieval or application-data path:
+
+**User Question**  
+↓  
+**Retriever / API / SQL**  
+↓  
+**Permission-Checked Evidence or Structured Result**
+
+**Context Assembly**
+
+Prompt + User Question + Selected Evidence + Bounded Supporting Documents  
+↓  
+**Context Window**
+
+**Model Selection**
+
+Base Model **or** Versioned Fine-Tuned Model  
+↓  
+**Generated Response**  
+↓  
+Validation / Citation Checks, when required
+
+The adapted model is a model choice at inference time; it is not a separate evidence source. RAG and APIs supply information, while the prompt and context assembly determine what the model receives. Combine only the components justified by the workload.
 
 ## 9. Five questions to ask before building
 

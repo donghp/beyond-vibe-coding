@@ -65,16 +65,18 @@ Do not assume those upload binaries automatically transfer to a future conversat
 **Title:** Prompting vs. RAG vs. Fine-Tuning vs. Long Context  
 **Phase:** I — Understanding RAG  
 **Canonical status:** `ready_to_publish`  
-**Version:** 1.0.0  
+**Version:** 1.0.1  
 **Manuscript:** [episode-02.md](episodes/phase-1-understanding-rag/episode-02-prompting-rag-fine-tuning-long-context/episode-02.md)
 
 - The author explicitly approved the RAG-002 content on 2026-12-01.
-- The complete English manuscript was added as `episode-02.md`; the original `README.md` remains the episode brief and now links to the manuscript.
-- Seven original vector figures are stored in the episode's `figures/` directory and embedded in the manuscript.
-- Episode metadata and `episodes-index.yaml` were updated to `ready_to_publish`; DEV.to, Viblo, LinkedIn, and Medium publication URLs remain unrecorded because publication has not occurred.
-- Evidence Register additions: SRC-037 (Brown et al., few-shot/in-context learning), SRC-038 (Wei et al., instruction tuning), and SRC-039 (Anthropic context-window documentation). SRC-016 was updated to the COLM 2024 proceedings record for RAFT.
-- The article distinguishes the original jointly fine-tuned 2020 RAG architecture from common modern retrieve-then-generate application patterns. RAG-versus-long-context findings are explicitly bounded to the cited experimental settings.
-- No publication status is claimed. Do not change the episode to `published` or record publication URLs until they are verified.
+- The complete English manuscript is maintained in `episode-02.md`; `README.md` is the episode brief.
+- The author has instructed that the GitHub manuscript must use text/Markdown diagrams for now. Do not embed images in the manuscript.
+- Seven legacy SVG draft assets remain in the separate `figures/` directory, unapproved and unembedded. Do not modify or delete them as part of this text-only change.
+- **Future visual workflow:** create one PNG at a time, show it to the author, revise until explicitly approved, and only then convert that approved design into SVG. Do not create SVG first. Do not move to the next PNG until the current one is reviewed.
+- The manuscript now presents seven text-based diagrams: four approaches overview; prompting flow; offline/online RAG flow; fine-tuning training/inference; long-context assembly; architecture decision guide; combined application data paths.
+- Episode metadata version is 1.0.1; manuscript remains `ready_to_publish`. DEV.to, Viblo, LinkedIn, and Medium URLs remain unrecorded because publication has not occurred.
+- Evidence Register contains SRC-037 (Brown et al.), SRC-038 (Wei et al.), and SRC-039 (Anthropic context windows). SRC-016 points to the COLM 2024 RAFT proceedings record.
+- No publication status is claimed. Do not change the episode to `published` or record publication URLs until verified.
 
 ## 7. Important editorial continuity
 - Episode 01 remains the foundational article; do not overload it with advanced algorithms.
