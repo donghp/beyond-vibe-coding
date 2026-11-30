@@ -769,15 +769,11 @@ Please do not publish secrets, credentials, personal data, customer information,
 
 **_BEYOND VIBE CODING: A Practical Guide to Building Real-World Software with AI_**
 
-**Author: Dong Hong**
+The book develops the ideas behind this repository across 21 chapters—from Vibe Coding and task decomposition to context engineering, project continuity, verification, governance, architecture, and real-world product outcomes.
 
-The book develops the ideas behind this repository across 21 chapters, from Vibe Coding and task decomposition to context engineering, project continuity, verification, governance, architecture, and real-world product outcomes.
+It provides the broader reasoning, engineering method, trade-offs, and deeper discussion. This repository complements the book with practical specifications, templates, examples, validation tools, projects, and hands-on guides.
 
-The book provides the broader reasoning, engineering method, trade-offs, and deeper discussion.
-
-This GitHub repository provides a free practical engineering companion with specifications, templates, examples, validation tools, practical projects, and hands-on guides.
-
-**Read the book and explore the companion resources:**
+**Explore the book:**
 
 [**Google Play Books**](https://play.google.com/store/books/details?id=geQaEgAAQBAJ) · [**Amazon Kindle**](https://www.amazon.com/Beyond-Vibe-Coding-Thinking-Complete-ebook/dp/B0HQHLRK5Q/)
 
@@ -799,18 +795,12 @@ Please check the applicable licensing terms before reusing or redistributing rep
 
 ## Author
 
-**Dong Hong** began programming in 1999 and has worked in software development and outsourcing environments. His work explores practical software engineering in the age of AI, with a focus on project-centric AI workflows, context engineering, software architecture, application security, and RAG and Agentic RAG systems.
+**Dong Hong** began programming in 1999 and has worked in software development and outsourcing environments. His work focuses on practical software engineering in the age of AI, especially project-centric workflows that keep software understandable, controlled, verifiable, and maintainable.
 
-He is the author of Beyond Vibe Coding, a practical guide to turning AI-generated code into software that can be understood, verified, maintained, and improved.
-
-His approach is grounded in continuous learning, engineering discipline, and technology independence.
-
-AI is a tool. Engineering is our capability.
+His broader technical interests include AI-assisted development, context engineering, software architecture, application security, RAG and Agentic RAG, and practical systems engineering.
 
 ---
 
 > **Security First. Human in Control. AI as Executor. Evidence before Acceptance.**
-
-**Beyond Vibe Coding** — from generating code to engineering software that can be understood, secured, verified, and continued.
 
 Copyright © 2026 **Dong Hong · Beyond Vibe Coding**. All rights reserved.
