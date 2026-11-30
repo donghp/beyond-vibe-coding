@@ -7,6 +7,7 @@
 
 ## Publication record
 
+- **LinkedIn (professional article / distribution):** https://www.linkedin.com/pulse/rag-explained-how-ai-uses-external-knowledge-answer-dong-hong-vgdkc/
 - **DEV.to (English primary):** https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76
 - **Viblo (Vietnamese):** https://viblo.asia/p/bai-01-rag-la-gi-vi-sao-ai-can-tra-cuu-tri-thuc-ben-ngoai-XP4WE9prL7G
 
@@ -94,6 +95,7 @@ See [EVIDENCE_REGISTER.md](../../../research/EVIDENCE_REGISTER.md). Verify curre
 
 - 1.0.0 — Foundational English and Vietnamese publications.
 - 1.1.0 — Added editorial record for seven figures and follow-up research refinements.
+- 1.2.0 — Added the LinkedIn professional article to the publication record; DEV.to remains the English primary publication and Viblo the Vietnamese publication.
 
 ---
 
