@@ -39,15 +39,17 @@
 - Episode template: `templates/EPISODE_TEMPLATE.md`
 - Episode metadata template: `templates/EPISODE_METADATA_TEMPLATE.yaml`
 
-## 4. Research knowledge system — reconciliation candidate
+## 4. Research knowledge system — integrated into main
 
-- The source library combines three complementary families: (1) ACL Anthology and other primary academic research; (2) official documentation and implementation references, including LangChain Deep Agents and Microsoft Azure AI Search indexing lifecycle; and (3) practitioner/system-design explainers such as ByteByteGo.
-- KNOWLEDGE_SOURCE_CATALOG.md is the curated cross-episode map. EVIDENCE_REGISTER.md is the claim-support registry; catalogue inclusion alone does not prove a claim.
-- PDF_TO_MARKDOWN_INGESTION_STANDARD.md governs conversion provenance, page fidelity, figures/tables/equations, quality assurance, and rights. Original source PDFs remain authoritative.
-- RESEARCH_METHOD.md now defines the approved multi-layer process required for every episode: question decomposition, academic/primary evidence, standards, official implementation, datasets/experiments, practitioner discovery, counter-evidence, triangulation, and engineering synthesis.
-- Source authority is contextual: ACL Anthology papers support claims only within their actual study/venue scope; LangChain docs support LangChain-specific implementation behavior; ByteByteGo is secondary discovery material, not sole support for material technical claims.
-- Incremental indexing/lifecycle references are routed primarily to Episodes 06 and 19, including change detection, updates, deletion/tombstones, child-chunk cleanup, ACL propagation, re-indexing, and rollback.
-- PR #99 is the change record for this research-library integration. Always verify its actual GitHub merge state and the latest main commit; do not infer canonical status from a branch checkpoint alone.
+- **PR #99 was merged into main on 2026-11-30.** Squash merge commit: `19b1bae41070171019d4edef8b55a4a2df78f574` ([PR #99](https://github.com/donghp/beyond-vibe-coding/pull/99)).
+- `research/EVIDENCE_REGISTER.md` contains continuous source IDs SRC-001–SRC-036. The main-branch LangChain Deep Agents documentation (SRC-035) and ByteByteGo EP169 (SRC-036) were preserved while SRC-013–SRC-034 were integrated.
+- `research/KNOWLEDGE_SOURCE_CATALOG.md` is the curated cross-episode map for primary academic research (including individually evaluated ACL Anthology papers), official implementation documentation (including LangChain), practitioner/system-design explainers (including ByteByteGo), and official indexing-lifecycle references.
+- `research/RESEARCH_METHOD.md` defines the mandatory nine-layer research process (Layers 0–8) for each of the 24 episodes, with required research brief, source map, claim ledger, mechanism map, failure/trade-off register, experiment record when relevant, and research exit decision.
+- `research/PDF_TO_MARKDOWN_INGESTION_STANDARD.md` governs source manifests, checksum and provenance, page fidelity, figures/tables/equations, OCR review, QA, and rights. Markdown is a derived artifact; original source PDFs remain authoritative.
+- `BOOTSTRAP.md` makes the knowledge catalogue, PDF ingestion standard, and multi-layer episode research process part of future session initialization and operating rules. `README.md` links the research knowledge system.
+- Source authority remains contextual: academic papers support claims within their actual venue/method scope; LangChain documentation supports LangChain-specific implementation behavior; ByteByteGo is secondary discovery material, not sole support for material technical claims; Microsoft Azure AI Search lifecycle documentation is product-specific.
+- Incremental indexing and source lifecycle topics are primarily routed to Episodes 06 and 19, including change detection, upserts, deletions/tombstones, chunk cleanup, ACL propagation, re-indexing, and rollback.
+- No RAG episode manuscript, the five-phase/24-episode roadmap, or the Episode 02 author-approval state was changed. No files were deleted.
 ## 5. Uploaded reference material used in the prior working window
 The following files were uploaded and inspected in the prior session. Their availability in a future conversation is not guaranteed; use repository equivalents or ask for re-upload when exact page-level review is needed.
 - `RAG_001(1).pdf` — Rahul Yadav, handwritten RAG study notes (19 parsed pages; scan-based).
