@@ -39,6 +39,13 @@
 | SRC-028 | Gao et al. (2022), [Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE)](https://arxiv.org/abs/2212.10496) | Research paper / preprint | Hypothetical Document Embeddings as a retrieval query representation | Hypothetical documents are retrieval pivots, not factual evidence. |
 | SRC-029 | Edge et al. (2024), [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130) | Research paper / preprint | Entity graph and community-summary indexing for local and global corpus questions | Specific GraphRAG method; not a universal definition of all graph retrieval. |
 
+
+| SRC-030 | Microsoft Learn, [Run or Reset Indexers](https://learn.microsoft.com/en-us/azure/search/search-howto-run-reset-indexers) | Official product documentation | Change detection, high-water marks, incremental synchronization, reset | Azure AI Search-specific; deletion behavior depends on configured tracking. Accessed 2026-11-30. |
+| SRC-031 | Microsoft Learn, [Index Projections — Content Lifecycle](https://learn.microsoft.com/en-us/azure/search/search-how-to-define-index-projections) | Official product documentation | Propagation of source changes to chunk/child index projections and deletion handling | Azure AI Search-specific behavior. Accessed 2026-11-30. |
+| SRC-032 | Microsoft Learn, [Changed and Deleted Blobs](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-changed-deleted) | Official product documentation | Soft delete and avoiding orphan index records | Azure Blob-specific. Accessed 2026-11-30. |
+| SRC-033 | Microsoft Learn, [Azure AI Search Indexer Overview](https://learn.microsoft.com/en-us/azure/search/search-indexer-overview) | Official product documentation | Indexer stages, document cracking, change tracking | Azure-specific. Accessed 2026-11-30. |
+| SRC-034 | Microsoft Learn, [SharePoint Online Indexer](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sharepoint-online) | Official product documentation | Incremental SharePoint indexing, deletion detection and ACL metadata | Preview/API-version caveats apply; verify current status before implementation. Accessed 2026-11-30. |
+
 ## Evidence requirements
 
 For each episode, add an episode-specific evidence table. Record:
