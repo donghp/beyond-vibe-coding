@@ -39,7 +39,14 @@
 - Episode template: `templates/EPISODE_TEMPLATE.md`
 - Episode metadata template: `templates/EPISODE_METADATA_TEMPLATE.yaml`
 
-## 4. Uploaded reference material used in the prior working window
+## 4. Knowledge source updates
+- PR #99 was initially open on branch `research/rag-knowledge-library`; its proposed knowledge catalogue and PDF ingestion standard were not merged at that point.
+- The user explicitly requested immediate addition of LangChain Deep Agents RAG documentation and ByteByteGo EP169 to the canonical Evidence Register on `main`.
+- `EVIDENCE_REGISTER.md` now includes SRC-035 (LangChain official Deep Agents RAG docs) and SRC-036 (ByteByteGo EP169).
+- `KNOWLEDGE_SOURCE_CATALOG.md` now exists on `main` and includes LangChain and ByteByteGo references with authority classification and caveats.
+- The prior PR #99 branch includes broader catalogue/PDF standard work; check PR status and reconcile before any further merge. Do not assume those files are canonical solely because this checkpoint mentions them.
+
+## 5. Uploaded reference material used in the prior working window
 The following files were uploaded and inspected in the prior session. Their availability in a future conversation is not guaranteed; use repository equivalents or ask for re-upload when exact page-level review is needed.
 - `RAG_001(1).pdf` — Rahul Yadav, handwritten RAG study notes (19 parsed pages; scan-based).
 - `2026.eacl-long.147_AI_RAG.pdf` — Leung et al., EACL 2026, “Classifying and Addressing the Diversity of Errors in Retrieval-Augmented Generation Systems”.
@@ -48,7 +55,7 @@ The following files were uploaded and inspected in the prior session. Their avai
 
 Do not assume those upload binaries automatically transfer to a future conversation. The EACL paper is also recorded in the repository evidence register and external review. Reopen exact PDFs when page-level details are required.
 
-## 5. Episode 02 — current working target
+## 6. Episode 02 — current working target
 **ID:** RAG-002  
 **Title:** Prompting vs. RAG vs. Fine-Tuning vs. Long Context  
 **Phase:** I — Understanding RAG  
@@ -71,7 +78,7 @@ Guardrails:
 - Avoid unsupported comparative cost or performance numbers.
 - Treat the enterprise policy example as illustrative, not a real deployment.
 
-## 6. Important editorial continuity
+## 7. Important editorial continuity
 - Episode 01 remains the foundational article; do not overload it with advanced algorithms.
 - Keep five phases / 24 episodes unless the author approves a roadmap change.
 - Incremental indexing: primarily Episodes 06 and 19.
@@ -81,12 +88,12 @@ Guardrails:
 - Use EDMDS/Mermaid-first when diagrams are required; prefer no more than two important diagrams per episode.
 - Follow the exact public article footer and copyright/citation policies.
 
-## 7. Episode 01 publication record
+## 8. Episode 01 publication record
 - LinkedIn: https://www.linkedin.com/pulse/rag-explained-how-ai-uses-external-knowledge-answer-dong-hong-vgdkc/
 - DEV.to: https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76
 - Viblo: https://viblo.asia/p/bai-01-rag-la-gi-vi-sao-ai-can-tra-cuu-tri-thuc-ben-ngoai-XP4WE9prL7G
 
-## 8. Required next actions
+## 9. Required next actions
 1. Re-fetch the repository and bootstrap at the start of the next conversation.
 2. Review user feedback on the Episode 02 draft, if any.
 3. Revise and present the complete manuscript in chat.
@@ -95,7 +102,7 @@ Guardrails:
 6. Re-fetch and verify all written files.
 7. Update this handoff checkpoint after material state changes.
 
-## 9. Known caveats
+## 10. Known caveats
 - The repository may change after this checkpoint.
 - This file does not establish that the Episode 02 draft is approved.
 - User-uploaded PDFs may not transfer to future chat windows.
