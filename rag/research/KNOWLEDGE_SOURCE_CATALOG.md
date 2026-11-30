@@ -86,6 +86,17 @@ These sources are valuable for building intuition, locating architecture pattern
 | KSC-C03 | ByteByteGo, [EP202: MCP vs RAG vs AI Agents](https://blog.bytebytego.com/p/ep202-mcp-vs-rag-vs-ai-agents) (2026-02-14) | Tool interface/protocol vs runtime knowledge retrieval vs agent action loop | RAG-020–024. Helpful layered mental model; the claim that RAG never participates in action workflows is simplified because an agent can invoke RAG as a tool. |
 | KSC-C04 | ByteByteGo, [How to Shrink a Language Model Without Making it Too Dumb](https://blog.bytebytego.com/p/how-to-shrink-a-language-model-without-295) (2026-09-01) | Quantization, pruning, knowledge distillation | Adjacent reference for model efficiency, not a RAG source. Verify numerical and technical simplifications against original papers before reuse. |
 
+
+## 5A. Additional official implementation references — indexing lifecycle
+
+| ID | Source | Main topics | Recommended use / caveat |
+|---|---|---|---|
+| KSC-B09 | Microsoft Learn, [Run or Reset Indexers](https://learn.microsoft.com/en-us/azure/search/search-howto-run-reset-indexers) | High-water marks, incremental change detection, reset/reprocessing | RAG-006 and RAG-019. Azure AI Search-specific behavior; deletion handling must be checked separately. Accessed 2026-11-30. |
+| KSC-B10 | Microsoft Learn, [Index Projections — Content Lifecycle](https://learn.microsoft.com/en-us/azure/search/search-how-to-define-index-projections) | Parent/child projected chunks, updates, deletions and propagation | RAG-006 and RAG-019. Azure implementation specifics; note index push/manual update behavior. Accessed 2026-11-30. |
+| KSC-B11 | Microsoft Learn, [Changed and Deleted Blobs](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-changed-deleted) | Soft delete, deletion detection and orphan-index prevention | RAG-019. Blob Storage-specific; deletion tracking must be deliberately configured and tested. Accessed 2026-11-30. |
+| KSC-B12 | Microsoft Learn, [Azure AI Search Indexer Overview](https://learn.microsoft.com/en-us/azure/search/search-indexer-overview) | Indexing stages, data source change detection, document cracking | RAG-005, RAG-006, RAG-019. Azure-specific architecture and supported data-source behavior. Accessed 2026-11-30. |
+| KSC-B13 | Microsoft Learn, [SharePoint Online Indexer](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sharepoint-online) | Incremental SharePoint indexing, deletion detection, ACL ingestion | RAG-006, RAG-018, RAG-019. Some capabilities described are preview/version-specific; check API version and limitations. Accessed 2026-11-30. |
+
 ## 6. Episode-to-source routing map
 
 | Episode | Priority source groups | Questions to investigate |
