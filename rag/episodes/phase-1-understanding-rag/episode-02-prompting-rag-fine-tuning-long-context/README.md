@@ -2,7 +2,7 @@
 
 **Phase:** I — Understanding RAG  
 **Status:** Ready to publish  
-**Version:** 1.0.0  
+**Version:** 1.0.1  
 **Author:** Dong Hong · Beyond Vibe Coding
 
 ## Manuscript
