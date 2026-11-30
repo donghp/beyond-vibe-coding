@@ -804,3 +804,7 @@ His broader technical interests include AI-assisted development, context enginee
 > **Security First. Human in Control. AI as Executor. Evidence before Acceptance.**
 
 Copyright © 2026 **Dong Hong · Beyond Vibe Coding**. All rights reserved.
+
+*AI is a tool. Engineering is our capability.*
+
+**Learn continuously. Understand deeply. Build thoughtfully. Improve every day.**.
