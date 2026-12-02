@@ -54,7 +54,7 @@ When an AI application needs different behavior, more information, or access to 
 
 The manuscript currently uses **text-based conceptual diagrams** directly in Markdown. This keeps the engineering flows reviewable, accessible, easy to revise, and independent of image-rendering issues.
 
-The seven text diagrams cover:
+The seven text-based diagram sections in the manuscript cover:
 1. Four approaches at a glance.
 2. Prompt construction at inference time.
 3. Offline RAG preparation and online retrieval.
@@ -82,5 +82,6 @@ See the article’s references and [EVIDENCE_REGISTER.md](../../../research/EVID
 
 - 0.1.0 — Initial episode brief and research questions.
 - 1.0.0 — Approved English manuscript prepared; research references reconciled with the Evidence Register.
-- 1.0.1 — Replaced all embedded image references with seven text-based Markdown diagrams. Existing SVG drafts remain unapproved and unembedded; PNG-first visual review is required before any future SVG conversion.
+- 1.0.1 — Replaced embedded image references with text-based Markdown diagrams. Legacy SVG drafts remain unapproved and unembedded.
+- 2.0.0 — Adopted the author-supplied canonical 16-section manuscript, with expanded enterprise cases, architecture alternatives, cost and lifecycle analysis, evaluation methodology, engineering mistakes, and an expanded reference list.
 
