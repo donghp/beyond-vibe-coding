@@ -3,7 +3,7 @@ episode:
   title: "Prompting vs. RAG vs. Fine-Tuning vs. Long Context"
   phase_id: 1
   status: "ready_to_publish"
-  version: "1.0.1"
+  version: "2.0.0"
   author: "Dong Hong"
   brand: "Beyond Vibe Coding"
   language: "en"

@@ -11,7 +11,7 @@ Build the foundational mental model for retrieval-augmented generation and disti
 ## Episode sequence
 
 - [RAG-001 — What Is RAG? How AI Finds External Knowledge Before It Answers](episode-01-what-is-rag/README.md) — Published
-- [RAG-002 — Prompting vs. RAG vs. Fine-Tuning vs. Long Context](episode-02-prompting-rag-fine-tuning-long-context/episode-02.md) — Ready to publish
+| [RAG-002 — Prompting vs. RAG vs. Fine-Tuning vs. Long Context](episode-02-prompting-rag-fine-tuning-long-context/episode-02.md) | Four interventions; enterprise scenarios; cost, evaluation, and operational trade-offs | Select an evidence-led architecture for the actual workload | Ready to publish (v2.0.0) |
 - RAG-003 — Parametric vs. External Knowledge
 - RAG-004 — How a Question Flows Through RAG
 

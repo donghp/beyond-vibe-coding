@@ -1,6 +1,6 @@
 episodes:
   - {id: RAG-001, phase: 1, slug: episode-01-what-is-rag, status: published, title: "What Is RAG? How AI Finds External Knowledge Before It Answers"}
-  - {id: RAG-002, phase: 1, slug: episode-02-prompting-rag-fine-tuning-long-context, status: ready_to_publish, title: "Prompting vs. RAG vs. Fine-Tuning vs. Long Context"}
+  - {id: RAG-002, phase: 1, slug: episode-02-prompting-rag-fine-tuning-long-context, status: ready_to_publish, version: "2.0.0", title: "Prompting vs. RAG vs. Fine-Tuning vs. Long Context"}
   - {id: RAG-003, phase: 1, slug: episode-03-parametric-vs-external-knowledge, status: planned, title: "Parametric vs. External Knowledge"}
   - {id: RAG-004, phase: 1, slug: episode-04-how-a-question-flows-through-rag, status: planned, title: "How a Question Flows Through RAG"}
   - {id: RAG-005, phase: 2, slug: episode-05-data-sources-and-loaders, status: planned, title: "Data Sources and Document Loaders"}
