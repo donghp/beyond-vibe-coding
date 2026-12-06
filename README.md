@@ -8,6 +8,10 @@
 
 # Beyond Vibe Coding
 
+> **Copyright © 2026 Dong Hong — Beyond Vibe Coding. All rights reserved.**
+> Original research, articles, practical examples, diagrams, and documentation in this repository are protected by copyright. See [Copyright, Ownership, and Reuse](#copyright-ownership-and-reuse).
+
+
 ### A Project-Centric Engineering Framework for AI-Assisted Software Development
 
 > **AI is an executor. The project owns its knowledge, state, authority, and continuity.**
