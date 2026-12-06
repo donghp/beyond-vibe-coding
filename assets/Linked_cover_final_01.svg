@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="684" viewBox="0 0 2048 684" role="img" aria-labelledby="title desc">
+  <title id="title">BEYOND VIBE CODING — Dong Hong</title>
+  <desc id="desc">Beyond Vibe Coding wordmark, Dong Hong author name, green and blue continuous improvement line, and the tagline: Learn continuously. Understand deeply. Build thoughtfully. Improve every day.</desc>
+  <rect width="2048" height="684" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="140" font-weight="800" letter-spacing="1.5">
+    <text x="242" y="278" fill="#101827">BEYOND</text>
+    <text x="881" y="278" fill="#079FE3">VIBE</text>
+    <text x="1248" y="278" fill="#101827">CODING</text>
+  </g>
+  <text x="1024" y="367" text-anchor="middle" fill="#101827"
+        font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="400" letter-spacing="1.2">Dong Hong</text>
+  <path d="M527 472 L895 472 L1023 421" fill="none" stroke="#27C637" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1023 421 L1184 505 L1518 423" fill="none" stroke="#079FE3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1024" y="573" text-anchor="middle" fill="#101827"
+        font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" font-style="italic"
+        letter-spacing="0.2" textLength="1705" lengthAdjust="spacingAndGlyphs">Learn continuously. Understand deeply. Build thoughtfully. Improve every day.</text>
+</svg>
