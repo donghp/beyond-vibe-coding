@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="assets/Linked_cover_final_01.svg"
+    alt="Beyond Vibe Coding — Dong Hong"
+    width="100%"
+  />
+</p>
+
 # Beyond Vibe Coding
 
 ### A Project-Centric Engineering Framework for AI-Assisted Software Development
@@ -779,17 +787,53 @@ It provides the broader reasoning, engineering method, trade-offs, and deeper di
 
 ---
 
-## License and Reuse
+## Copyright, Ownership, and Reuse
 
-**No repository-wide license has been declared yet.**
+**Copyright © 2026 Dong Hong — Beyond Vibe Coding. All rights reserved.**
 
-Until an applicable license is added, repository contents remain protected by their applicable copyright. Public visibility does not automatically grant permission to reuse, redistribute, or commercially exploit the material.
+### Original works by Dong Hong
 
-Code, specifications, diagrams, documentation, and book content may require different licensing terms.
+All original materials authored by **Dong Hong** and published as part of **Beyond Vibe Coding** are protected by copyright and remain the intellectual property of **Dong Hong**, unless a specific written notice states otherwise.
 
-Third-party materials, if any, remain subject to their own licenses.
+This includes, without limitation:
 
-Please check the applicable licensing terms before reusing or redistributing repository content.
+- Original articles, essays, research papers, research notes, book manuscripts, chapters, tutorials, explanations, and technical documentation.
+- Original practical examples, exercises, walkthroughs, sample projects, instructional materials, and worked solutions.
+- Original source-code examples, experiment implementations, benchmark scripts, and supporting code authored for the research and learning materials.
+- Original diagrams, architectures, flowcharts, illustrations, SVG files, figures, tables, charts, and other visual materials.
+- Original experiment descriptions, methodology write-ups, result interpretations, and editorial material.
+
+The name **Dong Hong — Beyond Vibe Coding** identifies the author and publishing project responsible for these original works. Their public availability in this repository does not place them in the public domain.
+
+Copyright protects the original expression and creative presentation of these materials. It does not claim ownership of underlying facts, scientific principles, mathematical methods, algorithms, standards, third-party technologies, or materials owned by other rights holders.
+
+### No repository-wide open-source license
+
+**This repository is not released under a repository-wide MIT, Apache, GPL, Creative Commons, or other open-source license.**
+
+No general permission is granted to copy, reproduce, modify, translate, redistribute, republish, create derivative works from, include in another publication or course, or commercially exploit the original copyrighted materials without prior written permission from the rightsholder, except where an applicable copyright exception or a separate written license permits it.
+
+You may access the public repository to read, study, discuss, and link to its pages. Brief quotations may be used only to the extent permitted by applicable law and with clear attribution to **Dong Hong — Beyond Vibe Coding** and a link to the original source. This limited statement does not grant any broader reuse rights.
+
+GitHub's platform terms allow users to view and fork public repositories for GitHub's platform functionality. That platform permission is not a general license to republish, distribute outside the platform, translate, adapt, or commercially exploit the repository's copyrighted content. See [GitHub's licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+
+### Third-party materials
+
+Third-party code, libraries, datasets, excerpts, standards, screenshots, trademarks, and other external materials are not claimed as the property of Dong Hong. They remain subject to their respective owners' rights and applicable licenses. Where such material is included, its source and license should be identified as specifically as practicable.
+
+A license notice attached to a particular file or directory applies only to the material expressly covered by that notice. It does not automatically license the rest of this repository.
+
+### Community contributions
+
+Contributions submitted by other people remain subject to their respective authors' rights unless a separate written agreement states otherwise. A pull request, issue, discussion, or other submission does not by itself transfer copyright ownership to Dong Hong.
+
+Contributors are responsible for ensuring that they have the right to submit the material and for identifying third-party content or license conditions. No community contribution will be represented as an original work of Dong Hong merely because it appears in this repository.
+
+Permission to incorporate a contribution into a commercial book, paid course, or other commercial publication must be established separately and in writing with the relevant rightsholder.
+
+### Requests for permission
+
+For permission to reproduce, adapt, translate, redistribute, license, or commercially use original **Beyond Vibe Coding** materials, contact the author through the official channels linked from the [Dong Hong GitHub profile](https://github.com/donghp).
 
 ---
 
@@ -803,7 +847,7 @@ His broader technical interests include AI-assisted development, context enginee
 
 > **Security First. Human in Control. AI as Executor. Evidence before Acceptance.**
 
-Copyright © 2026 **Dong Hong · Beyond Vibe Coding**. All rights reserved.
+Copyright © 2026 **Dong Hong — Beyond Vibe Coding**. All rights reserved.
 
 *AI is a tool. Engineering is our capability.*
 
