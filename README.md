@@ -855,4 +855,4 @@ Copyright © 2026 **Dong Hong — Beyond Vibe Coding**. All rights reserved.
 
 *AI is a tool. Engineering is our capability.*
 
-**Learn continuously. Understand deeply. Build thoughtfully. Improve every day.**.
+**Learn continuously. Understand deeply. Build thoughtfully. Improve every day.**
