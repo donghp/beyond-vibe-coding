@@ -38,7 +38,14 @@ This repository is the **canonical source repository and source of truth** for B
 
 The official English technology publication channel is **[DEV.to — @donghp](https://dev.to/donghp)**. DEV.to is the official reader-facing publication channel; its articles should link back to their relevant GitHub source files where appropriate.
 
-Other channels—including LinkedIn, Medium, X, and Facebook—are distribution channels for summaries, commentary, and clearly identified adaptations that direct readers to the official publication and repository source.
+Other channels—including LinkedIn, Medium, X, Facebook, and Vietnamese-language communities such as Viblo—are distribution and audience-engagement channels for summaries, commentary, interviews, and clearly identified adaptations. They help readers discover the work and direct them to the relevant publication and repository sources.
+
+**Author and cross-platform publication links:**
+- LinkedIn author profile: https://www.linkedin.com/in/donghp/
+- Medium article: [Beyond Prompting: Why Task Decomposition and Context Engineering Define the Future of AI-Assisted Software Engineering](https://donghong.medium.com/beyond-prompting-why-task-decomposition-and-context-engineering-define-the-future-of-ai-assisted-dc7ba6d77778)
+- Viblo (Vietnamese): [Prompting vs RAG vs Fine-tuning vs Long Context: Chúng ta nên mở rộng năng lực của LLM như thế nào?](https://viblo.asia/p/prompting-vs-rag-vs-fine-tuning-vs-long-context-chung-ta-nen-mo-rong-nang-luc-cua-llm-nhu-the-nao-1j4lQlGjJwl)
+
+LinkedIn is the author's professional profile and discussion channel. The Medium and Viblo links are reader-facing cross-platform publications; the GitHub repository remains the canonical source repository, while DEV.to remains the official English technology publication channel under this policy.
 
 **Canonical sources:**
 - GitHub repository: https://github.com/donghp/beyond-vibe-coding
@@ -50,6 +57,22 @@ Other channels—including LinkedIn, Medium, X, and Facebook—are distribution 
 This repository covers **Software Engineering, Computer Science, AI-assisted Software Development, Large Language Models, Retrieval-Augmented Generation (RAG), Agentic RAG, and Security Engineering**.
 
 Explore the [RAG & Agentic RAG Learning Series](rag/README.md), the [Computer Science research program](computer-science/README.md), and the [practical engineering labs](practical-labs/README.md).
+
+### Selected Articles Across the BVC Ecosystem
+
+**English — AI-Assisted Software Engineering**
+
+[Beyond Prompting: Why Task Decomposition and Context Engineering Define the Future of AI-Assisted Software Engineering](https://donghong.medium.com/beyond-prompting-why-task-decomposition-and-context-engineering-define-the-future-of-ai-assisted-dc7ba6d77778)
+
+This article examines why reliable AI-assisted software engineering requires bounded task decomposition, authoritative project context, explicit project state, traceable changes, and independently reviewable verification evidence. It introduces the five connected engineering concerns: **Task → Context → State → Change → Evidence**.
+
+**Vietnamese — LLM Capability and Context Strategies**
+
+[Prompting vs RAG vs Fine-tuning vs Long Context: Chúng ta nên mở rộng năng lực của LLM như thế nào?](https://viblo.asia/p/prompting-vs-rag-vs-fine-tuning-vs-long-context-chung-ta-nen-mo-rong-nang-luc-cua-llm-nhu-the-nao-1j4lQlGjJwl)
+
+Bài viết tiếng Việt phân tích các chiến lược mở rộng năng lực của mô hình ngôn ngữ lớn (LLM), gồm Prompting, RAG, Fine-tuning và Long Context.
+
+These publications connect the BVC ecosystem across English- and Vietnamese-speaking technical communities. Platform-specific editions serve reader discovery and discussion; repository materials remain the maintained source of truth.
 
 ## Security Engineering
 
