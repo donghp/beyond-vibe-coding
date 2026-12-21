@@ -50,6 +50,7 @@ LinkedIn is the author's professional profile and discussion channel. The Medium
 **Canonical sources:**
 - GitHub repository: https://github.com/donghp/beyond-vibe-coding
 - DEV.to author profile: https://dev.to/donghp
+- Medium publication: https://donghong.medium.com/
 - [Publication and Source-of-Truth Policy](docs/PUBLICATION_AND_SOURCE_OF_TRUTH_POLICY.md)
 
 ## Beyond Vibe Coding — Technology Topics
