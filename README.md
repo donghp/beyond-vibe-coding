@@ -870,6 +870,25 @@ For permission to reproduce, adapt, translate, redistribute, license, or commerc
 
 His broader technical interests include AI-assisted development, context engineering, software architecture, application security, RAG and Agentic RAG, and practical systems engineering.
 
+### Engineering Mindset
+
+Dong Hong approaches AI Engineering as a continuous practice of learning, building, testing, reviewing, and improving. He values strong technical foundations, hands-on experimentation, reproducible evidence, and honest assessment of what a system can—and cannot—do.
+
+His work is guided by a few practical commitments:
+
+**Learn continuously.** Keep studying computer science, software engineering, AI systems, and emerging tools. Treat new technologies as subjects to understand and evaluate, not trends to adopt uncritically.
+
+**Build to understand.** Translate ideas into working examples, experiments, and engineering artifacts. Prefer measurable behavior and reproducible results over claims based only on demonstrations or generated output.
+
+**Verify before claiming.** Distinguish concepts from implementations, proposals from approved decisions, and reported results from independently verified evidence. State limitations and unresolved risks clearly.
+
+**Stay open to correction.** Invite technical review, listen to practitioners, acknowledge mistakes, and update published work when better evidence or understanding becomes available.
+
+**Improve the system, not just the prompt.** Focus on the project's knowledge, architecture, state, authority, changes, and evidence so that AI-assisted work remains understandable and accountable over time.
+
+For Dong Hong, **Beyond Vibe Coding** represents this ongoing learning and engineering journey: moving from fast experimentation toward disciplined, evidence-led software development with AI—while remaining curious, practical, and willing to improve.
+
+
 ---
 
 > **Security First. Human in Control. AI as Executor. Evidence before Acceptance.**
