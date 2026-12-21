@@ -41,15 +41,30 @@ DEV.to is the official English-language publication channel for the author's tec
 
 For an article with a repository manuscript, the GitHub file is the maintained source manuscript and DEV.to is the official reader-facing publication. If a DEV.to article includes platform-specific editing or updates, the publication record should identify the relationship clearly.
 
-## 3. Community and social distribution channels
+## 3. Professional identity and community distribution channels
 
-LinkedIn, Medium, X, Facebook, and other communities are distribution and audience-engagement channels.
+The author's professional profile and reader-facing community publications help readers discover, follow, and discuss Beyond Vibe Coding. Their roles must remain clear so that visibility across platforms does not create ambiguity about content ownership or the source of truth.
 
-They may contain:
-- Short promotional posts linking to the official article.
+### 3.1 Official professional and publication profiles
+
+- **LinkedIn — professional author profile:** https://www.linkedin.com/in/donghp/
+  - Use for professional identity, engineering commentary, community discussion, and distribution of links to original BVC research and publications.
+  - LinkedIn posts and articles are not automatically canonical source manuscripts.
+
+- **Medium — author publication:** https://donghong.medium.com/
+  - Use for reader-facing essays, selected article editions, commentary, and discussion with the Medium community.
+  - Medium is a recognized BVC distribution and publication presence, but it does not replace the GitHub repository as the canonical source of original manuscripts or DEV.to as the official English technology publication channel under this policy.
+  - Where an article is adapted or republished, identify its relationship to the maintained source and use canonical metadata where the platform supports it.
+
+### 3.2 Other community and distribution channels
+
+X, Facebook, Viblo, and other relevant communities may be used for audience-specific distribution and discussion. In particular, Viblo supports Vietnamese-language technical content and community engagement.
+
+These channels may contain:
+- Short posts linking to an official or maintained article.
 - Summaries, excerpts, and commentary.
-- Platform-adapted versions with different introductions or examples.
-- Images and infographics that point back to the full article and repository source.
+- Clearly identified language or platform adaptations.
+- Images and infographics that direct readers to the full article and relevant repository source.
 
 They are not automatically additional canonical originals.
 
