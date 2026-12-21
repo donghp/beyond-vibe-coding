@@ -135,6 +135,19 @@ Only mark a publication as live when the public URL has been checked.
 
 ---
 
-*For readers who would like to explore this engineering mindset further, my book* **[Beyond Vibe Coding: A Practical Guide to Building Real-World Software with AI](https://play.google.com/store/books/details?id=geQaEgAAQBAJ)** *is available on Google Play Books.*
+## 8. Further reading — the book behind the engineering mindset
+
+Readers who would like to explore these ideas in greater depth can continue with **Beyond Vibe Coding** by **Dong Hong**:
+
+**Beyond Vibe Coding: A Practical Guide to Building Real-World Software with AI**
+
+- **Google Play Books:** [Read Beyond Vibe Coding by Dong Hong](https://play.google.com/store/books/details?id=geQaEgAAQBAJ)
+- **Amazon Kindle:** [Get Beyond Vibe Coding by Dong Hong](https://www.amazon.com/Beyond-Vibe-Coding-Thinking-Complete-ebook/dp/B0HQHLRK5Q/)
+
+The book develops a practical approach to building real-world software with AI, emphasizing engineering judgment, clear requirements, architecture, controlled changes, verification, and human responsibility. It complements the technical research and practical materials in this repository; it does not replace them.
+
+These links are provided as optional reader resources. Articles and technical discussions should remain useful and complete on their own, without requiring a purchase. Share the book when it is genuinely relevant to the topic or helpful to the reader.
+
+---
 
 Copyright © 2026 **Dong Hong · Beyond Vibe Coding**. All rights reserved.
