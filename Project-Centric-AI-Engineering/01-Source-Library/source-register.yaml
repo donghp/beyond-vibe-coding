@@ -1,0 +1,80 @@
+schema_version: "1.0"
+register_updated: "2026-12-27"
+sources:
+  - source_id: SRC-2026-001
+    note_id: RN-2026-001
+    title: "Harness design for long-running application development"
+    author: "Prithvi Rajasekaran"
+    publisher: "Anthropic Engineering"
+    publication_date: "2026-03-24"
+    source_type: "Engineering research/practitioner report"
+    canonical_url: "https://www.anthropic.com/research/harness-design-long-running-apps"
+    version: "Web publication; accessed 2026-12-27"
+    license: "NOT_STATED"
+    local_file: null
+    sha256: null
+    statuses: ["SOURCE_VERIFIED", "CONTENT_REVIEWED", "CLAIM_EXTRACTED"]
+    priority: P0
+    notes: "Official article reviewed. Do not mirror full text absent explicit redistribution permission."
+  - source_id: SRC-2026-002
+    note_id: RN-2026-002
+    title: "AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents"
+    authors: ["Hailin Zhong", "Shengxin Zhu"]
+    publication_date: "2026-05-13"
+    source_type: "arXiv preprint"
+    arxiv_id: "2605.13357"
+    canonical_url: "https://arxiv.org/abs/2605.13357"
+    pdf_url: "https://arxiv.org/pdf/2605.13357"
+    version: "Verify exact current arXiv revision before capture"
+    license: "PENDING_VERIFICATION"
+    local_file: null
+    sha256: null
+    statuses: ["PENDING_VERIFICATION"]
+    priority: P0
+    notes: "arXiv record identified; exact PDF revision, license and content review remain."
+  - source_id: SRC-2026-003
+    note_id: RN-2026-003
+    title: "StateHarness: Maintaining Evolving Project State for Long-Horizon Coding Agents"
+    authors: ["Chuan Zou", "Yujun Zhou", "Xiaonan Luo", "Xiangliang Zhang"]
+    publication_date: "2026-10-13"
+    source_type: "arXiv preprint"
+    arxiv_id: "2610.17616"
+    canonical_url: "https://arxiv.org/abs/2610.17616"
+    pdf_url: "https://arxiv.org/pdf/2610.17616"
+    version: "Verify exact current arXiv revision before capture"
+    license: "PENDING_VERIFICATION"
+    local_file: null
+    sha256: null
+    statuses: ["PENDING_VERIFICATION"]
+    priority: P0
+    notes: "arXiv record identified; exact PDF revision, license and content review remain."
+  - source_id: SRC-2026-004
+    note_id: RN-2026-004
+    title: "Engineering and Governing the Agent Harness: A Technology and Policy Framework for the Runtime Layer"
+    author: "Jia An Liu"
+    publisher: "United Nations University"
+    publication_date: "2026-07-21"
+    source_type: "Institutional research publication"
+    canonical_url: "https://unu.edu/publication/engineering-and-governing-agent-harness-technology-and-policy-framework-runtime-layer"
+    version: "Web publication; full-text/PDF access pending"
+    license: "NOT_STATED"
+    local_file: null
+    sha256: null
+    statuses: ["SOURCE_VERIFIED", "PENDING_VERIFICATION"]
+    priority: P0
+    notes: "Official UNU publication page identified; full-text review and license verification pending."
+  - source_id: SRC-2026-005
+    note_id: RN-2026-005
+    title: "MemTrace: State-Consistent Memory for Long-Horizon Coding Agents"
+    authors: ["Hongming Xu", "co-authors to verify from primary record"]
+    source_type: "arXiv preprint"
+    arxiv_id: "2610.04838"
+    canonical_url: "https://arxiv.org/abs/2610.04838"
+    pdf_url: "https://arxiv.org/pdf/2610.04838"
+    version: "Verify exact publication date, author list and current arXiv revision"
+    license: "PENDING_VERIFICATION"
+    local_file: null
+    sha256: null
+    statuses: ["PENDING_VERIFICATION"]
+    priority: P0
+    notes: "Record identified; bibliographic details deliberately left incomplete pending primary-record verification."
