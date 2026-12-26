@@ -1,0 +1,7 @@
+evidence_id,source_id,research_note_id,location_type,section_or_page,figure_or_table,canonical_url,supports_claim_id,verification_status
+EVD-ANTH-001,SRC-2026-001,RN-2026-001,WEB_SECTION,"Why naive implementations fall short",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-001,CONTENT_REVIEWED
+EVD-ANTH-002,SRC-2026-001,RN-2026-001,WEB_SECTION,"Why naive implementations fall short",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-002,CONTENT_REVIEWED
+EVD-ANTH-003,SRC-2026-001,RN-2026-001,WEB_SECTION,"Frontend design: making subjective quality gradable",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-003,CONTENT_REVIEWED
+EVD-ANTH-004,SRC-2026-001,RN-2026-001,WEB_SECTION,"Scaling to full-stack coding / The architecture",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-004,CONTENT_REVIEWED
+EVD-ANTH-005,SRC-2026-001,RN-2026-001,WEB_SECTION,"Iterating on the harness / What comes next",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-005,CONTENT_REVIEWED
+EVD-ANTH-006,SRC-2026-001,RN-2026-001,WEB_SECTION,"Removing the sprint construct",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-006,CONTENT_REVIEWED
