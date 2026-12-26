@@ -1,305 +1,190 @@
 ---
 article_id: ARTICLE-001
 title: "Beyond Agent Harnesses: Why Reliable AI Engineering Must Be Project-Centric"
-subtitle: "A Project-Centric Architecture for Context, State, Authority, Change, and Evidence"
+subtitle: "A Project-Level Engineering Governance Architecture for Context, State, Authority, Change, and Evidence"
 author: "Dong Hong"
 publication_target: "DEV.to"
 document_type: "Technical Research & Architectural Position Paper"
-status: "FIRST_RESEARCH_DRAFT"
+status: "EDITORIAL_REVISION_REQUIRED"
 research_cutoff: "2026-12-27"
 canonical_source: "GitHub repository — Project-Centric AI Engineering"
 ---
 
 # Beyond Agent Harnesses: Why Reliable AI Engineering Must Be Project-Centric
 
-*A Project-Centric Architecture for Context, State, Authority, Change, and Evidence*
-
-**Dong Hong · Beyond Vibe Coding**
-
----
+**A Project-Level Engineering Governance Architecture for Context, State, Authority, Change, and Evidence**  
+**Author:** Dong Hong · Beyond Vibe Coding  
+**Status:** Position Paper Draft — Governance Architecture Framing (`EDITORIAL_REVISION_REQUIRED`)
 
 ## Abstract
 
-AI coding agents are becoming capable of planning, editing repositories, running tools, evaluating results, and continuing work across long sessions. Yet the reliability of an engineering project cannot be reduced to the capability of an individual model or the sophistication of its agent harness.
+AI coding agents are increasingly capable of planning, editing repositories, invoking tools, inspecting outputs, and operating across extended sessions. Yet the reliability of an engineering project cannot be reduced to model capability or agent harness sophistication. A harness coordinates execution; it does not by itself establish project authority, authoritative project memory, or institutional acceptance.
 
-A harness can coordinate execution. It does not automatically become the authority for the project, the definitive record of project knowledge, or the institution that accepts an engineering outcome.
+This position paper frames **Project-Centric AI Engineering** as a **project-level engineering governance architecture**—distinct from a completed software framework, runtime SDK, or wire schema. It connects five concerns (**Task**, **Context**, **State**, **Change**, and **Evidence**) under cross-cutting **Authority**, asking how a project preserves baselines, bounds modifications, retains verifiable evidence, and treats acceptance as an explicit decision.
 
-This position paper introduces **Project-Centric AI Engineering** as a proposed way to organize reliable AI-assisted engineering around the project rather than around a conversation or a particular agent. Its working model connects five concerns—**Task, Context, State, Change, and Evidence**—under a cross-cutting principle of **Authority**. The model asks how a project can preserve its decisions and baseline across tasks, authorize bounded work, control modifications, retain traceable evidence, and make acceptance an explicit decision rather than an assumption inferred from an agent's completion message.
+Central proposition: **An AI agent may execute the work, but the project must own the engineering process.**  
+Architectural claim (provisional): **The unit of reliable AI engineering is not the conversation or the agent. It is the governed project.**
+
+## 1. The Unit of Work Is Changing
+
+Consider a familiar situation in AI-assisted development: an agent reports that all tests have passed, yet its changes have silently violated an earlier project constraint or overlooked a decision made in a previous session. The tests may be green, but the engineering outcome is not necessarily correct.
+
+Traditional software engineering relies on durable artifacts—requirements, ADRs, version control, issue tracking, test suites, release gates, and review logs—to survive team turnover and pauses. Agentic workflows introduce a different operational unit: autonomous or semi-autonomous episodes that plan, edit, and call tools.
+
+That raises a governance question that outlives any single run: *what remains authoritative when a session ends, a context is compacted, a model is upgraded, or a harness is replaced?* Conversations are ephemeral; agents are replaceable; harnesses are execution mechanisms. A project must retain identity, approved baselines, scope boundaries, and accountability.
+
+## 2. What Existing Harness Research Already Tells Us
+
+A disciplined position paper must separate inherited foundations from proposed framing:
+
+- **Runtime substrates (Zhong & Zhu, `arXiv:2605.13357`, 2026-05-13):** Metadata and abstract confirm a harness framework with 11 responsibilities (task specification, context selection, tool registration, project memory, task state, observability, failure attribution, verification, permissions, entropy auditing, and intervention logging) and trace-based episode evaluation. Deeper component or result claims require full-paper verification.
+- **Evolving project state (Zou et al., `arXiv:2610.17616`, StateHarness, submitted 2026-10-13):** The abstract describes tracking problems, hypotheses, findings, decisions, repository links, and unfinished work across long horizons, alongside trade-offs such as increased pass-to-pass regressions in reported evaluations. Findings remain scoped to that study's setup.
+- **State-consistent memory (Xu et al., `arXiv:2610.04838`, MemTrace):** Metadata and abstract describe provenance-aware memory and checking historical evidence validity against current repository state. Full-text verification is required before citing benchmark numbers or comparative claims.
+- **Adaptive harness design (Rajasekaran, Anthropic, 2026-03-24):** The official article documents generator/evaluator separation, sprint contracts, structured handoffs, runtime inspection, and pruning harness complexity as underlying models evolve.
+- **Runtime governance (Liu, UNU, 2026-07-21):** The public abstract frames the harness as both runtime and governance object (scoped permissions, approval gates, recovery, and auditability). **Full-text verification pending.**
+
+## 3. From Agent-Centric Execution to Project-Centric Governance
+
+Agent-centric orchestration asks *what the agent should do next* and *whether it reported completion*. Project-centric governance adds project-level accountability questions:
+
+- Which baseline and architectural decisions govern this task?
+- Which sources are authoritative versus historical or superseded?
+- What exact modifications are authorized, and what must remain untouched?
+- What independent evidence justifies acceptance, and who holds approval rights?
+
+## 4. Five Connected Pillars (Not Five Isolated Modules)
+
+The five pillars are governance responsibilities with many-to-many relationships across the project—not standalone software components:
+
+1. **Task:** Bounded objective, baseline reference, permitted scope, deliverables, acceptance criteria, and explicit stop conditions.
+2. **Context:** Curated, provenance-tracked, current project knowledge—separating primary sources, approved decisions, hypotheses, and stale notes.
+3. **State:** Externalized baseline, decisions, dependencies, blockers, and pending approvals that survive session resets and model swaps.
+4. **Change:** Controlled modification tied to an authorizing contract, target baseline, diff provenance, rollback notes, and risk disclosures.
+5. **Evidence:** Reproducible artifacts, revision bindings, freshness checks, review records, and explicit acceptance states (worker-reported is not Owner-accepted).
 
-The proposal is deliberately conservative about novelty. Existing research already covers many of these building blocks: runtime responsibilities and trace-based evaluation, persistent project state, provenance-aware memory, and harness-level governance. The potential contribution explored here is their project-level relationship across multiple tasks, agents, models, and harness implementations. That contribution remains a hypothesis requiring deeper literature review and evidence from real engineering work.
+## 5. Authority Is Cross-Cutting
 
-**The central proposition is simple: an AI agent may execute the work, but the project must own the engineering process.**
+**Authority** is not a sixth peer pillar; it constrains all five pillars and separates two concepts often conflated in practice:
 
-## 1. The unit of work is changing
+| Dimension | Runtime Permission | Project Authority |
+| :--- | :--- | :--- |
+| **Governs** | Technical capability | Authorized decision rights |
+| **Defined by** | Tools, credentials, sandbox, runtime policy | Project governance and task contract |
+| **Answers** | What can this actor do? | What may this actor do for this task? |
+| **Example** | Worker can write to a repository branch. | Worker is authorized to modify only specified files and cannot approve its own work. |
 
-Traditional software engineering already knows how to manage work beyond an individual developer's memory. Requirements, architecture decisions, source control, issue tracking, test suites, release procedures, and review records preserve continuity when people change or work pauses.
+Technical access does not imply project authorization. The project remains accountable for decisions; the agent remains an executor.
 
-AI-assisted development introduces a different execution pattern. A model can plan a task, call tools, edit files, inspect output, run tests, and delegate subtasks. A harness provides the runtime structure around that behavior: context management, tool access, orchestration, memory, permissions, and verification.
+## 6. Controlled Lifecycle and Failure Handling
 
-This is useful—but it leaves a project-level question:
+```mermaid
+flowchart TB
+    AUTH["CROSS-CUTTING AUTHORITY<br/>Decision rights · Scope · Escalation · Acceptance"]
 
-**What remains authoritative when the agent session ends, the model changes, the harness is replaced, or another task begins?**
+    subgraph P["FIVE CONNECTED PROJECT PILLARS"]
+        TASK["Task"]
+        CTX["Context"]
+        STATE["State"]
+        CHG["Change"]
+        EVID["Evidence"]
+    end
 
-A conversation is temporary. An agent is replaceable. A harness is an execution mechanism. An engineering project, however, must retain its identity, decisions, constraints, accepted baseline, and responsibility for change.
+    subgraph LC["CONTROLLED ENGINEERING LIFECYCLE"]
+        L1["1. Authorize"]
+        L2["2. Ground"]
+        L3["3. Execute"]
+        L4["4. Record"]
+        L5["5. Verify"]
+        L6{"6. Accept / Reject"}
+        L7["7. Update Baseline"]
+        Q["Quarantine / Revise / Rollback"]
 
-If those elements exist only inside an agent's working context, continuity depends on reconstructing the past correctly every time. If they are held in a project-owned knowledge and evidence structure, agents can be treated as replaceable workers operating under project rules.
+        L1 --> L2
+        L2 --> L3
+        L3 --> L4
+        L4 --> L5
+        L5 --> L6
+        L6 -->|Accept| L7
+        L6 -->|Reject| Q
+        Q -->|Re-authorized work only| L1
+    end
 
-The distinction is not that agents should have less autonomy in every situation. It is that autonomy must operate within an authority model that belongs to the project.
+    AUTH -.-> TASK
+    AUTH -.-> CTX
+    AUTH -.-> STATE
+    AUTH -.-> CHG
+    AUTH -.-> EVID
+    AUTH -.-> L1
+    AUTH -.-> L6
 
-## 2. What existing harness research already tells us
+    TASK --- L1
+    TASK --- L2
+    TASK --- L6
+    CTX --- L1
+    CTX --- L2
+    CTX --- L3
+    STATE --- L1
+    STATE --- L2
+    STATE --- L4
+    STATE --- L7
+    CHG --- L3
+    CHG --- L4
+    CHG --- Q
+    EVID --- L1
+    EVID --- L4
+    EVID --- L5
+    EVID --- L6
+```
 
-A project-centric approach should begin by acknowledging what has already been explored.
+Acceptance criteria and evidence expectations are bound at Authorize, not bolted on at Verify. Rejected outcomes must enter quarantine, revision, or rollback handling rather than silently advancing the project baseline. Any subsequent execution requires the appropriate authorization.
 
-### 2.1 Harnesses are more than prompts
+Edges between pillars and lifecycle stages represent conceptual governance relationships—not exclusive mappings or a deployed runtime workflow.
 
-Zhong and Zhu describe AI harness engineering as a runtime substrate for foundation-model software agents. Their framework identifies responsibilities including task specification, context selection, tool registration, project memory, task state, observability, failure attribution, verification, permission boundaries, entropy auditing, and human intervention logging. They also propose evaluating an execution episode through trace evidence rather than judging only the final patch.
+## 7. Contribution Boundaries and Non-Claims
 
-This is an important boundary for the present proposal: the five concerns introduced below are not claimed to be five newly discovered runtime components. Much of their operational content is already visible in harness research.
+| Category | Current Position in Article 01 | Scope Boundary & Verification Requirement |
+|---|---|---|
+| **INHERITED** | Task decomposition, structured handoffs, context and memory management, persistent state, trace-based evaluation, permissions, and human oversight. | Grounded in prior harness, memory, governance, and software engineering literature. Not claimed as novel. |
+| **SYNTHESIZED** | Project-level integration of task authorization, authoritative context, state transitions, controlled change, and evidence-based acceptance. | Conceptual integration of existing mechanisms. Requires a full comparative literature audit before making uniqueness claims. |
+| **PROPOSED** | Cross-cutting project Authority, the governance lifecycle, the distinction between runtime permission and project authority, and project-owned baseline continuity. | Provisional architectural positioning. Schemas, APIs, runtime enforcement, and transition specifications are deferred to follow-up artifacts. |
+| **VALIDATED** | No general architecture-level validation is claimed in this paper. | Requires repository audits, controlled evaluations, reproducible evidence, and independent review. |
+| **EPISTEMIC STATUS** | The paper advances conceptual and architectural propositions, not empirically established universal laws. | Each claim must be classified by source support, analytical inference, proposal status, or empirical validation. |
 
-Source: [Zhong and Zhu, *AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents*](https://arxiv.org/abs/2605.13357).
+## 8. Research Questions and Candidate Metrics
 
-### 2.2 Long-running work needs evolving project state
+**RQ1 (Project Governance):** Which mechanisms preserve authority, authoritative knowledge, and baselines across long-running AI-assisted work?
 
-StateHarness studies how coding agents can maintain an evolving record of project problems, hypotheses, findings, decisions, repository relationships, and unfinished work. It also examines how state updates can help identify downstream files, tests, and documentation affected by a change.
+**RQ2 (Trustworthy Change):** How do authorization, execution, state transitions, and independent verification form an auditable chain?
 
-Its reported results are not uniformly positive: additional state-maintenance work can improve some measures while pass-to-pass regressions may also increase. This matters because persistent state is not automatically correct state. A project must still validate what it records and determine whether the information remains applicable.
+**RQ3 (Practical Adaptability):** How does governance scale across models, harnesses, risk tiers, and budgets without excessive overhead?
 
-Source: [Zou et al., *StateHarness: Maintaining Evolving Project State for Long-Horizon Coding Agents*](https://arxiv.org/abs/2610.17616).
+Candidate measures (provisional): acceptance against contract, unauthorized-scope incidents, state-reconstruction accuracy, evidence freshness, regression rate, recovery effort, human intervention rate, and cost per validated task.
 
-### 2.3 Memory must remain consistent with the current repository
+## 9. Illustrative Case Framing: Dong Hong Video Engine
 
-MemTrace addresses a related but distinct problem: historical observations, test results, and decisions may become stale as a repository changes. It binds execution traces to repository entities and uses repository-state relationships to decide whether historical evidence can safely be restored.
+**Scope note:** This section illustrates governance boundaries conceptually; verified repository audits, commits, and runtime metrics remain to be documented before any empirical claim.
 
-The implication is important for any project knowledge system: retaining a record is not the same as retaining a valid record. Evidence must carry provenance and be checked against the state to which it is being applied.
+In a multi-constraint engineering project such as Dong Hong Video Engine (identity preservation, motion constraints, runtime verification), separating analysis authorization from implementation/render authorization can help prevent unapproved baseline drift. Worker completion reports remain distinct from source inspection, deterministic checks, and Owner acceptance.
 
-Source: [Xu et al., *MemTrace: State-Consistent Memory for Long-Horizon Coding Agents*](https://arxiv.org/abs/2610.04838).
+## 10. Governance Must Earn Its Overhead
 
-### 2.4 Harness design must adapt to the model and task
+Optimize for cost per validated task, not ceremony. Low-risk edits justify lightweight contracts and deterministic checks; high-risk or irreversible changes warrant stricter authority gates, independent verification, and explicit human sign-off.
 
-Anthropic's account of long-running application development describes planner, generator, and evaluator roles, structured handoffs, context-management strategies, and iterative evaluation. It also describes removing parts of the harness as model capabilities improve.
+## 11. Open Questions, Epistemic Status, and Next Steps
 
-The useful lesson is not that every project needs three agents, sprint contracts, or repeated evaluator loops. The article shows why harness structure should be tested against the current model and task. More orchestration is not automatically better; evaluation cycles can plateau, and additional runtime structure can carry meaningful cost.
+**Epistemic boundary:** This document states conceptual propositions and architectural hypotheses—not empirical validation or a deployed governance runtime.
 
-Source: [Rajasekaran, *Harness design for long-running application development*](https://www.anthropic.com/research/harness-design-long-running-apps).
+Next steps:
 
-### 2.5 Governance is already part of the harness discussion
-
-The United Nations University publication *Engineering and Governing the Agent Harness* treats the harness as both a technical runtime layer and a governance object. Its public abstract discusses scoped permissions, approval gates, recoverable actions, resumability, and institutional accountability.
-
-The full report still requires detailed review before its exact overlap with this proposal can be assessed. It would be premature to claim that project-level agent governance is absent from prior work.
-
-Source: [Liu, *Engineering and Governing the Agent Harness: A Technology and Policy Framework for the Runtime Layer of Agentic AI*](https://unu.edu/publication/engineering-and-governing-agent-harness-technology-and-policy-framework-runtime-layer).
-
-Taken together, these works establish that context, state, verification, permissions, memory, and governance are active areas of research and engineering. A project-centric proposal must therefore explain a relationship and operating model—not simply rename known components.
-
-## 3. From agent-centric execution to project-centric engineering
-
-The proposed shift can be expressed through two different questions.
-
-An agent-centric workflow asks:
-
-- What should the agent do next?
-- What context should the model receive?
-- Which tools can it call?
-- Did the agent finish the task?
-
-A project-centric workflow asks additional questions:
-
-- Who or what authorized this task?
-- Which project baseline and decisions govern it?
-- Which sources are authoritative, and which are merely historical observations?
-- What changes are permitted within this task?
-- What evidence demonstrates that the requested outcome was achieved?
-- Who has the authority to accept the result and update the project baseline?
-
-The second set of questions does not replace the harness. It defines the project-level conditions within which one or more harnesses may operate.
-
-### Working definition
-
-**Project-Centric AI Engineering is a proposed approach to governing AI-driven engineering change through persistent project knowledge, explicit authority, controlled execution, traceable state transitions, and independently verifiable evidence.**
-
-This is a research definition, not a claim that the model has already been validated or shown to be novel.
-
-## 4. A five-pillar project model
-
-The current model organizes project-level engineering around five connected pillars.
-
-### 4.1 Task — define the authorized unit of work
-
-A task is more than a natural-language request. It should establish a bounded objective, the relevant baseline, permitted scope, expected artifacts, acceptance criteria, and stop conditions.
-
-A useful task contract answers:
-
-- What outcome is required?
-- Why is the task authorized?
-- Which files, systems, or interfaces are in scope?
-- What must remain unchanged?
-- What evidence will demonstrate completion?
-- Which conditions require the worker to stop and ask for a decision?
-
-Task decomposition and explicit contracts already appear in harness practice. The project-level question is how each task contract inherits authority and constraints from the project rather than relying on the latest prompt alone.
-
-### 4.2 Context — provide authoritative and relevant knowledge
-
-Context is not simply everything that can be retrieved. It is the subset of project knowledge that is relevant, trustworthy, current enough for the task, and traceable to its source.
-
-A project may hold:
-
-- Constitution, governance rules, and approved standards.
-- Architecture decisions and system specifications.
-- Current baseline and accepted implementation state.
-- Research sources and interpreted research notes.
-- Task history, change records, and verification evidence.
-
-The project must distinguish original sources from summaries, decisions from hypotheses, and current requirements from superseded information. Retrieval should preserve provenance rather than flattening all content into an undifferentiated context window.
-
-### 4.3 State — preserve continuity across tasks
-
-State represents the project's evolving condition: baseline, decisions, completed work, unresolved issues, dependencies, risks, and pending approvals.
-
-A task may end while the project continues. A model may be replaced while the project remains. State therefore belongs to the project and must be updated through traceable transitions.
-
-Persistent memory research provides important mechanisms for this pillar. The project-centric question is how those mechanisms relate to approved decisions, task status, change history, and acceptance across a sequence of tasks.
-
-### 4.4 Change — constrain and trace modifications
-
-Change is the transition from an authorized task to a modification of project artifacts or behavior.
-
-A controlled change should identify:
-
-- The authority and task contract under which it was made.
-- The baseline against which it was performed.
-- The exact artifacts changed.
-- The implementation and verification record.
-- Any deviations, unresolved risks, or rollback considerations.
-
-An agent's ability to edit a file is not itself authorization to change the project. Runtime permissions are necessary, but project-level scope and decision rights must also be explicit.
-
-### 4.5 Evidence — establish what can be trusted
-
-Evidence connects requirements to observed outcomes. It may include source references, commit identifiers, test output, reproducible commands, logs, review records, and explicit acceptance decisions.
-
-Evidence should answer not only whether a test once passed, but also:
-
-- Which source or requirement does it support?
-- Against which baseline and revision was it produced?
-- Can the result be reproduced?
-- Has a later change invalidated it?
-- Who reviewed the evidence?
-- What decision was made from it?
-
-The distinction between an agent-reported result, a source-verified fact, a test-verified outcome, and an Owner-accepted change is essential. These are different evidence states, not interchangeable labels.
-
-## 5. Authority is cross-cutting—not another pillar
-
-Authority is deliberately not presented as a sixth peer component. It governs how the five pillars relate.
-
-Authority determines:
-
-- Who can define and approve project objectives.
-- Who can authorize a task and its scope.
-- Which sources and decisions are authoritative.
-- Which changes a worker may perform.
-- Which risks require escalation or explicit approval.
-- Who can accept evidence and change the project baseline.
-
-This distinction also helps separate two concepts that are often conflated:
-
-**Runtime permission** determines what a tool or agent is technically able to do.
-
-**Project authority** determines what the project has authorized that actor to do in the current task and under which conditions.
-
-A process may have write access to a repository while still lacking authority to alter an approved architecture. Conversely, a task may be authorized while its worker is technically restricted to a safe subset of operations.
-
-The proposed model requires both layers to be aligned. The project remains accountable for the decision; the agent remains an executor.
-
-## 6. The lifecycle: connect the pillars rather than operate them in isolation
-
-The five pillars become meaningful when connected through a controlled lifecycle.
-
-1. **Authorize:** establish the decision authority, task objective, scope, and acceptance conditions.
-2. **Ground:** select authoritative context and record the project baseline.
-3. **Execute:** let the agent or harness perform only the permitted work.
-4. **Record:** capture the resulting changes, state transitions, and provenance.
-5. **Verify:** evaluate the result against the task contract using appropriate independent evidence.
-6. **Accept or reject:** an authorized human or designated project authority decides whether the outcome is accepted.
-7. **Update:** only accepted changes advance the project baseline and authoritative state.
-
-This lifecycle is a proposed synthesis. Its individual mechanisms are not claimed as new. The research question is whether their project-level linkage can be specified clearly, used across different harnesses, and shown to improve continuity and trust without imposing disproportionate overhead.
-
-A task that fails verification should not silently become accepted project state. It may be revised, rejected, deferred, or escalated. The record should preserve what happened and why.
-
-## 7. What this model does—and does not—claim
-
-The current literature review suggests a disciplined contribution boundary.
-
-| Category | Current position |
-|---|---|
-| **INHERITED** | Task contracts, context management, persistent state, trace-based evaluation, permission boundaries, evidence provenance, and human oversight. |
-| **SYNTHESIZED** | A project-level relationship linking task authorization, authoritative context, state transitions, controlled change, and evidence-based acceptance. |
-| **PROPOSED** | A project-owned governance lifecycle and explicit distinction between runtime permission and project decision authority, spanning multiple tasks and replaceable harnesses. |
-| **VALIDATED** | No general architecture-level validation is claimed in this first paper. |
-
-The proposal must be compared in detail with the full UNU report and the primary texts of the harness and memory studies. It must also be tested against real project records. If prior work already specifies the same lifecycle and authority relationships, the contribution must be narrowed or reframed.
-
-## 8. Research questions
-
-The work is organized around three questions:
-
-**RQ1 — Project Governance:** What architectural mechanisms enable an engineering project to preserve authority, authoritative knowledge, and baseline state across long-running AI-assisted tasks?
-
-**RQ2 — Trustworthy Change:** How should task authorization, controlled execution, traceable state transitions, and independent verification be linked into an auditable change chain?
-
-**RQ3 — Practical Adaptability:** How can project-level governance scale across different models, agent harnesses, risk levels, and budgets without unnecessary overhead?
-
-These questions lead to measurable evaluation needs. Candidate measures include task completion against acceptance criteria, unauthorized-scope incidents, state-reconstruction accuracy, evidence freshness, regression rate, recovery effort, human intervention frequency, and cost per validated task. The measures and experimental protocol are not yet finalized.
-
-## 9. A practical case: Dong Hong Video Engine
-
-A research architecture should be examined against a real engineering project, not only against diagrams.
-
-Dong Hong Video Engine provides a candidate case because its work involves persistent project constraints, approved reference assets, bounded implementation tasks, algorithmic decisions, runtime limitations, and explicit verification requirements.
-
-For example, a task may be authorized to analyze a motion reference without being authorized to implement retargeting or render a new video. A worker may report that a task is complete, while the project still requires source inspection, test evidence, or Owner acceptance. A previously approved baseline must remain authoritative until a new change is accepted.
-
-These examples illustrate why task authorization, project state, change scope, and evidence should be connected. They are not yet presented as a completed empirical case study. The next research phase must audit actual repository records, task contracts, commits, verification outputs, and approval decisions. Only verified records can support empirical claims.
-
-## 10. The cost question: governance must earn its overhead
-
-Project-centric engineering should not mean adding paperwork to every task.
-
-The right optimization target is not the shortest prompt or the smallest number of files. It is **cost per validated task**.
-
-A low-risk documentation change may need a compact task contract and a deterministic check. A security-sensitive migration may require stronger authority gates, deeper context review, independent verification, and explicit acceptance. The governance depth should scale with risk, reversibility, uncertainty, and impact.
-
-Harness research also cautions against assuming that more agents or more evaluation cycles always improve results. The project should preserve stable governance while allowing the execution mechanism to remain lightweight and adaptable.
-
-A useful architecture is not the one with the most controls. It is the one that provides sufficient control for the risk without creating more cost than the risk justifies.
-
-## 11. What must be demonstrated next
-
-This first position paper establishes a research direction, not a finished theory. Several questions remain open:
-
-1. Does the full UNU framework already define project-level authorization and acceptance relationships equivalent to those proposed here?
-2. How does the proposed lifecycle differ precisely from the responsibilities and episode model in AI Harness Engineering?
-3. What does StateHarness already provide for project-state transitions, and what remains outside its scope?
-4. How does MemTrace's evidence-validity model relate to project-level evidence acceptance?
-5. Can real engineering records demonstrate a complete chain from Owner authorization to independently verified and accepted change?
-6. What measurable benefit does the model provide, and what governance overhead does it introduce?
-
-The next phase should complete the P0 source verification, formalize the authority and lifecycle contracts, audit the Dong Hong Video Engine case, and define a small evaluation protocol. Until then, the proposed architecture should remain explicitly provisional.
+1. Complete full-text verification of the UNU report (**full-text verification pending**) and cross-check overlap against `arXiv:2605.13357`, `arXiv:2610.17616`, and `arXiv:2610.04838`.
+2. Formalize contracts, schemas, lifecycle transitions, authority rules, and enforcement specifications in `04-Architecture-Formalization/`.
+3. Audit actual Dong Hong Video Engine repository records and run controlled evaluations before making empirical claims or proceeding to external publication.
 
 ## Conclusion
 
-The growing capability of AI agents changes how engineering work is executed. It does not remove the need for a project to preserve its knowledge, decisions, authority, state, and responsibility.
+Harnesses improve execution; memory aids continuity; evaluation increases visibility. None of them replace a governed project that owns its baseline, boundaries, evidence, and acceptance.
 
-A harness can make an agent more capable. Persistent memory can help it continue. Trace-based evaluation can make its work more observable. Governance controls can constrain its actions. But the engineering project must still determine what work is authorized, which information is authoritative, what changed, what evidence is sufficient, and whether the result is accepted.
-
-That is the shift proposed by Project-Centric AI Engineering: from treating the agent session as the center of engineering work to treating the governed project as the enduring unit of continuity and accountability.
-
-**An AI Agent may execute the work. The project must own the engineering process.**
-
----
+**An AI agent may execute the work. The project must own the engineering process.**
 
 ## References
 
