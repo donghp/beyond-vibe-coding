@@ -3,5 +3,28 @@ EVD-ANTH-001,SRC-2026-001,RN-2026-001,WEB_SECTION,"Why naive implementations fal
 EVD-ANTH-002,SRC-2026-001,RN-2026-001,WEB_SECTION,"Why naive implementations fall short",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-002,CONTENT_REVIEWED
 EVD-ANTH-003,SRC-2026-001,RN-2026-001,WEB_SECTION,"Frontend design: making subjective quality gradable",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-003,CONTENT_REVIEWED
 EVD-ANTH-004,SRC-2026-001,RN-2026-001,WEB_SECTION,"Scaling to full-stack coding / The architecture",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-004,CONTENT_REVIEWED
-EVD-ANTH-005,SRC-2026-001,RN-2026-001,WEB_SECTION,"Iterating on the harness / What comes next",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-005,CONTENT_REVIEWED
+EVD-ANTH-005,SRC-2026-001,RN-2026-001,WEB_SECTION,"Iterating on the harness / Removing the sprint construct",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-005,CONTENT_REVIEWED
 EVD-ANTH-006,SRC-2026-001,RN-2026-001,WEB_SECTION,"Removing the sprint construct",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-006,CONTENT_REVIEWED
+EVD-ANTH-007,SRC-2026-001,RN-2026-001,WEB_SECTION,"Running the harness",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-007,CONTENT_REVIEWED
+EVD-ANTH-008,SRC-2026-001,RN-2026-001,WEB_SECTION,"Results from the updated harness",N/A,https://www.anthropic.com/research/harness-design-long-running-apps,CLM-ANTH-008,CONTENT_REVIEWED
+EVD-AHE-001,SRC-2026-002,RN-2026-002,HTML_SECTION,"Abstract; The AI Harness Engineering",Table 1,https://arxiv.org/abs/2605.13357,CLM-AHE-001,CONTENT_REVIEWED
+EVD-AHE-002,SRC-2026-002,RN-2026-002,HTML_SECTION,"A controlled harness ladder", "Figure 2; Table 3",https://arxiv.org/abs/2605.13357,CLM-AHE-002,CONTENT_REVIEWED
+EVD-AHE-003,SRC-2026-002,RN-2026-002,HTML_SECTION,"Trace-based evaluation",N/A,https://arxiv.org/abs/2605.13357,CLM-AHE-003,CONTENT_REVIEWED
+EVD-AHE-004,SRC-2026-002,RN-2026-002,HTML_SECTION,"Methods; outcome adjudication",N/A,https://arxiv.org/abs/2605.13357,CLM-AHE-004,CONTENT_REVIEWED
+EVD-AHE-005,SRC-2026-002,RN-2026-002,HTML_SECTION,"Table 1; resource-management view", "Table 1; Table 2",https://arxiv.org/abs/2605.13357,CLM-AHE-005,CONTENT_REVIEWED
+EVD-STATE-001,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"State records and working brief; pp. 3-5 markers",Architecture diagram,https://www.alphaxiv.org/abs/2610.17616,CLM-STATE-001,CONTENT_REVIEWED
+EVD-STATE-002,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"RefactorBench results; pp. 6-7 markers",Results table,https://www.alphaxiv.org/abs/2610.17616,CLM-STATE-002,CONTENT_REVIEWED
+EVD-STATE-003,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"LHTB results; pp. 6-7 markers",Results table,https://www.alphaxiv.org/abs/2610.17616,CLM-STATE-003,CONTENT_REVIEWED
+EVD-STATE-004,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"ChainSWE results; pp. 7/19 markers",Results table,https://www.alphaxiv.org/abs/2610.17616,CLM-STATE-004,CONTENT_REVIEWED
+EVD-STATE-005,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"Execution cost; pp. 8/19 markers",Cost table,https://www.alphaxiv.org/abs/2610.17616,CLM-STATE-005,CONTENT_REVIEWED
+EVD-STATE-006,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"sqlglot case study; p. 9 marker",Case-study figure,https://www.alphaxiv.org/abs/2610.17616,CLM-STATE-006,CONTENT_REVIEWED
+EVD-UNU-001,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,https://unu.edu/publication/engineering-and-governing-agent-harness-technology-and-policy-framework-runtime-layer,CLM-UNU-001,CONTENT_REVIEWED
+EVD-UNU-002,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,same,CLM-UNU-002,CONTENT_REVIEWED
+EVD-UNU-003,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,same,CLM-UNU-003,CONTENT_REVIEWED
+EVD-UNU-004,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,same,CLM-UNU-004,CONTENT_REVIEWED
+EVD-MEM-001,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Introduction; Method",N/A,https://arxiv.org/abs/2610.04838,CLM-MEM-001,CONTENT_REVIEWED
+EVD-MEM-002,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Validated Restoration; Eq. 2; Algorithm 1",Eq. 2; Algorithm 1,https://arxiv.org/abs/2610.04838,CLM-MEM-002,CONTENT_REVIEWED
+EVD-MEM-003,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Main Results",Table 2,https://arxiv.org/abs/2610.04838,CLM-MEM-003,CONTENT_REVIEWED
+EVD-MEM-004,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Main Results",Table 2,https://arxiv.org/abs/2610.04838,CLM-MEM-004,CONTENT_REVIEWED
+EVD-MEM-005,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Analysis / Ablations",Ablation tables,https://arxiv.org/abs/2610.04838,CLM-MEM-005,CONTENT_REVIEWED
+EVD-MEM-006,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Appendix A.3-A.4",Tables 9-13,https://arxiv.org/abs/2610.04838,CLM-MEM-006,CONTENT_REVIEWED
