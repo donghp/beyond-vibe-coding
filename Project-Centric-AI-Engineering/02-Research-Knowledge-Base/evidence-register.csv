@@ -19,9 +19,9 @@ EVD-STATE-004,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"ChainSWE results;
 EVD-STATE-005,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"Execution cost; pp. 8/19 markers",Cost table,https://www.alphaxiv.org/abs/2610.17616,CLM-STATE-005,CONTENT_REVIEWED
 EVD-STATE-006,SRC-2026-003,RN-2026-003,RENDERED_PAPER_SECTION,"sqlglot case study; p. 9 marker",Case-study figure,https://www.alphaxiv.org/abs/2610.17616,CLM-STATE-006,CONTENT_REVIEWED
 EVD-UNU-001,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,https://unu.edu/publication/engineering-and-governing-agent-harness-technology-and-policy-framework-runtime-layer,CLM-UNU-001,CONTENT_REVIEWED
-EVD-UNU-002,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,same,CLM-UNU-002,CONTENT_REVIEWED
-EVD-UNU-003,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,same,CLM-UNU-003,CONTENT_REVIEWED
-EVD-UNU-004,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,same,CLM-UNU-004,CONTENT_REVIEWED
+EVD-UNU-002,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,https://unu.edu/publication/engineering-and-governing-agent-harness-technology-and-policy-framework-runtime-layer,CLM-UNU-002,CONTENT_REVIEWED
+EVD-UNU-003,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,https://unu.edu/publication/engineering-and-governing-agent-harness-technology-and-policy-framework-runtime-layer,CLM-UNU-003,CONTENT_REVIEWED
+EVD-UNU-004,SRC-2026-004,RN-2026-004,OFFICIAL_ABSTRACT,"Official publication abstract",N/A,https://unu.edu/publication/engineering-and-governing-agent-harness-technology-and-policy-framework-runtime-layer,CLM-UNU-004,CONTENT_REVIEWED
 EVD-MEM-001,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Introduction; Method",N/A,https://arxiv.org/abs/2610.04838,CLM-MEM-001,CONTENT_REVIEWED
 EVD-MEM-002,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Validated Restoration; Eq. 2; Algorithm 1",Eq. 2; Algorithm 1,https://arxiv.org/abs/2610.04838,CLM-MEM-002,CONTENT_REVIEWED
 EVD-MEM-003,SRC-2026-005,RN-2026-005,ARXIV_HTML_SECTION,"Main Results",Table 2,https://arxiv.org/abs/2610.04838,CLM-MEM-003,CONTENT_REVIEWED
