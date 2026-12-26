@@ -1,0 +1,20 @@
+source_id: SRC-2026-003
+title: "StateHarness: Maintaining Evolving Project State for Long-Horizon Coding Agents"
+authors:
+  - "Chuan Zou"
+  - "Yujun Zhou"
+  - "Xiaonan Luo"
+  - "Xiangliang Zhang"
+publication_venue: "arXiv"
+publication_date: "2026-10-13"
+source_version: "PENDING_VERIFICATION"
+doi: null
+url: "https://arxiv.org/abs/2610.17616"
+license: "PENDING_VERIFICATION"
+local_file: null
+sha256: null
+access_date: "2026-12-27"
+verification_status:
+  - PENDING_VERIFICATION
+linked_research_note: "RN-2026-003"
+notes: "Primary arXiv record identified. Verify latest revision, license and PDF before content review."

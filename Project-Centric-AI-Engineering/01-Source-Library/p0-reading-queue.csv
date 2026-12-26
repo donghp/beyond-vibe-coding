@@ -1,0 +1,6 @@
+priority,source_id,research_note_id,title,source_type,source_status,content_status,next_action
+P0,SRC-2026-001,RN-2026-001,"Harness design for long-running application development",Official engineering article,SOURCE_VERIFIED,CONTENT_REVIEWED,"Verify terms/license; optionally preserve permitted metadata/snapshot; refine note evidence anchors"
+P0,SRC-2026-002,RN-2026-002,"AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents",arXiv preprint,PENDING_VERIFICATION,PENDING_VERIFICATION,"Verify authors/version/license; inspect PDF; extract claims with page references"
+P0,SRC-2026-003,RN-2026-003,"StateHarness: Maintaining Evolving Project State for Long-Horizon Coding Agents",arXiv preprint,PENDING_VERIFICATION,PENDING_VERIFICATION,"Verify authors/version/license; inspect PDF; extract claims with page references"
+P0,SRC-2026-004,RN-2026-004,"Engineering and Governing the Agent Harness",UNU institutional publication,SOURCE_VERIFIED,PENDING_VERIFICATION,"Access official full text; verify publication metadata and license; review evidence"
+P0,SRC-2026-005,RN-2026-005,"MemTrace: State-Consistent Memory for Long-Horizon Coding Agents",arXiv preprint,PENDING_VERIFICATION,PENDING_VERIFICATION,"Verify complete author list/date/version/license; inspect PDF; extract claims with page references"

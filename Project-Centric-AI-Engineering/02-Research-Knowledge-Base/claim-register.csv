@@ -1,0 +1,7 @@
+claim_id,claim_text,claim_class,source_id,research_note_id,evidence_id,evidence_strength,status
+CLM-ANTH-001,"Context growth can undermine coherence in long-running tasks; the earlier harness used context resets and structured handoffs.",SOURCE_REPORT,SRC-2026-001,RN-2026-001,EVD-ANTH-001,DIRECT,EXTRACTED
+CLM-ANTH-002,"Separating generation and evaluation can provide more tractable critical feedback than self-evaluation.",SOURCE_REPORT,SRC-2026-001,RN-2026-001,EVD-ANTH-002,DIRECT,EXTRACTED
+CLM-ANTH-003,"Explicit criteria were used to grade subjective frontend qualities.",SOURCE_REPORT,SRC-2026-001,RN-2026-001,EVD-ANTH-003,DIRECT,EXTRACTED
+CLM-ANTH-004,"The full-stack harness used Planner, Generator and Evaluator roles.",SOURCE_REPORT,SRC-2026-001,RN-2026-001,EVD-ANTH-004,DIRECT,EXTRACTED
+CLM-ANTH-005,"Harness components were removed incrementally to reassess their value as model capabilities changed.",SOURCE_REPORT,SRC-2026-001,RN-2026-001,EVD-ANTH-005,DIRECT,EXTRACTED
+CLM-ANTH-006,"Evaluator usefulness depends on task difficulty relative to the model's unaided capability.",SOURCE_REPORT,SRC-2026-001,RN-2026-001,EVD-ANTH-006,DIRECT,EXTRACTED

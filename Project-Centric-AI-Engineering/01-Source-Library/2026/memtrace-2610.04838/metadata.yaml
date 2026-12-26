@@ -1,0 +1,18 @@
+source_id: SRC-2026-005
+title: "MemTrace: State-Consistent Memory for Long-Horizon Coding Agents"
+authors:
+  - "Hongming Xu"
+  - "PENDING_PRIMARY_RECORD_VERIFICATION"
+publication_venue: "arXiv"
+publication_date: "PENDING_PRIMARY_RECORD_VERIFICATION"
+source_version: "PENDING_VERIFICATION"
+doi: null
+url: "https://arxiv.org/abs/2610.04838"
+license: "PENDING_VERIFICATION"
+local_file: null
+sha256: null
+access_date: "2026-12-27"
+verification_status:
+  - PENDING_VERIFICATION
+linked_research_note: "RN-2026-005"
+notes: "Verify exact title, complete author list, date, latest revision and license against the primary arXiv record. Do not rely on the provisional author list."

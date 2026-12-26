@@ -1,0 +1,19 @@
+source_id: SRC-2026-001
+title: "Harness design for long-running application development"
+authors:
+  - "Prithvi Rajasekaran"
+publication_venue: "Anthropic Engineering"
+publication_date: "2026-03-24"
+source_version: "Official web publication; accessed 2026-12-27"
+doi: null
+url: "https://www.anthropic.com/research/harness-design-long-running-apps"
+license: "NOT_STATED"
+local_file: null
+sha256: null
+access_date: "2026-12-27"
+verification_status:
+  - SOURCE_VERIFIED
+  - CONTENT_REVIEWED
+  - CLAIM_EXTRACTED
+linked_research_note: "RN-2026-001"
+notes: "Official HTML article reviewed. No local copy stored because redistribution terms were not established. Evidence anchors refer to web section headings, not PDF pages."
