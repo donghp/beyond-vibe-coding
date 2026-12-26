@@ -39,4 +39,8 @@ A note is not complete merely because metadata exists. Evidence must be anchored
 
 ## Current notes
 
-- [RN-2026-001 — Anthropic](research-notes/RN-2026-001-anthropic-harness-design.md): preliminary note based on the official article; PDF capture and final license review remain open.
+- [RN-2026-001 — Anthropic](research-notes/RN-2026-001-anthropic-harness-design.md): section-level claims extracted from the official web article; no PDF applies, and redistribution permission is not established.
+- [RN-2026-002 — AI Harness Engineering](research-notes/RN-2026-002-ai-harness-engineering.md): full arXiv HTML reviewed; exact revision/license confirmation remains open.
+- [RN-2026-003 — StateHarness](research-notes/RN-2026-003-stateharness.md): full text reviewed through alphaXiv rendering; primary PDF/version confirmation remains open.
+- [RN-2026-004 — UNU Agent Harness Governance](research-notes/RN-2026-004-unu-agent-harness-governance.md): provisional abstract-level note; full report review is still required.
+- [RN-2026-005 — MemTrace](research-notes/RN-2026-005-memtrace.md): full arXiv HTML reviewed; exact revision/license confirmation remains open.
