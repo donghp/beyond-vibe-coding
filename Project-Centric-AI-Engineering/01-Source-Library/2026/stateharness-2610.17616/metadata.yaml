@@ -7,14 +7,18 @@ authors:
   - "Xiangliang Zhang"
 publication_venue: "arXiv"
 publication_date: "2026-10-13"
-source_version: "PENDING_VERIFICATION"
+source_version: "v1 identified through alphaXiv rendering; primary revision check pending"
 doi: null
 url: "https://arxiv.org/abs/2610.17616"
+pdf_url: "https://arxiv.org/pdf/2610.17616"
+reviewed_full_text_url: "https://www.alphaxiv.org/abs/2610.17616"
 license: "PENDING_VERIFICATION"
 local_file: null
 sha256: null
 access_date: "2026-12-27"
 verification_status:
-  - PENDING_VERIFICATION
+  - SOURCE_VERIFIED
+  - CONTENT_REVIEWED
+  - CLAIM_EXTRACTED
 linked_research_note: "RN-2026-003"
-notes: "Primary arXiv record identified. Verify latest revision, license and PDF before content review."
+notes: "Full text reviewed via alphaXiv rendering because direct arXiv page/PDF retrieval was unavailable. Verify against primary PDF before finalizing page-level citations."
