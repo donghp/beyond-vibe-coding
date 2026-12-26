@@ -2,15 +2,11 @@
 
 # Project-Centric AI Engineering
 
-<div align="center">
-
 **Dong Hong · Beyond Vibe Coding**
 
 *Exploring Project-Centric Engineering beyond Vibe Coding.*
 
 [LinkedIn](https://www.linkedin.com/in/donghp) · [GitHub Lab](https://github.com/donghp/beyond-vibe-coding/) · [Dev.to](https://dev.to/donghp) · Book: [Google Play Books](https://play.google.com/store/books/details?id=geQaEgAAQBAJ) · [Amazon Kindle](https://www.amazon.com/dp/B0HQHLRK5Q)
-
-</div>
 
 A research and architecture initiative extending the engineering philosophy of *Beyond Vibe Coding*.
 
