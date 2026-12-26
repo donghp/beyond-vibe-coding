@@ -5,14 +5,17 @@ authors:
   - "Shengxin Zhu"
 publication_venue: "arXiv"
 publication_date: "2026-05-13"
-source_version: "PENDING_VERIFICATION"
+source_version: "arXiv:2605.13357; exact current revision label pending"
 doi: null
 url: "https://arxiv.org/abs/2605.13357"
-license: "PENDING_VERIFICATION"
+pdf_url: "https://arxiv.org/pdf/2605.13357"
+license: "arXiv distribution terms; selected reuse license pending verification"
 local_file: null
 sha256: null
 access_date: "2026-12-27"
 verification_status:
-  - PENDING_VERIFICATION
+  - SOURCE_VERIFIED
+  - CONTENT_REVIEWED
+  - CLAIM_EXTRACTED
 linked_research_note: "RN-2026-002"
-notes: "Primary arXiv record identified. Verify latest revision, complete metadata, license and PDF before content review."
+notes: "Primary arXiv record and HTML full text reviewed. No local PDF/hash. Do not treat arXiv distribution permission as a general reuse license."
