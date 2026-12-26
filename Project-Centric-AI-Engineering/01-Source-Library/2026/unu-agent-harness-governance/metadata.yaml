@@ -1,10 +1,10 @@
 source_id: SRC-2026-004
-title: "Engineering and Governing the Agent Harness: A Technology and Policy Framework for the Runtime Layer"
+title: "Engineering and Governing the Agent Harness: A Technology and Policy Framework for the Runtime Layer of Agentic AI"
 authors:
   - "Jia An Liu"
 publication_venue: "United Nations University"
 publication_date: "2026-07-21"
-source_version: "Full text/PDF pending"
+source_version: "Official publication page and abstract reviewed 2026-12-27; full report pending"
 doi: null
 url: "https://unu.edu/publication/engineering-and-governing-agent-harness-technology-and-policy-framework-runtime-layer"
 license: "NOT_STATED"
@@ -15,4 +15,4 @@ verification_status:
   - SOURCE_VERIFIED
   - PENDING_VERIFICATION
 linked_research_note: "RN-2026-004"
-notes: "Official publication page identified. Full-text access, detailed bibliographic metadata and license remain to be verified."
+notes: "Official page confirms title, author, date and abstract and advertises a PDF. Full PDF, methodology and license not yet inspected."

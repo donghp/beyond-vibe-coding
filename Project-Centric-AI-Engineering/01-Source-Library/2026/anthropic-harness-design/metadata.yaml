@@ -4,10 +4,10 @@ authors:
   - "Prithvi Rajasekaran"
 publication_venue: "Anthropic Engineering"
 publication_date: "2026-03-24"
-source_version: "Official web publication; accessed 2026-12-27"
+source_version: "Official web publication; reviewed 2026-12-27"
 doi: null
 url: "https://www.anthropic.com/research/harness-design-long-running-apps"
-license: "NOT_STATED"
+license: "NOT_STATED; redistribution permission not established"
 local_file: null
 sha256: null
 access_date: "2026-12-27"
@@ -16,4 +16,4 @@ verification_status:
   - CONTENT_REVIEWED
   - CLAIM_EXTRACTED
 linked_research_note: "RN-2026-001"
-notes: "Official HTML article reviewed. No local copy stored because redistribution terms were not established. Evidence anchors refer to web section headings, not PDF pages."
+notes: "Official web article reviewed. No local copy; web section anchors only; PDF page numbers are not applicable."

@@ -1,6 +1,6 @@
 source_id,research_note_id,source,task,context,state,change,evidence,authority,methodology_limit,novelty_risk,status
-SRC-2026-001,RN-2026-001,Anthropic Harness Design,Strong,Strong,Moderate,Strong,Strong,Partial,Practitioner experiments; limited generalizability,High overlap in task decomposition/evaluation/context,Preliminary
-SRC-2026-002,RN-2026-002,AI Harness Engineering,Pending,Pending,Pending,Pending,Pending,Pending,Not reviewed,High potential overlap with runtime responsibilities,Pending
-SRC-2026-003,RN-2026-003,StateHarness,Pending,Pending,Pending,Pending,Pending,Pending,Not reviewed,High overlap in persistent project state,Pending
-SRC-2026-004,RN-2026-004,UNU Agent Harness Governance,Pending,Pending,Pending,Pending,Pending,Pending,Full text not reviewed,High potential overlap in governance/oversight,Pending
-SRC-2026-005,RN-2026-005,MemTrace,Pending,Pending,Pending,Pending,Pending,Pending,Not reviewed,Potential overlap in state-consistent memory/evidence,Pending
+SRC-2026-001,RN-2026-001,Anthropic Harness Design,Strong,Strong,Moderate,Strong,Strong,Partial,"Practitioner examples; model-specific; limited generalizability","High overlap in task decomposition, context handoffs and evaluator loops",CLAIM_EXTRACTED
+SRC-2026-002,RN-2026-002,AI Harness Engineering,Strong,Strong,Strong,Strong,Strong,Strong,"Controlled small Node.js validation task; external validity unproven","Very high overlap: eleven runtime responsibilities cover most pillar vocabulary",CONTENT_REVIEWED
+SRC-2026-003,RN-2026-003,StateHarness,Strong,Strong,Very strong,Strong,Strong,Partial,"Three repository evaluations; compute/cost and regression trade-offs; component attribution limited","Very high overlap with persistent project state and downstream consistency",CONTENT_REVIEWED
+SRC-2026-004,RN-2026-004,UNU Agent Harness Governance,Provisional,Provisional,Provisional,Provisional,Provisional,Provisional,"Abstract only; full report/methodology not reviewed","Potentially very high overlap in harness governance, permissions and approvals",DISCOVERED
+SRC-2026-005,RN-2026-005,MemTrace,Strong,Very strong,Very strong,Strong,Very strong,Partial,"Three benchmarks/two harnesses; metric- and harness-sensitive results","Very high overlap in provenance-aware memory, evidence validity and state recovery",CONTENT_REVIEWED

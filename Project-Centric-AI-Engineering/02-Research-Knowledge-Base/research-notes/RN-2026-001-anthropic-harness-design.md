@@ -194,3 +194,46 @@ No novelty or research-gap conclusion is made until comparison with the remainin
 | EVD-ANTH-006 | Removing the sprint construct | N/A (web article) | N/A | same canonical URL | CLM-ANTH-006 |
 
 All evidence references above are section-level web references. No PDF page, table or figure number has been invented.
+
+
+## Review Addendum — 27 December 2026
+
+This addendum records a second-pass source check against the current official Anthropic article. It refines the earlier note without changing its overall assessment.
+
+### A. Important model/version distinction
+
+The article describes more than one harness configuration:
+- Earlier Sonnet 4.5 workflow: context resets plus structured handoffs were used because compaction alone did not address the observed context-anxiety behavior.
+- Later Opus 4.5 workflow: the author reports dropping resets and using automatic compaction.
+- Opus 4.6 iteration: the author removed the sprint construct and moved evaluation to a final pass; evaluator value depended on task difficulty relative to reliable solo capability.
+
+Therefore, RN-2026-001 must not be summarized as advocating context resets, sprint contracts or three agents as permanent requirements. Its more durable lesson is empirical harness adaptation to the model/task boundary.
+
+### B. More precise evidence interpretation
+
+The reported frontend evaluation loop used 5–15 iterations per generation. The article reports improvement followed by plateau, non-monotonic quality, and cases where the author preferred a middle iteration to the final iteration. This is evidence against assuming that more evaluator cycles always improve output.
+
+The reported cost examples are separate:
+- Initial retro game-maker comparison: solo approximately $9/20 minutes; full harness approximately $200/6 hours.
+- Updated DAW run: approximately $124.70 and 3h50m.
+These are case-specific figures and are not directly comparable as a controlled cost series. No generalized cost ratio or return-on-investment claim should be inferred.
+
+### C. Refined contribution boundary
+
+The article already demonstrates:
+- Task decomposition and deliverable contracts.
+- Context handoffs and context-reset/compaction choices.
+- Specialized generation and evaluation roles.
+- Iterative changes driven by evaluator feedback.
+- Runtime inspection of generated software.
+- Model-dependent removal of scaffolding.
+
+Accordingly, these are INHERIT items, not novelty claims. A possible project-level contribution must concern the formal governance relationship across multiple tasks—particularly who authorizes a task/change, how the project baseline and state are controlled, how change records retain provenance, and who has authority to accept the outcome. This distinction remains a research hypothesis and must be tested against RN-2026-002 and RN-2026-004.
+
+### D. Source verification status
+
+The official article page confirms author, date and article content. The reviewed page did not state an open redistribution license. NOT_STATED remains the correct metadata value until legal terms are checked separately. No local source file or checksum is claimed.
+
+### E. Status decision
+
+RN-2026-001 is now CLAIM_EXTRACTED for section-level web evidence. It is not PDF_VERIFIED (no PDF applies), and it is not OWNER_ACCEPTED. The remaining provenance action is review of applicable website reuse terms if a local archival snapshot is contemplated.
