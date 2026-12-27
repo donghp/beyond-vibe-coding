@@ -1,0 +1,32 @@
+{
+  "article_id": "ARTICLE-001",
+  "title": "Beyond Agent Harnesses: Why Reliable AI Engineering Must Be Project-Centric",
+  "author": "Dong Hong",
+  "brand": "Dong Hong · Beyond Vibe Coding",
+  "platform": "DEV.to",
+  "publication_status": "PUBLISHED",
+  "canonical_url": "https://dev.to/donghp/beyond-agent-harnesses-why-reliable-ai-engineering-must-be-project-centric-5g38",
+  "document_type": "Architectural Position Paper",
+  "epistemic_status": "Conceptual architectural position; not an empirically validated universal framework",
+  "central_proposition": "An AI agent may execute the work, but the project must own the engineering process.",
+  "pillars": [
+    "Task",
+    "Context",
+    "State",
+    "Change",
+    "Evidence"
+  ],
+  "cross_cutting_principle": "Authority",
+  "research_questions": [
+    "Project Governance",
+    "Trustworthy Change",
+    "Practical Adaptability"
+  ],
+  "source_boundaries": {
+    "unu_full_text": "PENDING_VERIFICATION",
+    "traditional_governance_comparison": "CONTEXTUAL_ONLY; systematic comparison pending",
+    "dong_hong_video_engine_case_study": "ILLUSTRATIVE_CONTEXT_ONLY; not an empirically completed case study"
+  },
+  "repository_path": "Project-Centric-AI-Engineering",
+  "record_date": "2026-12-27"
+}

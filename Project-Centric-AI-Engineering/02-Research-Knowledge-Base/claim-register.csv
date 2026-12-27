@@ -28,3 +28,11 @@ CLM-MEM-003,"Under Codex CLI, MemTrace reports DeepSWE pass@1 56.6%, SWE-EVO res
 CLM-MEM-004,"Under mini-swe-agent, MemTrace leads listed primary metrics but its SWE-EVO Apply rate is below the best baseline.",SOURCE_REPORT,SRC-2026-005,RN-2026-005,EVD-MEM-004,DIRECT,EXTRACTED
 CLM-MEM-005,"Ablations report complementary roles for persistent storage, structured execution memory and repository-state grounding.",SOURCE_REPORT,SRC-2026-005,RN-2026-005,EVD-MEM-005,DIRECT,EXTRACTED
 CLM-MEM-006,"MemTrace analyzes historical trace invalidation and changing repository bindings over long execution.",SOURCE_REPORT,SRC-2026-005,RN-2026-005,EVD-MEM-006,DIRECT,EXTRACTED
+CLM-PC-001,"Effective project actions are constrained by the intersection of runtime-permitted actions and project-authorized actions.",PROJECT_PROPOSAL,,,,"INFERENCE",PROPOSED
+CLM-PC-002,"Candidate state changes must not become authoritative baseline state before an explicit acceptance decision.",PROJECT_PROPOSAL,,,,"INFERENCE",PROPOSED
+CLM-PC-003,"A task authorized against an earlier baseline may require revalidation before acceptance when relevant project state changes.",PROJECT_PROPOSAL,,,,"INFERENCE",PROPOSED
+CLM-PC-004,"Evidence used for acceptance should be bound to the exact source revision and relevant execution environment.",PROJECT_PROPOSAL,,,,"INFERENCE",PROPOSED
+CLM-PC-005,"Implementation authority and verification authority should be distinguished to reduce verifier-tampering risk.",PROJECT_PROPOSAL,,,,"INFERENCE",PROPOSED
+CLM-PC-006,"Failure handling should distinguish reversible, compensatable, and irreversible effects before retry or recovery.",PROJECT_PROPOSAL,,,,"INFERENCE",PROPOSED
+CLM-PC-007,"Rework within an existing task contract is distinct from re-authorization after scope, risk, resource, or authority changes.",PROJECT_PROPOSAL,,,,"INFERENCE",PROPOSED
+CLM-PC-008,"Governance overhead should be evaluated against cost per validated task rather than prompt/token cost alone.",PROJECT_PROPOSAL,,,,"INFERENCE",PROPOSED

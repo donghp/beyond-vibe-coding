@@ -6,22 +6,28 @@ authors: []
 publication_venue: ""
 publication_date: ""
 source_version: ""
-doi: ""
+doi: null
 url: ""
 access_date: ""
+license: "PENDING_VERIFICATION"
+local_file: null
+sha256: null
 source_status: PENDING_VERIFICATION
 research_status: DISCOVERED
 ---
 
 # Research Note: [Document Title]
 
+> Keep source facts, research interpretation, and project proposals distinct. Do not invent evidence locations, hashes, licenses, or results.
+
 ## 1. Bibliographic Information
+
 - Full title:
 - Authors:
 - Publication venue:
 - Publication date:
 - DOI / canonical URL:
-- Version:
+- Exact version:
 - Source type:
 - License:
 - Local source file:
@@ -29,12 +35,14 @@ research_status: DISCOVERED
 - Verification status:
 
 ## 2. Research Problem
+
 - Problem addressed:
 - Research questions:
 - Motivation:
 - Scope and boundaries:
 
 ## 3. Main Concepts and Architecture
+
 - Core concepts and definitions:
 - Components:
 - Architecture:
@@ -42,6 +50,7 @@ research_status: DISCOVERED
 - Relationships and dependencies:
 
 ## 4. Methodology
+
 - Research design:
 - Data/sample:
 - Experimental or analytical setup:
@@ -50,13 +59,15 @@ research_status: DISCOVERED
 - Reproducibility:
 
 ## 5. Evidence and Findings
+
 | Claim ID | Source claim | Exact evidence location | Finding | Evidence strength |
 |---|---|---|---|---|
 | | | | | |
 
-Clearly distinguish reported findings from interpretation.
+Clearly distinguish source-reported findings from interpretation.
 
 ## 6. Limitations
+
 - Limitations acknowledged by authors:
 - Methodological limitations:
 - Generalizability:
@@ -64,15 +75,21 @@ Clearly distinguish reported findings from interpretation.
 - Unanswered questions:
 
 ## 7. Relationship to Five Pillars
+
 ### Task
+
 ### Context
+
 ### State
+
 ### Change
+
 ### Evidence
 
-For each pillar, state relevance and explain the relationship; use "No material relationship identified" where appropriate.
+For each pillar, state relevance and explain the relationship. Use "No material relationship identified" where appropriate.
 
-## 8. Relationship to Cross-cutting Authority
+## 8. Relationship to Cross-Cutting Authority
+
 - Authorization:
 - Responsibility:
 - Permission boundaries:
@@ -81,16 +98,25 @@ For each pillar, state relevance and explain the relationship; use "No material 
 - Acceptance authority:
 
 ## 9. Contribution Assessment
-### INHERIT
-Established practices or mechanisms that can be adopted.
 
-### SYNTHESIZE
-Existing concepts whose relationships can be integrated.
+### INHERITED
 
-### EXTEND
-Specific mechanisms, relationships, lifecycle rules or evaluation methods that may warrant further development.
+Established practices or mechanisms adopted from prior work.
+
+### SYNTHESIZED
+
+Existing concepts whose relationships may be integrated.
+
+### PROPOSED
+
+Specific mechanisms, relationships, lifecycle rules, or evaluation methods proposed for further development.
+
+### VALIDATED
+
+Only claims supported by reproducible evaluation or deployment evidence.
 
 ## 10. Potential Novelty Conflict
+
 - Overlapping prior work:
 - Similarity:
 - Differences:
@@ -99,6 +125,7 @@ Specific mechanisms, relationships, lifecycle rules or evaluation methods that m
 - Additional literature needed:
 
 ## 11. Research Assessment
+
 - Relevance to RQ1/RQ2/RQ3:
 - Evidence quality:
 - Confidence:
@@ -107,8 +134,9 @@ Specific mechanisms, relationships, lifecycle rules or evaluation methods that m
 - Recommended next action:
 
 ## 12. Evidence References
+
 | Evidence ID | Section | Page | Table/Figure | URL/DOI | Supports Claim ID |
 |---|---|---:|---|---|---|
 | | | | | | |
 
-Do not invent page numbers, table/figure IDs, DOI values, hashes, licenses or results. Use NOT_AVAILABLE or PENDING_VERIFICATION where appropriate.
+Do not invent page numbers, table/figure IDs, DOI values, hashes, licenses, or results. Use NOT_AVAILABLE or PENDING_VERIFICATION where appropriate.
