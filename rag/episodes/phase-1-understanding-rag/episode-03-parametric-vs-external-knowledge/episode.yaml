@@ -1,26 +1,49 @@
 episode:
   id: "RAG-003"
-  title: "Parametric vs. External Knowledge"
+  title: "Parametric vs. External Knowledge: Where Does an AI System's Knowledge Actually Come From?"
   phase_id: 1
-  status: "planned"
-  version: "0.1.0"
+  status: "published"
+  version: "1.0.0"
   author: "Dong Hong"
   brand: "Beyond Vibe Coding"
   language: "en"
   learning_objectives:
-    - "Explain parametric and external knowledge representations."
-    - "Distinguish pretraining, fine-tuning, retrieval, and tool access."
-    - "Describe freshness, provenance, authorization, and update boundaries."
+    - "Explain parametric, in-context, and external knowledge representations."
+    - "Distinguish pretraining, fine-tuning, retrieval, tool access, and knowledge editing."
+    - "Describe freshness, provenance, source precedence, authorization, conflict handling, and abstention."
+    - "Distinguish original end-to-end RAG from modern retrieve-and-prompt application patterns."
+    - "Explain the responsibilities in a conceptual enterprise RAG architecture."
   key_concepts:
-    - "Parametric Memory"
+    - "Parametric Knowledge"
+    - "In-Context Knowledge"
     - "External Knowledge"
-    - "Inference-Time Retrieval"
-    - "Tool Access"
+    - "Parametric and Non-Parametric Memory"
+    - "Original RAG"
+    - "Retrieve-and-Prompt"
     - "Knowledge Freshness"
+    - "Provenance and Source Authority"
+    - "Authorization and Access Control"
+    - "Knowledge Conflict and Abstention"
+    - "Knowledge Editing"
+    - "Enterprise RAG Architecture"
   publication:
-    devto: {status: "not_published", url: null}
-    viblo: {status: "not_published", url: null}
-    medium: {status: "not_published", url: null}
+    devto: {status: "published", url: "https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345", published_date: "2026-12-30"}
+    viblo: {status: "not_recorded", url: null}
+    medium: {status: "not_recorded", url: null}
+    linkedin: {status: "not_recorded", url: null}
+  visual_assets:
+    - id: "RAG003-F01"
+      title: "Three Forms of Knowledge"
+      format: "WebP"
+      status: "owner_approved"
+    - id: "RAG003-F02"
+      title: "Original RAG vs. Retrieve-and-Prompt"
+      format: "WebP"
+      status: "owner_approved"
+    - id: "RAG003-F03"
+      title: "Enterprise RAG Architecture"
+      format: "WebP"
+      status: "owner_approved"
   copyright:
     notice: "Copyright © 2026 Dong Hong. All rights reserved."
     license: "All rights reserved"
