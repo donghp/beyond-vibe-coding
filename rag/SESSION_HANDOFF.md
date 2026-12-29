@@ -3,7 +3,7 @@
 **Version:** 1.0.0  
 **Status:** Active checkpoint  
 **Owner:** Dong Hong · Beyond Vibe Coding  
-**Last checkpoint:** 2026-11-30  
+**Last checkpoint:** 2026-12-30  
 **Canonical bootstrap:** [BOOTSTRAP.md](BOOTSTRAP.md)
 
 > This file records the last known handoff state. Always re-fetch GitHub before relying on it.
@@ -22,10 +22,10 @@
 - Episode 02 canonical directory exists:
   `episodes/phase-1-understanding-rag/episode-02-prompting-rag-fine-tuning-long-context/`
 - Episode 02 canonical files include `README.md` and `episode.yaml`.
-- Episode 02 canonical status at checkpoint: `planned`, brief version `0.1.0`.
-- No full Episode 02 manuscript has been approved or committed at this checkpoint.
-- A draft manuscript was displayed in ChatGPT for author review. It remains chat-only and must not be treated as canonical.
-- User requires explicit formal approval before the full Episode 02 manuscript is created or updated on GitHub.
+- Episode 02 is published on DEV.to: https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl. Its repository manuscript, metadata, and publication record are maintained in its episode directory.
+- Episode 03 is published on DEV.to: https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345. Its README and YAML metadata record the publication and the three Owner-approved figures.
+- Episode 04 remains the next planned Phase I episode.
+- The Owner supplied the public DEV.to URLs; exact publication dates were not inferred.
 
 ## 3. Core project standards already present
 - Research method: `research/RESEARCH_METHOD.md`
@@ -64,8 +64,9 @@ Do not assume those upload binaries automatically transfer to a future conversat
 **ID:** RAG-002  
 **Title:** Prompting vs. RAG vs. Fine-Tuning vs. Long Context  
 **Phase:** I — Understanding RAG  
-**Canonical status:** `ready_to_publish`  
-**Version:** 1.0.1  
+**Canonical status:** `published`  
+**DEV.to:** https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl  
+**Version:** 2.0.0  
 **Manuscript:** [episode-02.md](episodes/phase-1-understanding-rag/episode-02-prompting-rag-fine-tuning-long-context/episode-02.md)
 
 - The author explicitly approved the RAG-002 content on 2026-12-01.
@@ -74,11 +75,25 @@ Do not assume those upload binaries automatically transfer to a future conversat
 - Seven legacy SVG draft assets remain in the separate `figures/` directory, unapproved and unembedded. Do not modify or delete them as part of this text-only change.
 - **Future visual workflow:** create one PNG at a time, show it to the author, revise until explicitly approved, and only then convert that approved design into SVG. Do not create SVG first. Do not move to the next PNG until the current one is reviewed.
 - The manuscript now presents seven text-based diagrams: four approaches overview; prompting flow; offline/online RAG flow; fine-tuning training/inference; long-context assembly; architecture decision guide; combined application data paths.
-- Episode metadata version is 1.0.1; manuscript remains `ready_to_publish`. DEV.to, Viblo, LinkedIn, and Medium URLs remain unrecorded because publication has not occurred.
+- Episode metadata status is `published`; its DEV.to URL is recorded in README.md and episode.yaml. No Viblo, LinkedIn, or Medium publication is claimed.
 - Evidence Register contains SRC-037 (Brown et al.), SRC-038 (Wei et al.), and SRC-039 (Anthropic context windows). SRC-016 points to the COLM 2024 RAFT proceedings record.
 - No publication status is claimed. Do not change the episode to `published` or record publication URLs until verified.
 
-## 7. Important editorial continuity
+## 7. Episode 03 — published
+
+**ID:** RAG-003  
+**Title:** Parametric vs. External Knowledge: Where Does an AI System's Knowledge Actually Come From?  
+**Phase:** I — Understanding RAG  
+**Canonical status:** `published`  
+**DEV.to:** https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345  
+**Episode directory:** `episodes/phase-1-understanding-rag/episode-03-parametric-vs-external-knowledge/`
+
+- The Owner supplied the published DEV.to URL.
+- Episode metadata covers Parametric, In-Context, and External Knowledge; Original RAG vs. Retrieve-and-Prompt; freshness, provenance, authorization, conflict handling, abstention, knowledge editing, and enterprise architecture.
+- Three explanatory WebP figures are Owner-approved for the article. Metadata records their titles and approval state; this handoff does not claim that image binaries were uploaded to GitHub.
+- Figure 2's one-way retriever-to-generator flow and Figure 3's bounded feedback/no-retrieval routing corrections were accepted by the Owner.
+
+## 8. Important editorial continuity
 - Episode 01 remains the foundational article; do not overload it with advanced algorithms.
 - Keep five phases / 24 episodes unless the author approves a roadmap change.
 - Incremental indexing: primarily Episodes 06 and 19.
@@ -88,21 +103,19 @@ Do not assume those upload binaries automatically transfer to a future conversat
 - Use EDMDS/Mermaid-first when diagrams are required; prefer no more than two important diagrams per episode.
 - Follow the exact public article footer and copyright/citation policies.
 
-## 8. Episode 01 publication record
+## 9. Episode 01 publication record
 - LinkedIn: https://www.linkedin.com/pulse/rag-explained-how-ai-uses-external-knowledge-answer-dong-hong-vgdkc/
 - DEV.to: https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76
 - Viblo: https://viblo.asia/p/bai-01-rag-la-gi-vi-sao-ai-can-tra-cuu-tri-thuc-ben-ngoai-XP4WE9prL7G
 
-## 9. Required next actions
+## 10. Required next actions
 1. Re-fetch the repository and bootstrap at the start of the next conversation.
-2. Review user feedback on the Episode 02 draft, if any.
-3. Revise and present the complete manuscript in chat.
-4. Wait for explicit author approval.
-5. Only after approval, update the existing Episode 02 `README.md` (or create the agreed manuscript file) and `episode.yaml`, then synchronize the index/phase files only where state changed.
-6. Re-fetch and verify all written files.
-7. Update this handoff checkpoint after material state changes.
+2. Continue with RAG-004 research and source review; do not infer its publication state from roadmap placement.
+3. Keep publication links and episode metadata synchronized when the Owner supplies a new publication URL.
+4. Re-fetch and verify files after every material repository update.
+5. Update this handoff checkpoint after material state changes.
 
-## 10. Known caveats
+## 11. Known caveats
 - The repository may change after this checkpoint.
 - This file does not establish that the Episode 02 draft is approved.
 - User-uploaded PDFs may not transfer to future chat windows.
