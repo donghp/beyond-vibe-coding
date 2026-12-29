@@ -3,7 +3,7 @@ episode:
   title: "Parametric vs. External Knowledge: Where Does an AI System's Knowledge Actually Come From?"
   phase_id: 1
   status: "published"
-  version: "1.0.0"
+  version: "0.1.0"
   author: "Dong Hong"
   brand: "Beyond Vibe Coding"
   language: "en"
@@ -27,7 +27,7 @@ episode:
     - "Knowledge Editing"
     - "Enterprise RAG Architecture"
   publication:
-    devto: {status: "published", url: "https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345", published_date: "2026-12-30"}
+    devto: {status: "published", url: "https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345"}
     viblo: {status: "not_recorded", url: null}
     medium: {status: "not_recorded", url: null}
     linkedin: {status: "not_recorded", url: null}
