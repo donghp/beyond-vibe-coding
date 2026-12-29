@@ -28,12 +28,12 @@ The program prioritizes conceptual correctness, mechanism-level understanding, e
 
 | ID | Episode | Core questions | Planned outcome |
 |---|---|---|---|
-| RAG-005 | Data Sources and Document Loaders | Which sources and formats can be ingested? What is a loader responsible for? | Design an ingestion boundary.  Planned |
-| RAG-006 | Parsing, Cleaning, and Metadata | How are structure, provenance, versions, dates, and permissions preserved? | Design trustworthy document records.  Planned |
-| RAG-007 | Chunking Strategies | How do fixed-size, recursive, semantic, hierarchical, and layout-aware strategies differ? | Choose and test chunking strategies.  Planned |
-| RAG-008 | Embeddings Explained | How are texts represented as vectors? What do similarity and embedding-space limitations mean? | Understand dense representations.  Planned |
-| RAG-009 | Vector Stores, Vector Databases, and Semantic Search | What is stored, indexed, filtered, and searched? | Understand vector retrieval infrastructure.  Planned |
-| RAG-010 | Prompt and Context Construction | How should question, evidence, metadata, instructions, and token budgets be assembled? | Build grounded context deliberately.  Planned |
+| RAG-005 | Data Sources and Document Loaders | Which sources and formats can be ingested? What is a loader responsible for? | Design an ingestion boundary. | Planned |
+| RAG-006 | Parsing, Cleaning, and Metadata | How are structure, provenance, versions, dates, and permissions preserved? | Design trustworthy document records. | Planned |
+| RAG-007 | Chunking Strategies | How do fixed-size, recursive, semantic, hierarchical, and layout-aware strategies differ? | Choose and test chunking strategies. | Planned |
+| RAG-008 | Embeddings Explained | How are texts represented as vectors? What do similarity and embedding-space limitations mean? | Understand dense representations. | Planned |
+| RAG-009 | Vector Stores, Vector Databases, and Semantic Search | What is stored, indexed, filtered, and searched? | Understand vector retrieval infrastructure. | Planned |
+| RAG-010 | Prompt and Context Construction | How should question, evidence, metadata, instructions, and token budgets be assembled? | Build grounded context deliberately. | Planned |
 
 ## Phase III — Improving Retrieval
 
@@ -41,11 +41,11 @@ The program prioritizes conceptual correctness, mechanism-level understanding, e
 
 | ID | Episode | Core questions | Planned outcome |
 |---|---|---|---|
-| RAG-011 | Why Retrieval Fails | Which data, query, representation, filtering, and ranking issues cause misses? | Diagnose failure modes systematically.  Planned |
-| RAG-012 | Dense Retrieval vs. BM25 | How do semantic and lexical retrieval differ? | Select retrieval baselines.  Planned |
-| RAG-013 | Hybrid Search and Reciprocal Rank Fusion | How can lexical and dense result sets be combined? | Evaluate fusion approaches.  Planned |
-| RAG-014 | Reranking, Cross-Encoders, and MMR | Why use a second-stage ranker? What are relevance, diversity, latency, and cost trade-offs? | Design a retrieval/reranking cascade.  Planned |
-| RAG-015 | Query Rewriting, Multi-Query, HyDE, and Decomposition | How can a query be transformed to improve evidence discovery? | Choose query transformation methods.  Planned |
+| RAG-011 | Why Retrieval Fails | Which data, query, representation, filtering, and ranking issues cause misses? | Diagnose failure modes systematically. | Planned |
+| RAG-012 | Dense Retrieval vs. BM25 | How do semantic and lexical retrieval differ? | Select retrieval baselines. | Planned |
+| RAG-013 | Hybrid Search and Reciprocal Rank Fusion | How can lexical and dense result sets be combined? | Evaluate fusion approaches. | Planned |
+| RAG-014 | Reranking, Cross-Encoders, and MMR | Why use a second-stage ranker? What are relevance, diversity, latency, and cost trade-offs? | Design a retrieval/reranking cascade. | Planned |
+| RAG-015 | Query Rewriting, Multi-Query, HyDE, and Decomposition | How can a query be transformed to improve evidence discovery? | Choose query transformation methods. | Planned |
 
 ## Phase IV — Evaluation and Production
 
@@ -53,10 +53,10 @@ The program prioritizes conceptual correctness, mechanism-level understanding, e
 
 | ID | Episode | Core questions | Planned outcome |
 |---|---|---|---|
-| RAG-016 | RAG Evaluation: From Retrieval Metrics to RAGAS | How do Recall@K, Precision@K, MRR, NDCG, Faithfulness, Answer Relevancy, Context Precision, and Context Recall differ? | Build an evaluation protocol and test set.  Planned |
-| RAG-017 | Hallucinations, Source Freshness, and Citations | How do unsupported claims, stale evidence, contradictory sources, and citation failures occur? | Design evidence and freshness controls.  Planned |
-| RAG-018 | RAG Security: ACL, Data Leakage, and Prompt Injection | How should authorization, tenant isolation, untrusted content, and indirect prompt injection be handled? | Threat-model a RAG application.  Planned |
-| RAG-019 | Production RAG: Deployment, Monitoring, Cost, and Index Lifecycle | How are latency, cost, observability, incremental indexing, deletion, re-indexing, and rollback managed? | Define production operating controls.  Planned |
+| RAG-016 | RAG Evaluation: From Retrieval Metrics to RAGAS | How do Recall@K, Precision@K, MRR, NDCG, Faithfulness, Answer Relevancy, Context Precision, and Context Recall differ? | Build an evaluation protocol and test set. | Planned |
+| RAG-017 | Hallucinations, Source Freshness, and Citations | How do unsupported claims, stale evidence, contradictory sources, and citation failures occur? | Design evidence and freshness controls. | Planned |
+| RAG-018 | RAG Security: ACL, Data Leakage, and Prompt Injection | How should authorization, tenant isolation, untrusted content, and indirect prompt injection be handled? | Threat-model a RAG application. | Planned |
+| RAG-019 | Production RAG: Deployment, Monitoring, Cost, and Index Lifecycle | How are latency, cost, observability, incremental indexing, deletion, re-indexing, and rollback managed? | Define production operating controls. | Planned |
 
 ## Phase V — Agentic RAG
 
@@ -64,11 +64,11 @@ The program prioritizes conceptual correctness, mechanism-level understanding, e
 
 | ID | Episode | Core questions | Planned outcome |
 |---|---|---|---|
-| RAG-020 | Traditional RAG vs. Agentic RAG | What changes when an LLM can plan, choose tools, and iterate? | Identify when agentic orchestration is justified.  Planned |
-| RAG-021 | ReAct: Reasoning and Acting | How do reasoning steps, actions, observations, and stopping conditions interact? | Understand a tool-use loop.  Planned |
-| RAG-022 | LangGraph: State, Nodes, Edges, and Checkpointing | How can stateful workflows, conditional transitions, retries, and checkpoints be represented? | Understand graph-based orchestration.  Planned |
-| RAG-023 | Graph Retrieval and Knowledge Graphs | When do entity relationships and graph traversal improve retrieval? | Evaluate graph retrieval against simpler baselines.  Planned |
-| RAG-024 | Designing an Agentic RAG System | How do retrieval, tools, state, evaluation, guardrails, and observability fit together? | Design an end-to-end architecture from requirements.  Planned |
+| RAG-020 | Traditional RAG vs. Agentic RAG | What changes when an LLM can plan, choose tools, and iterate? | Identify when agentic orchestration is justified. | Planned |
+| RAG-021 | ReAct: Reasoning and Acting | How do reasoning steps, actions, observations, and stopping conditions interact? | Understand a tool-use loop. | Planned |
+| RAG-022 | LangGraph: State, Nodes, Edges, and Checkpointing | How can stateful workflows, conditional transitions, retries, and checkpoints be represented? | Understand graph-based orchestration. | Planned |
+| RAG-023 | Graph Retrieval and Knowledge Graphs | When do entity relationships and graph traversal improve retrieval? | Evaluate graph retrieval against simpler baselines. | Planned |
+| RAG-024 | Designing an Agentic RAG System | How do retrieval, tools, state, evaluation, guardrails, and observability fit together? | Design an end-to-end architecture from requirements. | Planned |
 
 ## Cross-cutting engineering topics
 
