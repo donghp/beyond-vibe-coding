@@ -60,7 +60,7 @@ The figures are explanatory conceptual diagrams, not universal implementation bl
 
 | Channel | URL | Status | Date |
 |---|---|---|---|
-| DEV.to (English primary) | https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345 | Published | 2026-12-30 |
+| DEV.to (English primary) | https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345 | Published | Not recorded |
 | Viblo | — | Not recorded | — |
 | Medium | — | Not recorded | — |
 | LinkedIn | — | Not recorded | — |
