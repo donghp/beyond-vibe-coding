@@ -48,9 +48,10 @@ See [ROADMAP.md](ROADMAP.md) for the complete episode map and [roadmap.yaml](roa
 
 ## Publication status
 
-- Episode 01, **What Is RAG? How AI Finds External Knowledge Before It Answers**, is published on DEV.to (English primary) and Viblo (Vietnamese), and has also been published/shared as a professional article on LinkedIn.
-- Remaining episodes are roadmap entries and research briefs unless explicitly marked otherwise.
-- A roadmap entry is not evidence that a manuscript, implementation, benchmark, or publication is complete.
+- Episode 01, **What Is RAG? How AI Finds External Knowledge Before It Answers**, is published on DEV.to (English primary) and Viblo (Vietnamese), and has also been distributed on LinkedIn.
+- Episode 02, **Prompting vs. RAG vs. Fine-Tuning vs. Long Context**, is published on DEV.to: [Read RAG-002](https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl).
+- Episode 03, **Parametric vs. External Knowledge**, is published on DEV.to: [Read RAG-003](https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345).
+- Episodes not explicitly marked published remain at their recorded roadmap, research, or manuscript status. A roadmap entry is not evidence that a manuscript, implementation, benchmark, or publication is complete.
 
 **Episode 01 publication record**
 
