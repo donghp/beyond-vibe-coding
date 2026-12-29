@@ -16,6 +16,7 @@ Build the foundational mental model for retrieval-augmented generation and disti
 | RAG-002 | [Prompting vs. RAG vs. Fine-Tuning vs. Long Context](episode-02-prompting-rag-fine-tuning-long-context/episode-02.md) | Four interventions; enterprise scenarios; cost and evaluation | Select an evidence-led architecture for the workload | Published — [DEV.to](https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl) |
 | RAG-003 | [Parametric vs. External Knowledge](episode-03-parametric-vs-external-knowledge/README.md) | Parametric, in-context, and external knowledge; freshness, provenance, authorization, conflict, and enterprise architecture | Understand knowledge representation and governance boundaries | Published — [DEV.to](https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345) |
 | RAG-004 | [How a Question Flows Through RAG](episode-04-how-a-question-flows-through-rag/README.md) | Query-time flow from identity and query handling through retrieval, context, generation, and citations | Trace a complete RAG request | Planned |
+
 ## Phase-level outcome
 
 Readers should be able to explain why a language model may need external knowledge, trace the three core RAG stages, identify the limits of retrieval augmentation, and make an initial architecture choice based on workload requirements.
