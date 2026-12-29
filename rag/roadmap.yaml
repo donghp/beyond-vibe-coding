@@ -17,6 +17,8 @@ series:
     author_profile: "https://dev.to/donghp"
     role: "Official English-language publication channel."
     episode_01_url: "https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76"
+    episode_02_url: "https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl"
+    episode_03_url: "https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345"
   secondary_publication:
     platform: "Viblo"
     episode_01_url: "https://viblo.asia/p/bai-01-rag-la-gi-vi-sao-ai-can-tra-cuu-tri-thuc-ben-ngoai-XP4WE9prL7G"
@@ -51,6 +53,11 @@ series:
     - "Make trade-offs explicit."
     - "Do not invent benchmarks or production case studies."
     - "Choose the simplest architecture that meets demonstrated requirements."
+  episode_publication_status:
+    RAG-001: {status: "published", platform: "DEV.to", url: "https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76"}
+    RAG-002: {status: "published", platform: "DEV.to", url: "https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl"}
+    RAG-003: {status: "published", platform: "DEV.to", url: "https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345"}
+    RAG-004: {status: "planned", platform: null, url: null}
   status_semantics:
     planned: "Roadmap entry only; no manuscript completion is implied."
     researching: "Sources and technical questions are being investigated."
