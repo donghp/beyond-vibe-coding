@@ -1,7 +1,7 @@
 # RAG-002 — Prompting vs. RAG vs. Fine-Tuning vs. Long Context
 
 **Phase:** I — Understanding RAG  
-**Status:** Ready to publish  
+**Status:** Published on DEV.to  
 **Version:** 2.0.0  
 **Author:** Dong Hong · Beyond Vibe Coding
 
@@ -73,7 +73,7 @@ See the article’s references and [EVIDENCE_REGISTER.md](../../../research/EVID
 
 | Channel | URL | Status | Date |
 |---|---|---|---|
-| DEV.to | | Not published | |
+| DEV.to (English primary) | https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl | Published | 2026-12-30 |
 | Viblo | | Not published | |
 | LinkedIn | | Not published | |
 | Medium | | Not published | |
