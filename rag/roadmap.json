@@ -11,7 +11,9 @@
     "publication": {
       "primary": {
         "platform": "DEV.to",
-        "episode_01_url": "https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76"
+        "episode_01_url": "https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76",
+        "episode_02_url": "https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl",
+        "episode_03_url": "https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345"
       },
       "secondary": {
         "platform": "Viblo",
@@ -19,13 +21,70 @@
       }
     },
     "phases": [
-      {"id": 1, "slug": "understanding-rag", "title": "Understanding RAG", "episode_ids": ["RAG-001", "RAG-002", "RAG-003", "RAG-004"]},
-      {"id": 2, "slug": "building-basic-rag", "title": "Building Basic RAG", "episode_ids": ["RAG-005", "RAG-006", "RAG-007", "RAG-008", "RAG-009", "RAG-010"]},
-      {"id": 3, "slug": "improving-retrieval", "title": "Improving Retrieval", "episode_ids": ["RAG-011", "RAG-012", "RAG-013", "RAG-014", "RAG-015"]},
-      {"id": 4, "slug": "evaluation-and-production", "title": "Evaluation and Production", "episode_ids": ["RAG-016", "RAG-017", "RAG-018", "RAG-019"]},
-      {"id": 5, "slug": "agentic-rag", "title": "Agentic RAG", "episode_ids": ["RAG-020", "RAG-021", "RAG-022", "RAG-023", "RAG-024"]}
+      {
+        "id": 1,
+        "slug": "understanding-rag",
+        "title": "Understanding RAG",
+        "episode_ids": [
+          "RAG-001",
+          "RAG-002",
+          "RAG-003",
+          "RAG-004"
+        ]
+      },
+      {
+        "id": 2,
+        "slug": "building-basic-rag",
+        "title": "Building Basic RAG",
+        "episode_ids": [
+          "RAG-005",
+          "RAG-006",
+          "RAG-007",
+          "RAG-008",
+          "RAG-009",
+          "RAG-010"
+        ]
+      },
+      {
+        "id": 3,
+        "slug": "improving-retrieval",
+        "title": "Improving Retrieval",
+        "episode_ids": [
+          "RAG-011",
+          "RAG-012",
+          "RAG-013",
+          "RAG-014",
+          "RAG-015"
+        ]
+      },
+      {
+        "id": 4,
+        "slug": "evaluation-and-production",
+        "title": "Evaluation and Production",
+        "episode_ids": [
+          "RAG-016",
+          "RAG-017",
+          "RAG-018",
+          "RAG-019"
+        ]
+      },
+      {
+        "id": 5,
+        "slug": "agentic-rag",
+        "title": "Agentic RAG",
+        "episode_ids": [
+          "RAG-020",
+          "RAG-021",
+          "RAG-022",
+          "RAG-023",
+          "RAG-024"
+        ]
+      }
     ],
-    "counts": {"phases": 5, "episodes": 24},
+    "counts": {
+      "phases": 5,
+      "episodes": 24
+    },
     "editorial_principles": [
       "Research before writing.",
       "Explain mechanisms, not just tools.",
@@ -33,6 +92,28 @@
       "Make trade-offs explicit.",
       "Do not invent benchmarks or production case studies.",
       "Choose the simplest architecture that meets demonstrated requirements."
-    ]
+    ],
+    "episode_publication_status": {
+      "RAG-001": {
+        "status": "published",
+        "platform": "DEV.to",
+        "url": "https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76"
+      },
+      "RAG-002": {
+        "status": "published",
+        "platform": "DEV.to",
+        "url": "https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl"
+      },
+      "RAG-003": {
+        "status": "published",
+        "platform": "DEV.to",
+        "url": "https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345"
+      },
+      "RAG-004": {
+        "status": "planned",
+        "platform": null,
+        "url": null
+      }
+    }
   }
 }
