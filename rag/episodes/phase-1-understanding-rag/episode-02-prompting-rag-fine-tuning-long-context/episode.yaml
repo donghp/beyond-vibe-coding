@@ -2,7 +2,7 @@ episode:
   id: "RAG-002"
   title: "Prompting vs. RAG vs. Fine-Tuning vs. Long Context"
   phase_id: 1
-  status: "ready_to_publish"
+  status: "published"
   version: "2.0.0"
   author: "Dong Hong"
   brand: "Beyond Vibe Coding"
@@ -108,7 +108,7 @@ episode:
       path: "figures/fig-07-combined-architecture.svg"
       alt_text: "Prompting, a fine-tuned model, RAG evidence, and context assembly work together in one application when justified by requirements."
   publication:
-    devto: {status: "not_published", url: null}
+    devto: {status: "published", url: "https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl", published_date: "2026-12-30"}
     viblo: {status: "not_published", url: null}
     linkedin: {status: "not_published", url: null}
     medium: {status: "not_published", url: null}
