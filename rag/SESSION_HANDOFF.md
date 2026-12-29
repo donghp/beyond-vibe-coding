@@ -49,7 +49,7 @@
 - `BOOTSTRAP.md` makes the knowledge catalogue, PDF ingestion standard, and multi-layer episode research process part of future session initialization and operating rules. `README.md` links the research knowledge system.
 - Source authority remains contextual: academic papers support claims within their actual venue/method scope; LangChain documentation supports LangChain-specific implementation behavior; ByteByteGo is secondary discovery material, not sole support for material technical claims; Microsoft Azure AI Search lifecycle documentation is product-specific.
 - Incremental indexing and source lifecycle topics are primarily routed to Episodes 06 and 19, including change detection, upserts, deletions/tombstones, chunk cleanup, ACL propagation, re-indexing, and rollback.
-- No RAG episode manuscript, the five-phase/24-episode roadmap, or the Episode 02 author-approval state was changed. No files were deleted.
+- This update synchronized publication metadata, Phase I episode records, series indexes, and this handoff. The five-phase/24-episode roadmap structure and the RAG-002 manuscript body were preserved. No files were deleted.
 ## 5. Uploaded reference material used in the prior working window
 The following files were uploaded and inspected in the prior session. Their availability in a future conversation is not guaranteed; use repository equivalents or ask for re-upload when exact page-level review is needed.
 - `RAG_001(1).pdf` — Rahul Yadav, handwritten RAG study notes (19 parsed pages; scan-based).
@@ -77,7 +77,7 @@ Do not assume those upload binaries automatically transfer to a future conversat
 - The manuscript now presents seven text-based diagrams: four approaches overview; prompting flow; offline/online RAG flow; fine-tuning training/inference; long-context assembly; architecture decision guide; combined application data paths.
 - Episode metadata status is `published`; its DEV.to URL is recorded in README.md and episode.yaml. No Viblo, LinkedIn, or Medium publication is claimed.
 - Evidence Register contains SRC-037 (Brown et al.), SRC-038 (Wei et al.), and SRC-039 (Anthropic context windows). SRC-016 points to the COLM 2024 RAFT proceedings record.
-- No publication status is claimed. Do not change the episode to `published` or record publication URLs until verified.
+- The Owner supplied the live DEV.to URL, which is now recorded as the publication record. Do not infer publication on other channels without their URLs.
 
 ## 7. Episode 03 — published
 
@@ -117,6 +117,6 @@ Do not assume those upload binaries automatically transfer to a future conversat
 
 ## 11. Known caveats
 - The repository may change after this checkpoint.
-- This file does not establish that the Episode 02 draft is approved.
+- Episode 02's publication status is recorded as published; its repository manuscript remains at the recorded version.
 - User-uploaded PDFs may not transfer to future chat windows.
 - The bootstrap protocol, not the timestamp in this handoff, governs future initialization.
