@@ -10,11 +10,12 @@ Build the foundational mental model for retrieval-augmented generation and disti
 
 ## Episode sequence
 
-- [RAG-001 — What Is RAG? How AI Finds External Knowledge Before It Answers](episode-01-what-is-rag/README.md) — Published
-| [RAG-002 — Prompting vs. RAG vs. Fine-Tuning vs. Long Context](episode-02-prompting-rag-fine-tuning-long-context/episode-02.md) | Four interventions; enterprise scenarios; cost, evaluation, and operational trade-offs | Select an evidence-led architecture for the actual workload | Ready to publish (v2.0.0) |
-- RAG-003 — Parametric vs. External Knowledge
-- RAG-004 — How a Question Flows Through RAG
-
+| ID | Episode | Focus | Learning outcome | Status |
+|---|---|---|---|---|
+| RAG-001 | [What Is RAG? How AI Finds External Knowledge Before It Answers](episode-01-what-is-rag/README.md) | Core RAG concepts and pipeline | Understand the basic architecture and its limits | Published — [DEV.to](https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76) |
+| RAG-002 | [Prompting vs. RAG vs. Fine-Tuning vs. Long Context](episode-02-prompting-rag-fine-tuning-long-context/episode-02.md) | Four interventions; enterprise scenarios; cost and evaluation | Select an evidence-led architecture for the workload | Published — [DEV.to](https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl) |
+| RAG-003 | [Parametric vs. External Knowledge](episode-03-parametric-vs-external-knowledge/README.md) | Parametric, in-context, and external knowledge; freshness, provenance, authorization, conflict, and enterprise architecture | Understand knowledge representation and governance boundaries | Published — [DEV.to](https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345) |
+| RAG-004 | [How a Question Flows Through RAG](episode-04-how-a-question-flows-through-rag/README.md) | Query-time flow from identity and query handling through retrieval, context, generation, and citations | Trace a complete RAG request | Planned |
 ## Phase-level outcome
 
 Readers should be able to explain why a language model may need external knowledge, trace the three core RAG stages, identify the limits of retrieval augmentation, and make an initial architecture choice based on workload requirements.
@@ -30,8 +31,9 @@ Readers should be able to explain why a language model may need external knowled
 - [x] Episode 01 published in English on DEV.to.
 - [x] Episode 01 published in Vietnamese on Viblo.
 - [x] Episode 01 shared as a professional article on LinkedIn.
-- [x] Episode 02 researched, written, and prepared for publication.
-- [ ] Episodes 03–04 researched and reviewed.
+- [x] Episode 02 researched, written, and published on DEV.to.
+- [x] Episode 03 researched, reviewed, and published on DEV.to.
+- [ ] Episode 04 researched and reviewed.
 - [ ] Phase-level conceptual map and glossary reviewed.
 
 ---
