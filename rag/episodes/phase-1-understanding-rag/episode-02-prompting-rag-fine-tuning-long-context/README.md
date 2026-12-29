@@ -73,7 +73,7 @@ See the article’s references and [EVIDENCE_REGISTER.md](../../../research/EVID
 
 | Channel | URL | Status | Date |
 |---|---|---|---|
-| DEV.to (English primary) | https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl | Published | 2026-12-30 |
+| DEV.to (English primary) | https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl | Published | Not recorded |
 | Viblo | | Not published | |
 | LinkedIn | | Not published | |
 | Medium | | Not published | |
