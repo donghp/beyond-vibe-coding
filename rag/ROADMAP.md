@@ -15,12 +15,12 @@ The program prioritizes conceptual correctness, mechanism-level understanding, e
 
 **Goal:** Establish the mental model and distinguish RAG from adjacent methods.
 
-| ID | Episode | Core questions | Planned outcome |
+| ID | Episode | Core questions | Planned outcome | Publication status |
 |---|---|---|---|
-| RAG-001 | What Is RAG? How AI Finds External Knowledge Before It Answers | What problem does RAG solve? What are Indexing, Retrieval, and Generation? | Understand the basic architecture and its limits. |
-| RAG-002 | Prompting vs. RAG vs. Fine-Tuning vs. Long Context | What changes: instructions, external knowledge, model weights, or context capacity? | Select an approach from requirements and evidence. |
-| RAG-003 | Parametric vs. External Knowledge | Where is knowledge represented, stored, updated, and accessed? | Understand model memory and external knowledge boundaries. |
-| RAG-004 | How a Question Flows Through RAG | What happens from user identity and query processing to retrieval, context assembly, generation, and citations? | Trace a complete query-time path. |
+| RAG-001 | What Is RAG? How AI Finds External Knowledge Before It Answers | What problem does RAG solve? What are Indexing, Retrieval, and Generation? | Understand the basic architecture and its limits. | Published — [DEV.to](https://dev.to/donghp/what-is-rag-how-ai-finds-external-knowledge-before-it-answers-3p76) |
+| RAG-002 | Prompting vs. RAG vs. Fine-Tuning vs. Long Context | What changes: instructions, external knowledge, model weights, or context capacity? | Select an approach from requirements and evidence. | Published — [DEV.to](https://dev.to/donghp/prompting-vs-rag-vs-fine-tuning-vs-long-context-how-should-we-extend-an-llms-capabilities-55cl) |
+| RAG-003 | Parametric vs. External Knowledge | Where is knowledge represented, stored, updated, and accessed? | Understand model memory and external knowledge boundaries. | Published — [DEV.to](https://dev.to/donghp/rag-003-parametric-vs-external-knowledge-where-does-an-ai-systems-knowledge-actually-come-from-345) |
+| RAG-004 | How a Question Flows Through RAG | What happens from user identity and query processing to retrieval, context assembly, generation, and citations? | Trace a complete query-time path. | Planned |
 
 ## Phase II — Building Basic RAG
 
